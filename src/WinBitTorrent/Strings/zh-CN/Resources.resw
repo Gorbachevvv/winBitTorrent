@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="FileMenu.Title" xml:space="preserve"><value>文件</value></data>
+  <data name="EditMenu.Title" xml:space="preserve"><value>编辑</value></data>
+  <data name="ViewMenu.Title" xml:space="preserve"><value>视图</value></data>
+  <data name="ToolsMenu.Title" xml:space="preserve"><value>工具</value></data>
+  <data name="HelpMenu.Title" xml:space="preserve"><value>帮助</value></data>
+  <data name="AddTorrentFile.Text" xml:space="preserve"><value>添加种子文件…</value></data>
+  <data name="AddTorrentLink.Text" xml:space="preserve"><value>添加种子链接…</value></data>
+  <data name="CreateTorrent.Text" xml:space="preserve"><value>创建种子…</value></data>
+  <data name="Exit.Text" xml:space="preserve"><value>退出</value></data>
+  <data name="Start.Text" xml:space="preserve"><value>开始</value></data>
+  <data name="Stop.Text" xml:space="preserve"><value>停止</value></data>
+  <data name="Delete.Text" xml:space="preserve"><value>删除…</value></data>
+  <data name="ForceRecheck.Text" xml:space="preserve"><value>强制重新校验</value></data>
+  <data name="Reannounce.Text" xml:space="preserve"><value>重新汇报</value></data>
+  <data name="ServerProfiles.Text" xml:space="preserve"><value>服务器配置...</value></data>
+  <data name="Options.Text" xml:space="preserve"><value>选项…</value></data>
+  <data name="FilterTorrents.PlaceholderText" xml:space="preserve"><value>按名称搜索</value></data>
+  <data name="TransfersTab.Header" xml:space="preserve"><value>传输</value></data>
+  <data name="RssTab.Header" xml:space="preserve"><value>RSS 阅读器</value></data>
+  <data name="SearchTab.Header" xml:space="preserve"><value>搜索</value></data>
+  <data name="LogTab.Header" xml:space="preserve"><value>运行日志</value></data>
+  <data name="StatusFilter.Header" xml:space="preserve"><value>状态</value></data>
+  <data name="CategoriesFilter.Header" xml:space="preserve"><value>分类</value></data>
+  <data name="TagsFilter.Header" xml:space="preserve"><value>标签</value></data>
+  <data name="TrackersFilter.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="Sidebar_Filters" xml:space="preserve"><value>筛选</value></data>
+  <data name="Sidebar_Collapse" xml:space="preserve"><value>崩溃过滤器</value></data>
+  <data name="Sidebar_Expand" xml:space="preserve"><value>扩展过滤器</value></data>
+  <data name="Sidebar_Resize" xml:space="preserve"><value>点击下载 点击下载 点击下载 点击下载</value></data>
+  <data name="AlternativeSpeedLimits.Text" xml:space="preserve"><value>替代速度限制</value></data>
+  <data name="TransfersMenu.Text" xml:space="preserve"><value>传输</value></data>
+  <data name="RssMenu.Text" xml:space="preserve"><value>RSS 阅读器</value></data>
+  <data name="SearchMenu.Text" xml:space="preserve"><value>搜索</value></data>
+  <data name="LogMenu.Text" xml:space="preserve"><value>运行日志</value></data>
+  <data name="CookiesMenu.Text" xml:space="preserve"><value>饼干</value></data>
+  <data name="StatisticsMenu.Text" xml:space="preserve"><value>统计</value></data>
+  <data name="DocumentationMenu.Text" xml:space="preserve"><value>WinBitTorrent 文件</value></data>
+  <data name="AboutMenu.Text" xml:space="preserve"><value>關於</value></data>
+  <data name="Dialog_AboutDescription" xml:space="preserve"><value>基于 WinUI 3 和 libtorrent 2.0.13 的原生 BitTorrent 客户端</value></data>
+  <data name="Dialog_AboutConnectedBackend" xml:space="preserve"><value>连接后端: {0}</value></data>
+  <data name="Dialog_AboutRepository" xml:space="preserve"><value>GitHub 存储库</value></data>
+  <data name="Dialog_AboutHomepage" xml:space="preserve"><value>主页</value></data>
+  <data name="Dialog_AboutLicense" xml:space="preserve"><value>WinBitTorrent 采用 GPL-3.0-or-later 许可证。应用随附第三方声明和原生组件的源代码信息。</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>关闭</value></data>
+  <data name="CheckUpdatesMenu.Text" xml:space="preserve"><value>检查更新…</value></data>
+  <data name="Update_DialogTitle" xml:space="preserve"><value>有可用更新</value></data>
+  <data name="Update_AvailableHeadline" xml:space="preserve"><value>WinBitTorrent {0} 可用。</value></data>
+  <data name="Update_CurrentVersionLine" xml:space="preserve"><value>你有版本{0}。</value></data>
+  <data name="Update_WhatsNew" xml:space="preserve"><value>什么是新</value></data>
+  <data name="Update_UpdateNow" xml:space="preserve"><value>现在更新</value></data>
+  <data name="Update_Later" xml:space="preserve"><value>后来</value></data>
+  <data name="Update_CheckOnStartup" xml:space="preserve"><value>查看程序启动时的更新</value></data>
+  <data name="Update_Downloading" xml:space="preserve"><value>正在下载更新…</value></data>
+  <data name="Update_DownloadingPercent" xml:space="preserve"><value>正在下载更新… {0:P0}</value></data>
+  <data name="Update_UpToDateTitle" xml:space="preserve"><value>你到目前为止</value></data>
+  <data name="Update_UpToDateMessage" xml:space="preserve"><value>WinBitTorrent {0} 是最新版本。</value></data>
+  <data name="Update_CheckFailed" xml:space="preserve"><value>目前无法查看更新,请稍后再试一次。</value></data>
+  <data name="Update_FailedTitle" xml:space="preserve"><value>更新失败</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>更新无法下载。</value></data>
+  <data name="Update_LaunchFailed" xml:space="preserve"><value>安装器无法启动。</value></data>
+  <data name="ToolbarAddTorrent.Label" xml:space="preserve"><value>添加种子</value></data>
+  <data name="ToolbarAddLink.Label" xml:space="preserve"><value>添加链接</value></data>
+  <data name="ToolbarStart.Label" xml:space="preserve"><value>开始</value></data>
+  <data name="ToolbarStop.Label" xml:space="preserve"><value>停止</value></data>
+  <data name="ToolbarDelete.Label" xml:space="preserve"><value>删除</value></data>
+  <data name="ToolbarQueueUp.Label" xml:space="preserve"><value>移动上</value></data>
+  <data name="ToolbarQueueDown.Label" xml:space="preserve"><value>移动下</value></data>
+  <data name="ToolbarAlternativeLimits.Label" xml:space="preserve"><value>替代速度限制</value></data>
+  <data name="ToolbarAddTorrent.ToolTipService.ToolTip" xml:space="preserve"><value>添加 .torrent 文件</value></data>
+  <data name="ToolbarAddLink.ToolTipService.ToolTip" xml:space="preserve"><value>添加磁性链接或URL</value></data>
+  <data name="ToolbarStart.ToolTipService.ToolTip" xml:space="preserve"><value>启动所选择的托伦特</value></data>
+  <data name="ToolbarStop.ToolTipService.ToolTip" xml:space="preserve"><value>停止选择的托伦特</value></data>
+  <data name="ToolbarDelete.ToolTipService.ToolTip" xml:space="preserve"><value>删除所选择的 torrents</value></data>
+  <data name="ToolbarQueueUp.ToolTipService.ToolTip" xml:space="preserve"><value>在下载 Queue 中移动</value></data>
+  <data name="ToolbarQueueDown.ToolTipService.ToolTip" xml:space="preserve"><value>下载下载曲线下载曲线</value></data>
+  <data name="ToolbarAlternativeLimits.ToolTipService.ToolTip" xml:space="preserve"><value>替代速度限制</value></data>
+  <data name="RetryButton.Content" xml:space="preserve"><value>退休</value></data>
+  <data name="TorrentDropText.Text" xml:space="preserve"><value>下载 .torrent 文件</value></data>
+  <data name="NewCategory.Text" xml:space="preserve"><value>新类别...</value></data>
+  <data name="EditCategory.Text" xml:space="preserve"><value>编辑类别...</value></data>
+  <data name="DeleteCategory.Text" xml:space="preserve"><value>删除类别</value></data>
+  <data name="CreateTags.Text" xml:space="preserve"><value>创建标签...</value></data>
+  <data name="DeleteTag.Text" xml:space="preserve"><value>删除标签</value></data>
+  <data name="ForceStart.Text" xml:space="preserve"><value>强制开始</value></data>
+  <data name="QueueMenu.Text" xml:space="preserve"><value>队列</value></data>
+  <data name="MoveTop.Text" xml:space="preserve"><value>移动到顶部</value></data>
+  <data name="MoveUp.Text" xml:space="preserve"><value>移动上</value></data>
+  <data name="MoveDown.Text" xml:space="preserve"><value>移动下</value></data>
+  <data name="MoveBottom.Text" xml:space="preserve"><value>移动到底部</value></data>
+  <data name="SequentialDownload.Text" xml:space="preserve"><value>下载顺序下载</value></data>
+  <data name="FirstLastPriority.Text" xml:space="preserve"><value>下载第一和最后的片段</value></data>
+  <data name="SuperSeeding.Text" xml:space="preserve"><value>超级做种模式</value></data>
+  <data name="CategoryMenu.Text" xml:space="preserve"><value>分类</value></data>
+  <data name="AddTags.Text" xml:space="preserve"><value>添加标签...</value></data>
+  <data name="RemoveTags.Text" xml:space="preserve"><value>取消标签...</value></data>
+  <data name="LimitRate.Text" xml:space="preserve"><value>限制率</value></data>
+  <data name="TransferLimits.Text" xml:space="preserve"><value>下载和上传限制</value></data>
+  <data name="ShareLimits.Text" xml:space="preserve"><value>分享率和做种时间…</value></data>
+  <data name="RenameTorrent.Text" xml:space="preserve"><value>改名...</value></data>
+  <data name="SetLocation.Text" xml:space="preserve"><value>设置位置...</value></data>
+  <data name="TrackersWebSeeds.Text" xml:space="preserve"><value>Tracker 和 Web 做种源</value></data>
+  <data name="AddTrackers.Text" xml:space="preserve"><value>添加跟踪器</value></data>
+  <data name="AddWebSeeds.Text" xml:space="preserve"><value>添加 Web 做种源…</value></data>
+  <data name="ExportTorrent.Text" xml:space="preserve"><value>出口 .torrent ...</value></data>
+  <data name="OpenDestination.Text" xml:space="preserve"><value>打开保存文件夹</value></data>
+  <data name="PreviewAvailableFile.Text" xml:space="preserve"><value>预览第一可用的文件</value></data>
+  <data name="TagsMenu.Text" xml:space="preserve"><value>标签</value></data>
+  <data name="CopyMenu.Text" xml:space="preserve"><value>复制</value></data>
+  <data name="CopyName.Text" xml:space="preserve"><value>名称</value></data>
+  <data name="CopyHashV1.Text" xml:space="preserve"><value>关于Hash v1的信息</value></data>
+  <data name="CopyHashV2.Text" xml:space="preserve"><value>关于Hash V2的信息</value></data>
+  <data name="CopyMagnet.Text" xml:space="preserve"><value>磁铁链接</value></data>
+  <data name="ColumnQueue.Header" xml:space="preserve"><value>#</value></data>
+  <data name="ColumnName.Header" xml:space="preserve"><value>名称</value></data>
+  <data name="ColumnSize.Header" xml:space="preserve"><value>大小</value></data>
+  <data name="ColumnTotalSize.Header" xml:space="preserve"><value>总大小</value></data>
+  <data name="ColumnProgress.Header" xml:space="preserve"><value>进度</value></data>
+  <data name="ColumnStatus.Header" xml:space="preserve"><value>状态</value></data>
+  <data name="ColumnSeeds.Header" xml:space="preserve"><value>做种者</value></data>
+  <data name="ColumnPeers.Header" xml:space="preserve"><value>对等节点</value></data>
+  <data name="ColumnDownSpeed.Header" xml:space="preserve"><value>下载速度</value></data>
+  <data name="ColumnUpSpeed.Header" xml:space="preserve"><value>上传速度</value></data>
+  <data name="ColumnEta.Header" xml:space="preserve"><value>艾特</value></data>
+  <data name="ColumnRatio.Header" xml:space="preserve"><value>分享率</value></data>
+  <data name="ColumnPopularity.Header" xml:space="preserve"><value>受欢迎</value></data>
+  <data name="ColumnCategory.Header" xml:space="preserve"><value>分类</value></data>
+  <data name="ColumnTags.Header" xml:space="preserve"><value>标签</value></data>
+  <data name="ColumnAddedOn.Header" xml:space="preserve"><value>添加时间</value></data>
+  <data name="ColumnCompletedOn.Header" xml:space="preserve"><value>完成时间</value></data>
+  <data name="ColumnTracker.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="ColumnDownLimit.Header" xml:space="preserve"><value>下限</value></data>
+  <data name="ColumnUpLimit.Header" xml:space="preserve"><value>上限</value></data>
+  <data name="ColumnDownloaded.Header" xml:space="preserve"><value>下载</value></data>
+  <data name="ColumnUploaded.Header" xml:space="preserve"><value>上载</value></data>
+  <data name="ColumnDownloadedSession.Header" xml:space="preserve"><value>下载会议</value></data>
+  <data name="ColumnUploadedSession.Header" xml:space="preserve"><value>上传会议</value></data>
+  <data name="ColumnAmountLeft.Header" xml:space="preserve"><value>剩下的金额</value></data>
+  <data name="ColumnTimeActive.Header" xml:space="preserve"><value>时间活跃</value></data>
+  <data name="ColumnSavePath.Header" xml:space="preserve"><value>保存路径</value></data>
+  <data name="ColumnCompleted.Header" xml:space="preserve"><value>已完成</value></data>
+  <data name="ColumnRatioLimit.Header" xml:space="preserve"><value>比例限制</value></data>
+  <data name="ColumnSeenComplete.Header" xml:space="preserve"><value>最后看完</value></data>
+  <data name="ColumnLastActivity.Header" xml:space="preserve"><value>最后活动</value></data>
+  <data name="ColumnAvailability.Header" xml:space="preserve"><value>可用性</value></data>
+  <data name="ColumnDownloadPath.Header" xml:space="preserve"><value>下载路径</value></data>
+  <data name="ColumnInfoHashV1.Header" xml:space="preserve"><value>关于Hash v1的信息</value></data>
+  <data name="ColumnInfoHashV2.Header" xml:space="preserve"><value>关于Hash V2的信息</value></data>
+  <data name="ColumnReannounce.Header" xml:space="preserve"><value>重新汇报</value></data>
+  <data name="ColumnPrivate.Header" xml:space="preserve"><value>私人</value></data>
+  <data name="ColumnCreatedOn.Header" xml:space="preserve"><value>创建在</value></data>
+  <data name="TorrentState_Error" xml:space="preserve"><value>错误</value></data>
+  <data name="TorrentState_Seeding" xml:space="preserve"><value>做种中</value></data>
+  <data name="TorrentState_Completed" xml:space="preserve"><value>已完成</value></data>
+  <data name="TorrentState_QueuedUpload" xml:space="preserve"><value>等待上传</value></data>
+  <data name="TorrentState_StalledUpload" xml:space="preserve"><value>上传停滞</value></data>
+  <data name="TorrentState_Checking" xml:space="preserve"><value>检查</value></data>
+  <data name="TorrentState_Downloading" xml:space="preserve"><value>下载中</value></data>
+  <data name="TorrentState_Stopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="TorrentState_QueuedDownload" xml:space="preserve"><value>等待下载</value></data>
+  <data name="TorrentState_StalledDownload" xml:space="preserve"><value>下载停滞</value></data>
+  <data name="TorrentState_Allocating" xml:space="preserve"><value>分配</value></data>
+  <data name="TorrentState_Moving" xml:space="preserve"><value>移动</value></data>
+  <data name="TorrentState_CheckingResumeData" xml:space="preserve"><value>重新检查数据</value></data>
+  <data name="TorrentState_Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>全部</value></data>
+  <data name="Filter_Downloading" xml:space="preserve"><value>下载中</value></data>
+  <data name="Filter_Seeding" xml:space="preserve"><value>做种中</value></data>
+  <data name="Filter_Completed" xml:space="preserve"><value>已完成</value></data>
+  <data name="Filter_Stopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="Filter_Active" xml:space="preserve"><value>活跃</value></data>
+  <data name="Filter_Inactive" xml:space="preserve"><value>不活跃</value></data>
+  <data name="Filter_Stalled" xml:space="preserve"><value>已停滞</value></data>
+  <data name="Filter_Errored" xml:space="preserve"><value>错误</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>是的</value></data>
+  <data name="Common_No" xml:space="preserve"><value>没有</value></data>
+  <data name="SettingsWindow.Title" xml:space="preserve"><value>设置</value></data>
+  <data name="SettingsBehavior.Content" xml:space="preserve"><value>行为</value></data>
+  <data name="SettingsDownloads.Content" xml:space="preserve"><value>下载</value></data>
+  <data name="SettingsConnection.Content" xml:space="preserve"><value>连接</value></data>
+  <data name="SettingsSpeed.Content" xml:space="preserve"><value>速度</value></data>
+  <data name="SettingsBitTorrent.Content" xml:space="preserve"><value>比特币</value></data>
+  <data name="SettingsSearch.Content" xml:space="preserve"><value>搜索</value></data>
+  <data name="SettingsRss.Content" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsWebUi.Content" xml:space="preserve"><value>网 UI</value></data>
+  <data name="SettingsAdvanced.Content" xml:space="preserve"><value>高级</value></data>
+  <data name="CommonCancel.Content" xml:space="preserve"><value>取消</value></data>
+  <data name="CommonApply.Content" xml:space="preserve"><value>应用</value></data>
+  <data name="SettingsSection_Behavior" xml:space="preserve"><value>行为</value></data>
+  <data name="SettingsSection_Downloads" xml:space="preserve"><value>下载</value></data>
+  <data name="SettingsSection_Connection" xml:space="preserve"><value>连接</value></data>
+  <data name="SettingsSection_Speed" xml:space="preserve"><value>速度</value></data>
+  <data name="SettingsSection_BitTorrent" xml:space="preserve"><value>比特币</value></data>
+  <data name="SettingsSection_Search" xml:space="preserve"><value>搜索</value></data>
+  <data name="SettingsSection_RSS" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsSection_WebUI" xml:space="preserve"><value>网 UI</value></data>
+  <data name="SettingsSection_Advanced" xml:space="preserve"><value>高级</value></data>
+  <data name="Settings_ManagedTooltip" xml:space="preserve"><value>由 WinBitTorrent 管理,仅通过 loopback 可用。</value></data>
+  <data name="Settings_ManagedTitle" xml:space="preserve"><value>管理本地资料</value></data>
+  <data name="Settings_ManagedMessage" xml:space="preserve"><value>Web UI 地址、端口和身份验证由 WinBitTorrent 控制。</value></data>
+  <data name="Settings_Applied" xml:space="preserve"><value>设置应用。</value></data>
+  <data name="Choice_System" xml:space="preserve"><value>系统默认</value></data>
+  <data name="Choice_English" xml:space="preserve"><value>英语</value></data>
+  <data name="Choice_Russian" xml:space="preserve"><value>俄罗斯</value></data>
+  <data name="Choice_Belarusian" xml:space="preserve"><value>白俄罗斯</value></data>
+  <data name="Choice_SystemTheme" xml:space="preserve"><value>使用系统设置</value></data>
+  <data name="Choice_Light" xml:space="preserve"><value>浅色</value></data>
+  <data name="Choice_Dark" xml:space="preserve"><value>深色</value></data>
+  <data name="Choice_None" xml:space="preserve"><value>没有一个</value></data>
+  <data name="Choice_HttpProxy" xml:space="preserve"><value>HTTP</value></data>
+  <data name="Choice_Socks4" xml:space="preserve"><value>索克斯4</value></data>
+  <data name="Choice_Socks5" xml:space="preserve"><value>索克斯5</value></data>
+  <data name="Choice_EncryptionPrefer" xml:space="preserve"><value>更喜欢加密</value></data>
+  <data name="Choice_EncryptionForce" xml:space="preserve"><value>需要加密</value></data>
+  <data name="Choice_EncryptionDisable" xml:space="preserve"><value>禁用加密</value></data>
+  <data name="Choice_ResumeLegacy" xml:space="preserve"><value>Fastresume 文件</value></data>
+  <data name="Choice_ResumeSqlite" xml:space="preserve"><value>SQLite 数据库</value></data>
+  <data name="Setting_ui_language" xml:space="preserve"><value>语言</value></data>
+  <data name="Setting_ui_theme" xml:space="preserve"><value>应用主题</value></data>
+  <data name="Setting_ui_confirmDelete" xml:space="preserve"><value>确认Torrent Deletion</value></data>
+  <data name="Setting_updates_checkOnStartup" xml:space="preserve"><value>查看程序启动时的更新</value></data>
+  <data name="Setting_ui_compactDensity" xml:space="preserve"><value>使用微型界面密度</value></data>
+  <data name="Setting_save_path" xml:space="preserve"><value>假设保存路径</value></data>
+  <data name="Setting_temp_path_enabled" xml:space="preserve"><value>在单独的文件夹中保留不完整的托伦特</value></data>
+  <data name="Setting_temp_path" xml:space="preserve"><value>不完整的托伦特路线</value></data>
+  <data name="Setting_create_subfolder_enabled" xml:space="preserve"><value>创建多个文件中的托伦特的子文件夹</value></data>
+  <data name="Setting_auto_tmm_enabled" xml:space="preserve"><value>自动托伦特管理</value></data>
+  <data name="Setting_preallocate_all" xml:space="preserve"><value>预分配磁盘空间</value></data>
+  <data name="Setting_listen_port" xml:space="preserve"><value>接入端口</value></data>
+  <data name="Setting_upnp" xml:space="preserve"><value>使用 UPnP / NAT-PMP 端口传输</value></data>
+  <data name="Setting_random_port" xml:space="preserve"><value>在Startup上自动选择可用的端口</value></data>
+  <data name="Setting_proxy_type" xml:space="preserve"><value>Proxy 类型</value></data>
+  <data name="Setting_proxy_ip" xml:space="preserve"><value>Proxy 主持人</value></data>
+  <data name="Setting_proxy_port" xml:space="preserve"><value>Proxy 端口</value></data>
+  <data name="Setting_dl_limit" xml:space="preserve"><value>全球下载限制(KiB/s,0 = 无限)</value></data>
+  <data name="Setting_up_limit" xml:space="preserve"><value>全局上传限速（KiB/s，0 = 不限速）</value></data>
+  <data name="Setting_alt_dl_limit" xml:space="preserve"><value>替代下载限制(KiB/s)</value></data>
+  <data name="Setting_alt_up_limit" xml:space="preserve"><value>替代上传限制(KiB/s)</value></data>
+  <data name="Setting_scheduler_enabled" xml:space="preserve"><value>替代利率限制</value></data>
+  <data name="Setting_dht" xml:space="preserve"><value>允许DHT</value></data>
+  <data name="Setting_pex" xml:space="preserve"><value>启用对等节点交换（PeX）</value></data>
+  <data name="Setting_lsd" xml:space="preserve"><value>启用本地对等节点发现</value></data>
+  <data name="Setting_encryption" xml:space="preserve"><value>加密模式</value></data>
+  <data name="Setting_queueing_enabled" xml:space="preserve"><value>种子队列</value></data>
+  <data name="Setting_max_active_downloads" xml:space="preserve"><value>最大活跃下载</value></data>
+  <data name="Setting_max_active_uploads" xml:space="preserve"><value>最大活跃上传</value></data>
+  <data name="Setting_search_enabled" xml:space="preserve"><value>启用搜索引擎</value></data>
+  <data name="Setting_python_executable_path" xml:space="preserve"><value>Python 可执行</value></data>
+  <data name="Setting_rss_processing_enabled" xml:space="preserve"><value>允许捕获 RSS 传输</value></data>
+  <data name="Setting_rss_refresh_interval" xml:space="preserve"><value>食物更新间隔(分钟)</value></data>
+  <data name="Setting_rss_max_articles_per_feed" xml:space="preserve"><value>每餐最多食物</value></data>
+  <data name="Setting_rss_auto_downloading_enabled" xml:space="preserve"><value>RSS 可自动下载</value></data>
+  <data name="Setting_web_ui_address" xml:space="preserve"><value>IP 地址</value></data>
+  <data name="Setting_web_ui_port" xml:space="preserve"><value>港口</value></data>
+  <data name="Setting_web_ui_username" xml:space="preserve"><value>用户名</value></data>
+  <data name="Setting_web_ui_upnp" xml:space="preserve"><value>使用 UPnP / NAT-PMP</value></data>
+  <data name="Setting_web_ui_csrf_protection_enabled" xml:space="preserve"><value>CSRF 防护</value></data>
+  <data name="Setting_resume_data_storage_type" xml:space="preserve"><value>回复数据存储类型</value></data>
+  <data name="Setting_memory_working_set_limit" xml:space="preserve"><value>物理記憶體使用限制(MiB)</value></data>
+  <data name="Setting_disk_cache" xml:space="preserve"><value>磁盘缓存（MiB，-1 = 自动）</value></data>
+  <data name="Setting_async_io_threads" xml:space="preserve"><value>非同步 I/O 线条</value></data>
+  <data name="Setting_recheck_completed_torrents" xml:space="preserve"><value>雷切克在完成时</value></data>
+  <data name="Setting_anonymous_mode" xml:space="preserve"><value>允许匿名模式</value></data>
+  <data name="DetailsGeneral.Header" xml:space="preserve"><value>常规</value></data>
+  <data name="DetailsTrackers.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="DetailsPeers.Header" xml:space="preserve"><value>对等节点</value></data>
+  <data name="DetailsHttpSources.Header" xml:space="preserve"><value>HTTP 来源</value></data>
+  <data name="DetailsContent.Header" xml:space="preserve"><value>文件</value></data>
+  <data name="DetailsSpeed.Header" xml:space="preserve"><value>速度</value></data>
+  <data name="DetailsGeneralSelector.Text" xml:space="preserve"><value>常规</value></data>
+  <data name="DetailsTrackersSelector.Text" xml:space="preserve"><value>Tracker</value></data>
+  <data name="DetailsPeersSelector.Text" xml:space="preserve"><value>对等节点</value></data>
+  <data name="DetailsHttpSourcesSelector.Text" xml:space="preserve"><value>HTTP 来源</value></data>
+  <data name="DetailsFilesSelector.Text" xml:space="preserve"><value>文件</value></data>
+  <data name="DetailsSpeedSelector.Text" xml:space="preserve"><value>速度</value></data>
+  <data name="SpeedGraphTitle.Text" xml:space="preserve"><value>转移速度</value></data>
+  <data name="SpeedGraphWindow.Text" xml:space="preserve"><value>過去3分鐘的歷史</value></data>
+  <data name="SpeedGraphDownload.Text" xml:space="preserve"><value>下载</value></data>
+  <data name="SpeedGraphUpload.Text" xml:space="preserve"><value>上传</value></data>
+  <data name="SpeedGraphPeak.Text" xml:space="preserve"><value>峰会</value></data>
+  <data name="SpeedGraphAverage.Text" xml:space="preserve"><value>平均</value></data>
+  <data name="SpeedGraph_ThreeMinutesAgo" xml:space="preserve"><value>3分钟</value></data>
+  <data name="SpeedGraph_TwoMinutesAgo" xml:space="preserve"><value>二分钟</value></data>
+  <data name="SpeedGraph_OneMinuteAgo" xml:space="preserve"><value>−1分钟</value></data>
+  <data name="SpeedGraph_Now" xml:space="preserve"><value>现在</value></data>
+  <data name="SpeedGraphRangeOneMinute.Content" xml:space="preserve"><value>最后一分钟</value></data>
+  <data name="SpeedGraphRangeThreeMinutes.Content" xml:space="preserve"><value>最后3分钟</value></data>
+  <data name="SpeedGraphRangeFiveMinutes.Content" xml:space="preserve"><value>最后5分钟</value></data>
+  <data name="SpeedGraphRangeFifteenMinutes.Content" xml:space="preserve"><value>最后15分钟</value></data>
+  <data name="SpeedGraph_SecondsAgoFormat" xml:space="preserve"><value>{0} 秒</value></data>
+  <data name="SpeedGraph_MinutesAgoFormat" xml:space="preserve"><value>{0} 分钟</value></data>
+  <data name="DetailsProgress.Text" xml:space="preserve"><value>进度</value></data>
+  <data name="DetailsAvailability.Text" xml:space="preserve"><value>可用性</value></data>
+  <data name="DetailsMapComplete.Text" xml:space="preserve"><value>完整</value></data>
+  <data name="DetailsMapDownloading.Text" xml:space="preserve"><value>下载中</value></data>
+  <data name="DetailsMapMissing.Text" xml:space="preserve"><value>失踪</value></data>
+  <data name="DetailsMapUnavailable.Text" xml:space="preserve"><value>不可用</value></data>
+  <data name="DetailsMapPartial.Text" xml:space="preserve"><value>不足一份完整副本</value></data>
+  <data name="DetailsMapAvailable.Text" xml:space="preserve"><value>至少一份完整副本</value></data>
+  <data name="DetailsEmptyTitle.Text" xml:space="preserve"><value>选择一个Torrent</value></data>
+  <data name="DetailsEmptyDescription.Text" xml:space="preserve"><value>在列表中选择一个 torrent 以查看其详细信息</value></data>
+  <data name="DetailsTimeActive.Text" xml:space="preserve"><value>时间活跃</value></data>
+  <data name="DetailsEta.Text" xml:space="preserve"><value>艾特</value></data>
+  <data name="DetailsDownloaded.Text" xml:space="preserve"><value>下载</value></data>
+  <data name="DetailsUploaded.Text" xml:space="preserve"><value>上载</value></data>
+  <data name="DetailsDownSpeed.Text" xml:space="preserve"><value>下载速度</value></data>
+  <data name="DetailsUpSpeed.Text" xml:space="preserve"><value>上传速度</value></data>
+  <data name="DetailsRatio.Text" xml:space="preserve"><value>分享率</value></data>
+  <data name="DetailsSavePath.Text" xml:space="preserve"><value>保存路径</value></data>
+  <data name="DetailsInfoHash.Text" xml:space="preserve"><value>关于Hash v1的信息</value></data>
+  <data name="DetailsComment.Text" xml:space="preserve"><value>注释</value></data>
+  <data name="RemoveSelectedTrackers.Text" xml:space="preserve"><value>删除所选择的跟踪器</value></data>
+  <data name="BanSelectedPeers.Text" xml:space="preserve"><value>封禁选中的对等节点</value></data>
+  <data name="RemoveSelectedWebSeeds.Text" xml:space="preserve"><value>移除选中的 Web 做种源</value></data>
+  <data name="DetailHeaderUrl.Text" xml:space="preserve"><value>URL</value></data>
+  <data name="DetailHeaderStatus.Text" xml:space="preserve"><value>状态</value></data>
+  <data name="DetailHeaderSeeds.Text" xml:space="preserve"><value>做种者</value></data>
+  <data name="DetailHeaderPeers.Text" xml:space="preserve"><value>对等节点</value></data>
+  <data name="DetailHeaderMessage.Text" xml:space="preserve"><value>留言</value></data>
+  <data name="DetailHeaderIpPort.Text" xml:space="preserve"><value>IP / 港口</value></data>
+  <data name="DetailHeaderCountry.Text" xml:space="preserve"><value>國家</value></data>
+  <data name="DetailHeaderClient.Text" xml:space="preserve"><value>客戶</value></data>
+  <data name="DetailHeaderFlags.Text" xml:space="preserve"><value>旗帜</value></data>
+  <data name="DetailHeaderName.Text" xml:space="preserve"><value>名称</value></data>
+  <data name="DetailHeaderSize.Text" xml:space="preserve"><value>大小</value></data>
+  <data name="DetailHeaderPriority.Text" xml:space="preserve"><value>优先级</value></data>
+  <data name="FilePrioritySkip.Text" xml:space="preserve"><value>不下载</value></data>
+  <data name="FilePriorityNormal.Text" xml:space="preserve"><value>正常优先事项</value></data>
+  <data name="FilePriorityHigh.Text" xml:space="preserve"><value>高优先事项</value></data>
+  <data name="FilePriorityMaximum.Text" xml:space="preserve"><value>最大优先</value></data>
+  <data name="Connection_Starting" xml:space="preserve"><value>开始...</value></data>
+  <data name="Connection_StartingBackend" xml:space="preserve"><value>开始后...</value></data>
+  <data name="Connection_Connecting" xml:space="preserve"><value>连接...</value></data>
+  <data name="Connection_Authenticating" xml:space="preserve"><value>验证...</value></data>
+  <data name="Connection_Connected" xml:space="preserve"><value>连接</value></data>
+  <data name="Connection_Reconnecting" xml:space="preserve"><value>重新连接...</value></data>
+  <data name="Connection_Failed" xml:space="preserve"><value>连接失败</value></data>
+  <data name="Connection_Stopping" xml:space="preserve"><value>停止...</value></data>
+  <data name="Connection_Disconnected" xml:space="preserve"><value>关闭</value></data>
+  <data name="Status_Dht" xml:space="preserve"><value>DHT</value></data>
+  <data name="Search_Ready" xml:space="preserve"><value>准备好</value></data>
+  <data name="Search_Starting" xml:space="preserve"><value>开始搜索...</value></data>
+  <data name="Search_Running" xml:space="preserve"><value>跑步</value></data>
+  <data name="Search_Stopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="Search_Results" xml:space="preserve"><value>结果</value></data>
+  <data name="AddTorrentWindow.Title" xml:space="preserve"><value>添加种子</value></data>
+  <data name="AddTorrentTitle.Text" xml:space="preserve"><value>添加种子</value></data>
+  <data name="AddTorrentSources.Header" xml:space="preserve"><value>托伦特链接、磁铁链接或本地 .torrent 文件</value></data>
+  <data name="AddTorrentSources.PlaceholderText" xml:space="preserve"><value>一条线源</value></data>
+  <data name="CommonBrowse.Content" xml:space="preserve"><value>浏览…</value></data>
+  <data name="AddTorrentPreview.Content" xml:space="preserve"><value>预测数据</value></data>
+  <data name="AddTorrentSavePath.Header" xml:space="preserve"><value>保存路径</value></data>
+  <data name="AddTorrentCategory.Header" xml:space="preserve"><value>分类</value></data>
+  <data name="AddTorrentTags.Header" xml:space="preserve"><value>标签</value></data>
+  <data name="AddTorrentTags.PlaceholderText" xml:space="preserve"><value>标签1 标签2</value></data>
+  <data name="AddTorrentStart.Content" xml:space="preserve"><value>添加后开始</value></data>
+  <data name="AddTorrentAutoTmm.Content" xml:space="preserve"><value>自动托伦特管理</value></data>
+  <data name="AddTorrentSequential.Content" xml:space="preserve"><value>下载顺序下载</value></data>
+  <data name="AddTorrentFirstLast.Content" xml:space="preserve"><value>下载第一和最后的片段</value></data>
+  <data name="AddTorrentSkipCheck.Content" xml:space="preserve"><value>查看Hash Check</value></data>
+  <data name="AddTorrentDownLimit.Header" xml:space="preserve"><value>下载限制(KiB/s)</value></data>
+  <data name="AddTorrentUpLimit.Header" xml:space="preserve"><value>加载限制(KiB/s)</value></data>
+  <data name="AddTorrentMetadataHint.Text" xml:space="preserve"><value>预览磁铁、URL或托伦特文件以检查其内容。</value></data>
+  <data name="CommonSelectAll.Content" xml:space="preserve"><value>全选</value></data>
+  <data name="CommonSelectNone.Content" xml:space="preserve"><value>取消全选</value></data>
+  <data name="AddTorrentRawMetadata.Header" xml:space="preserve"><value>原始数据</value></data>
+  <data name="AddTorrentManagementMode.Text" xml:space="preserve"><value>托伦特管理模式</value></data>
+  <data name="AddTorrentManagementManual.Content" xml:space="preserve"><value>手册</value></data>
+  <data name="AddTorrentManagementAutomatic.Content" xml:space="preserve"><value>自动</value></data>
+  <data name="AddTorrentSavePathLabel.Text" xml:space="preserve"><value>保存路径</value></data>
+  <data name="AddTorrentUseTempPath.Content" xml:space="preserve"><value>使用另一个不完整的托伦特路径</value></data>
+  <data name="AddTorrent_SavePathRequired" xml:space="preserve"><value>选择保存路径。</value></data>
+  <data name="AddTorrent_DownloadPathRequired" xml:space="preserve"><value>选择不完整的托伦特数据的路径。</value></data>
+  <data name="AddTorrentSettingsTitle.Text" xml:space="preserve"><value>托伦特设置</value></data>
+  <data name="AddTorrentCategoryLabel.Text" xml:space="preserve"><value>类别:</value></data>
+  <data name="AddTorrentTagsLabel.Text" xml:space="preserve"><value>标签:</value></data>
+  <data name="AddTorrentStopConditionLabel.Text" xml:space="preserve"><value>停止条件:</value></data>
+  <data name="AddTorrentStopConditionNone.Content" xml:space="preserve"><value>没有一个</value></data>
+  <data name="AddTorrentContentLayoutLabel.Text" xml:space="preserve"><value>内容布局:</value></data>
+  <data name="AddTorrentContentLayoutOriginal.Content" xml:space="preserve"><value>原始</value></data>
+  <data name="AddTorrentInfoTitle.Text" xml:space="preserve"><value>托伦特信息</value></data>
+  <data name="AddTorrentInfoName.Text" xml:space="preserve"><value>姓名:</value></data>
+  <data name="AddTorrentInfoSize.Text" xml:space="preserve"><value>尺寸:</value></data>
+  <data name="AddTorrentInfoDate.Text" xml:space="preserve"><value>日期:</value></data>
+  <data name="AddTorrentInfoHashV1.Text" xml:space="preserve"><value>此分類上一篇: Info-hash v1</value></data>
+  <data name="AddTorrentInfoHashV2.Text" xml:space="preserve"><value>此分類上一篇: Info-hash v2:</value></data>
+  <data name="AddTorrentInfoComment.Text" xml:space="preserve"><value>评论:</value></data>
+  <data name="AddTorrentSourcesPanel.Header" xml:space="preserve"><value>托伦特来源</value></data>
+  <data name="AddTorrentDestinationTitle.Text" xml:space="preserve"><value>节省</value></data>
+  <data name="AddTorrentDestinationDescription.Text" xml:space="preserve"><value>选择如何和在哪里将托伦特存储。</value></data>
+  <data name="AddTorrentOrganizationTitle.Text" xml:space="preserve"><value>组织</value></data>
+  <data name="AddTorrentStartLabel.Text" xml:space="preserve"><value>添加后开始</value></data>
+  <data name="AddTorrentStartDescription.Text" xml:space="preserve"><value>立即开始下载所选择的文件。</value></data>
+  <data name="AddTorrentAdvancedTitle.Text" xml:space="preserve"><value>先进选项</value></data>
+  <data name="AddTorrentAdvancedDescription.Text" xml:space="preserve"><value>临时路线、转机订单、检查和速度限制。</value></data>
+  <data name="AddTorrentUseTempPathLabel.Text" xml:space="preserve"><value>不完整的数据的单独路径</value></data>
+  <data name="AddTorrentSequentialLabel.Text" xml:space="preserve"><value>下载顺序下载</value></data>
+  <data name="AddTorrentFirstLastLabel.Text" xml:space="preserve"><value>下载第一和最后的片段</value></data>
+  <data name="AddTorrentSkipCheckLabel.Text" xml:space="preserve"><value>查看Hash Check</value></data>
+  <data name="AddTorrentInfoDescription.Text" xml:space="preserve"><value>创建日期、哈希和评论。</value></data>
+  <data name="AddTorrentSourcesDescription.Text" xml:space="preserve"><value>编辑原始链接或添加另一个 .torrent 文件。</value></data>
+  <data name="AddTorrentSourcesTitle.Text" xml:space="preserve"><value>托伦特来源</value></data>
+  <data name="AddTorrentChangePath.Content" xml:space="preserve"><value>改變</value></data>
+  <data name="AddTorrentManagementGroupTitle.Text" xml:space="preserve"><value>管理与位置</value></data>
+  <data name="AddTorrentManagementGroupDescription.Text" xml:space="preserve"><value>管理模式和不完整数据的路径</value></data>
+  <data name="AddTorrentDownloadGroupTitle.Text" xml:space="preserve"><value>查看和下载</value></data>
+  <data name="AddTorrentDownloadGroupDescription.Text" xml:space="preserve"><value>Hash 检查、序列下载和零件优先事项</value></data>
+  <data name="AddTorrentLimitsGroupTitle.Text" xml:space="preserve"><value>速度限制</value></data>
+  <data name="AddTorrentLimitsGroupDescription.Text" xml:space="preserve"><value>下载和上传限制</value></data>
+  <data name="AddTorrentOtherGroupTitle.Text" xml:space="preserve"><value>其他</value></data>
+  <data name="AddTorrentOtherGroupDescription.Text" xml:space="preserve"><value>原始链接和额外的托伦特文件</value></data>
+  <data name="AddTorrent_MetadataNotLoaded" xml:space="preserve"><value>未加载的代码</value></data>
+  <data name="AddTorrentFilesTitle.Text" xml:space="preserve"><value>文件</value></data>
+  <data name="AddTorrent_MetadataReady" xml:space="preserve"><value>Metadata loaded. 选择要下载的文件。</value></data>
+  <data name="AddTorrentBrowseFile.Content" xml:space="preserve"><value>添加 .torrent ...</value></data>
+  <data name="AddTorrentFilesFilter.PlaceholderText" xml:space="preserve"><value>过滤文件...</value></data>
+  <data name="AddTorrentFileNameHeader.Text" xml:space="preserve"><value>名称</value></data>
+  <data name="AddTorrentFileSizeHeader.Text" xml:space="preserve"><value>总大小</value></data>
+  <data name="AddTorrentFilePriorityHeader.Text" xml:space="preserve"><value>优先级</value></data>
+  <data name="AddTorrentPriorityDoNotDownload.Content" xml:space="preserve"><value>不下载</value></data>
+  <data name="AddTorrentPriorityNormal.Content" xml:space="preserve"><value>普通</value></data>
+  <data name="AddTorrentPriorityHigh.Content" xml:space="preserve"><value>高</value></data>
+  <data name="AddTorrentPriorityMaximum.Content" xml:space="preserve"><value>最大</value></data>
+  <data name="CommonNotAvailable" xml:space="preserve"><value>N / A</value></data>
+  <data name="CommonAdd.Content" xml:space="preserve"><value>添加</value></data>
+  <data name="SearchPattern.PlaceholderText" xml:space="preserve"><value>搜索模式</value></data>
+  <data name="SearchCategoryAll.Content" xml:space="preserve"><value>所有类别</value></data>
+  <data name="SearchCategoryMovies.Content" xml:space="preserve"><value>电影</value></data>
+  <data name="SearchCategoryTv.Content" xml:space="preserve"><value>电视节目</value></data>
+  <data name="SearchCategoryMusic.Content" xml:space="preserve"><value>音乐</value></data>
+  <data name="SearchCategoryGames.Content" xml:space="preserve"><value>游戏</value></data>
+  <data name="SearchCategorySoftware.Content" xml:space="preserve"><value>软件</value></data>
+  <data name="SearchAllPlugins.PlaceholderText" xml:space="preserve"><value>所有插件</value></data>
+  <data name="SearchButton.Content" xml:space="preserve"><value>搜索</value></data>
+  <data name="SearchStop.Content" xml:space="preserve"><value>停止</value></data>
+  <data name="SearchDownload.Content" xml:space="preserve"><value>下载</value></data>
+  <data name="SearchPlugins.Content" xml:space="preserve"><value>搜索插件</value></data>
+  <data name="SearchColumnLeechers.Header" xml:space="preserve"><value>读者</value></data>
+  <data name="SearchColumnEngine.Header" xml:space="preserve"><value>发动机</value></data>
+  <data name="RssNewFeed.Label" xml:space="preserve"><value>新食物</value></data>
+  <data name="RssNewFolder.Label" xml:space="preserve"><value>新文件夹</value></data>
+  <data name="RssRefresh.Label" xml:space="preserve"><value>刷新</value></data>
+  <data name="RssRemove.Label" xml:space="preserve"><value>移除</value></data>
+  <data name="RssRules.Label" xml:space="preserve"><value>RSS 规则</value></data>
+  <data name="RssFeeds.Text" xml:space="preserve"><value>食物</value></data>
+  <data name="RssArticles.Text" xml:space="preserve"><value>文章</value></data>
+  <data name="RssOpenLink.Content" xml:space="preserve"><value>开放链接</value></data>
+  <data name="AddTorrent_LoadingMetadata" xml:space="preserve"><value>加载多伦多数据</value></data>
+  <data name="AddTorrent_MetadataFailed" xml:space="preserve"><value>托伦特的代码无法加载。</value></data>
+  <data name="AddTorrent_MetadataCancelled" xml:space="preserve"><value>数据代码的加载停止了。</value></data>
+  <data name="AddTorrentStopPreview.Content" xml:space="preserve"><value>停止</value></data>
+  <data name="AddTorrent_SourceRequired" xml:space="preserve"><value>添加至少一个 .torrent 文件、URL 或磁性链接。</value></data>
+  <data name="AddTorrent_ClearUnwantedFiles" xml:space="preserve"><value>取消勾选不想下载的文件。</value></data>
+  <data name="AddTorrent_LocalPrioritiesHint" xml:space="preserve"><value>上传 .torrent 文件优先事项可以在添加后从文件选项卡中更改。</value></data>
+  <data name="AddTorrent_File" xml:space="preserve"><value>文件</value></data>
+  <data name="AddTorrent_Files" xml:space="preserve"><value>文件</value></data>
+  <data name="Common_Apply" xml:space="preserve"><value>应用</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Common_Delete" xml:space="preserve"><value>删除</value></data>
+  <data name="Common_Confirm" xml:space="preserve"><value>确认</value></data>
+  <data name="Common_OK" xml:space="preserve"><value>好吧</value></data>
+  <data name="Dialog_LocalFilesUnavailableTitle" xml:space="preserve"><value>當地檔案不可用</value></data>
+  <data name="Dialog_LocalFilesUnavailableMessage" xml:space="preserve"><value>WinBitTorrent 只能为管理的本地背景打开文件夹。</value></data>
+  <data name="Dialog_DestinationUnavailableTitle" xml:space="preserve"><value>目的地文件夹不可用</value></data>
+  <data name="Dialog_ReportedSavePath" xml:space="preserve"><value>Backend 报告 拯救路径</value></data>
+  <data name="Dialog_DownloadPath" xml:space="preserve"><value>下载路径</value></data>
+  <data name="Dialog_PathUnavailableReason" xml:space="preserve"><value>路径可能还没有存在,或者托伦特代数据尚未完成同步。</value></data>
+  <data name="Category_Uncategorized" xml:space="preserve"><value>未分类</value></data>
+  <data name="Category_New" xml:space="preserve"><value>新类别...</value></data>
+  <data name="Dialog_ActionFailedTitle" xml:space="preserve"><value>行动失败</value></data>
+  <data name="Dialog_CategoryName" xml:space="preserve"><value>类别名称</value></data>
+  <data name="Dialog_DefaultSavePath" xml:space="preserve"><value>假设保存路径</value></data>
+  <data name="Dialog_NewCategory" xml:space="preserve"><value>新类别</value></data>
+  <data name="Dialog_EditCategory" xml:space="preserve"><value>编辑类别</value></data>
+  <data name="Dialog_DeleteCategory" xml:space="preserve"><value>删除类别?</value></data>
+  <data name="Dialog_DeleteCategoryMessage" xml:space="preserve"><value>“{0}”中的种子将变为未分类。</value></data>
+  <data name="Dialog_CreateTags" xml:space="preserve"><value>创建标签</value></data>
+  <data name="Dialog_CommaSeparatedTags" xml:space="preserve"><value>Comma 分离标签名称</value></data>
+  <data name="Dialog_DeleteTag" xml:space="preserve"><value>删除标签?</value></data>
+  <data name="Dialog_DeleteTagMessage" xml:space="preserve"><value>将“{0}”从所有 torrents 删除?</value></data>
+  <data name="Dialog_TorrentTags" xml:space="preserve"><value>托伦特标签</value></data>
+  <data name="Dialog_DownloadLimit" xml:space="preserve"><value>下载限制(KiB/s,0 = 无限)</value></data>
+  <data name="Dialog_UploadLimit" xml:space="preserve"><value>上载限制(KiB/s,0 = 无限)</value></data>
+  <data name="Dialog_TorrentRateLimits" xml:space="preserve"><value>托伦特利率限制</value></data>
+  <data name="Dialog_RatioLimit" xml:space="preserve"><value>分享率上限（-1 = 使用全局设置）</value></data>
+  <data name="Dialog_SeedingTimeLimit" xml:space="preserve"><value>做种时间上限（分钟，-1 = 使用全局设置）</value></data>
+  <data name="Dialog_InactiveSeedingTime" xml:space="preserve"><value>做种空闲时间（分钟，-1 = 使用全局设置）</value></data>
+  <data name="Dialog_ShareLimits" xml:space="preserve"><value>分享限制</value></data>
+  <data name="Dialog_RenameTorrent" xml:space="preserve"><value>名称:Torrent</value></data>
+  <data name="Dialog_NewName" xml:space="preserve"><value>新名字</value></data>
+  <data name="Dialog_SetTorrentLocation" xml:space="preserve"><value>设置 torrent 位置</value></data>
+  <data name="Dialog_ServerPath" xml:space="preserve"><value>路在托伦特后端</value></data>
+  <data name="Dialog_AddTrackers" xml:space="preserve"><value>添加跟踪器</value></data>
+  <data name="Dialog_TrackerPerLine" xml:space="preserve"><value>一条路线 URL 跟踪器</value></data>
+  <data name="Dialog_AddHttpSources" xml:space="preserve"><value>添加 HTTP 来源</value></data>
+  <data name="Dialog_UrlPerLine" xml:space="preserve"><value>一条线的URL</value></data>
+  <data name="Dialog_PreviewUnavailable" xml:space="preserve"><value>预览不可用</value></data>
+  <data name="Dialog_SelectDownloadedFile" xml:space="preserve"><value>首先,在“文件”选项卡中选择下载的文件。</value></data>
+  <data name="Dialog_DownloadedFileNotFound" xml:space="preserve"><value>下载的文件没有在本地找到。</value></data>
+  <data name="Dialog_ExpectedPath" xml:space="preserve"><value>预期之路</value></data>
+  <data name="Dialog_AlsoDeleteFiles" xml:space="preserve"><value>同时删除磁盘上的文件</value></data>
+  <data name="Dialog_AlsoDeleteSourceFile" xml:space="preserve"><value>此外,删除已添加的 .torrent 文件</value></data>
+  <data name="Dialog_DeleteSelectedTorrents" xml:space="preserve"><value>删除所选的 {0} 个种子？</value></data>
+  <data name="Filter_Uncategorized" xml:space="preserve"><value>未分类</value></data>
+  <data name="Log_Blocked" xml:space="preserve"><value>封锁</value></data>
+  <data name="Log_Allowed" xml:space="preserve"><value>允许</value></data>
+  <data name="Log_Normal" xml:space="preserve"><value>普通</value></data>
+  <data name="Log_Information" xml:space="preserve"><value>信息</value></data>
+  <data name="Log_Warning" xml:space="preserve"><value>警告</value></data>
+  <data name="Log_Critical" xml:space="preserve"><value>批评</value></data>
+  <data name="LogNormal.Content" xml:space="preserve"><value>普通</value></data>
+  <data name="LogInformation.Content" xml:space="preserve"><value>信息</value></data>
+  <data name="LogWarning.Content" xml:space="preserve"><value>警告</value></data>
+  <data name="LogCritical.Content" xml:space="preserve"><value>批评</value></data>
+  <data name="CommonRefresh.Content" xml:space="preserve"><value>刷新</value></data>
+  <data name="LogClear.Content" xml:space="preserve"><value>清晰的视野</value></data>
+  <data name="LogGeneralTab.Header" xml:space="preserve"><value>一般LOG</value></data>
+  <data name="LogPeerTab.Header" xml:space="preserve"><value>对等节点日志</value></data>
+  <data name="LogHeaderTime.Text" xml:space="preserve"><value>时间</value></data>
+  <data name="LogHeaderLevel.Text" xml:space="preserve"><value>水平</value></data>
+  <data name="LogHeaderIp.Text" xml:space="preserve"><value>IP 地址</value></data>
+  <data name="LogHeaderAction.Text" xml:space="preserve"><value>行动</value></data>
+  <data name="LogHeaderReason.Text" xml:space="preserve"><value>理由</value></data>
+  <data name="ProfilesWindow.Title" xml:space="preserve"><value>服务器档案</value></data>
+  <data name="ProfilesTitle.Text" xml:space="preserve"><value>配置文件</value></data>
+  <data name="CommonNew.Content" xml:space="preserve"><value>新建</value></data>
+  <data name="CommonDelete.Content" xml:space="preserve"><value>删除</value></data>
+  <data name="CommonClose.Content" xml:space="preserve"><value>关闭</value></data>
+  <data name="CommonSave.Content" xml:space="preserve"><value>保存</value></data>
+  <data name="ProfileConnection.Text" xml:space="preserve"><value>连接</value></data>
+  <data name="ProfileName.Header" xml:space="preserve"><value>个人资料名称</value></data>
+  <data name="ProfileAddress.Header" xml:space="preserve"><value>服务器地址</value></data>
+  <data name="ProfileAuthentication.Header" xml:space="preserve"><value>身份验证</value></data>
+  <data name="ProfileUserPassword.Content" xml:space="preserve"><value>用户名和密码</value></data>
+  <data name="ProfileApiKey.Content" xml:space="preserve"><value>带火钥匙</value></data>
+  <data name="ProfileUsername.Header" xml:space="preserve"><value>用户名</value></data>
+  <data name="ProfileSecret.Header" xml:space="preserve"><value>密码或 API 密钥</value></data>
+  <data name="ProfileFingerprint.Header" xml:space="preserve"><value>Pinned TLS 证书 SHA-256 指纹(可选)</value></data>
+  <data name="ProfileTrustFingerprint.Content" xml:space="preserve"><value>我确认并明确信任这个证书指纹</value></data>
+  <data name="ProfileSecretsProtected.Title" xml:space="preserve"><value>秘密被保护</value></data>
+  <data name="ProfileSecretsProtected.Message" xml:space="preserve"><value>密码和 API 密钥存储在 Windows Credential Manager 中,从 JSON 个人资料中分开。</value></data>
+  <data name="ProfileSaveConnect.Content" xml:space="preserve"><value>保存和连接</value></data>
+  <data name="CreateTorrentWindow.Title" xml:space="preserve"><value>创建Torrent</value></data>
+  <data name="CreateTorrentTitle.Text" xml:space="preserve"><value>创建新的Torrent</value></data>
+  <data name="CreateTorrentSource.Header" xml:space="preserve"><value>源文件或文件夹</value></data>
+  <data name="CommonFile.Content" xml:space="preserve"><value>文件...</value></data>
+  <data name="CommonFolder.Content" xml:space="preserve"><value>文件夹...</value></data>
+  <data name="CreateTorrentOutput.Header" xml:space="preserve"><value>输出 .torrent 文件</value></data>
+  <data name="CreateTorrentTrackers.Header" xml:space="preserve"><value>跟踪 URL(每行一个,白线开始一个新的层次)</value></data>
+  <data name="CreateTorrentComment.Header" xml:space="preserve"><value>注释</value></data>
+  <data name="CreateTorrentPieceSize.Header" xml:space="preserve"><value>零件大小</value></data>
+  <data name="ChoiceAutomatic.Content" xml:space="preserve"><value>自动</value></data>
+  <data name="CreateTorrentPrivate.Content" xml:space="preserve"><value>特殊的Torrent</value></data>
+  <data name="CreateTorrentSeed.Content" xml:space="preserve"><value>开始做种</value></data>
+  <data name="CreateTorrentReady.Text" xml:space="preserve"><value>准备好</value></data>
+  <data name="CommonCreate.Content" xml:space="preserve"><value>创建</value></data>
+  <data name="CookiesWindow.Title" xml:space="preserve"><value>饼干</value></data>
+  <data name="CookiesTitle.Text" xml:space="preserve"><value>Backend 饼干</value></data>
+  <data name="CookiesJson.Header" xml:space="preserve"><value>JSON Cookie 收藏</value></data>
+  <data name="CookiesSave.Content" xml:space="preserve"><value>保存Cookies</value></data>
+  <data name="SearchPluginsWindow.Title" xml:space="preserve"><value>搜索插件</value></data>
+  <data name="SearchPluginsTitle.Text" xml:space="preserve"><value>搜索插件</value></data>
+  <data name="PluginsInstall.Content" xml:space="preserve"><value>安装...</value></data>
+  <data name="PluginsUninstall.Content" xml:space="preserve"><value>解除</value></data>
+  <data name="PluginsEnable.Content" xml:space="preserve"><value>启用</value></data>
+  <data name="PluginsDisable.Content" xml:space="preserve"><value>禁用</value></data>
+  <data name="PluginsUpdate.Content" xml:space="preserve"><value>查看更新</value></data>
+  <data name="RssRulesWindow.Title" xml:space="preserve"><value>RSS 下载规则</value></data>
+  <data name="RssRulesListTitle.Text" xml:space="preserve"><value>规则</value></data>
+  <data name="RssRuleTitle.Text" xml:space="preserve"><value>自动下载规则</value></data>
+  <data name="RssRuleName.Header" xml:space="preserve"><value>规则名称</value></data>
+  <data name="RssRuleEnabled.Header" xml:space="preserve"><value>允许</value></data>
+  <data name="RssRuleMustContain.Header" xml:space="preserve"><value>必须包含</value></data>
+  <data name="RssRuleMustContain.PlaceholderText" xml:space="preserve"><value>由&lt;unk&gt;分开的词语</value></data>
+  <data name="RssRuleMustNotContain.Header" xml:space="preserve"><value>不得包含</value></data>
+  <data name="RssRuleEpisode.Header" xml:space="preserve"><value>集片 Filter</value></data>
+  <data name="RssRuleCategory.Header" xml:space="preserve"><value>分类</value></data>
+  <data name="RssRuleFeeds.Header" xml:space="preserve"><value>适用于食物的规则</value></data>
+  <data name="RssRuleFeeds.PlaceholderText" xml:space="preserve"><value>每行输入一个订阅源路径，留空则包含所有订阅源。</value></data>
+  <data name="RssRuleSavePath.Header" xml:space="preserve"><value>存储到另一个目录</value></data>
+  <data name="RssRuleRegex.Content" xml:space="preserve"><value>使用常规表达式</value></data>
+  <data name="RssRuleSmartFilter.Content" xml:space="preserve"><value>使用智能节点过滤器</value></data>
+  <data name="RssRulePaused.Content" xml:space="preserve"><value>添加 Torrents 停止</value></data>
+  <data name="RssRuleSave.Content" xml:space="preserve"><value>保存规则</value></data>
+  <data name="WindowTitle_AddTorrent" xml:space="preserve"><value>添加种子</value></data>
+  <data name="WindowTitle_Cookies" xml:space="preserve"><value>饼干</value></data>
+  <data name="WindowTitle_CreateTorrent" xml:space="preserve"><value>创建Torrent</value></data>
+  <data name="WindowTitle_Profiles" xml:space="preserve"><value>服务器档案</value></data>
+  <data name="WindowTitle_RssRules" xml:space="preserve"><value>RSS 下载规则</value></data>
+  <data name="WindowTitle_SearchPlugins" xml:space="preserve"><value>搜索插件</value></data>
+  <data name="WindowTitle_Settings" xml:space="preserve"><value>设置</value></data>
+  <data name="Tray_Show" xml:space="preserve"><value>查看WinBitTorrent</value></data>
+  <data name="Tray_Hide" xml:space="preserve"><value>隐藏 WinBitTorrent</value></data>
+  <data name="Tray_AddTorrentFile" xml:space="preserve"><value>添加 Torrent 文件</value></data>
+  <data name="Tray_AddTorrentLink" xml:space="preserve"><value>添加 Torrent Link</value></data>
+  <data name="Tray_AlternativeSpeedLimits" xml:space="preserve"><value>替代速度限制</value></data>
+  <data name="Tray_GlobalSpeedLimits" xml:space="preserve"><value>全球速度限制</value></data>
+  <data name="Tray_StartAll" xml:space="preserve"><value>回复全部</value></data>
+  <data name="Tray_StopAll" xml:space="preserve"><value>休息一切</value></data>
+  <data name="Tray_Options" xml:space="preserve"><value>选项…</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>退出 WinBitTorrent</value></data>
+  <data name="TrackersMenu.Text" xml:space="preserve"><value>Tracker 搜索</value></data>
+  <data name="TrackersTab.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="TrackerPickerTitle.Text" xml:space="preserve"><value>Tracker 搜索</value></data>
+  <data name="TrackerPickerSubtitle.Text" xml:space="preserve"><value>选择一个跟踪器. 更多供应商可以随后添加。</value></data>
+  <data name="TrackerBackText.Text" xml:space="preserve"><value>所有跟踪器</value></data>
+  <data name="TrackerBackSearchText.Text" xml:space="preserve"><value>所有跟踪器</value></data>
+  <data name="TrackerLoginTitle.Text" xml:space="preserve"><value>登录到 RuTracker</value></data>
+  <data name="TrackerLoginSubtitle.Text" xml:space="preserve"><value>您的身份证在 Windows Credential Manager 中安全保存。</value></data>
+  <data name="TrackerUserName.Header" xml:space="preserve"><value>用户名</value></data>
+  <data name="TrackerPassword.Header" xml:space="preserve"><value>密码</value></data>
+  <data name="TrackerProxySwitch.Header" xml:space="preserve"><value>RuTracker 代理</value></data>
+  <data name="TrackerProxySwitch.OnContent" xml:space="preserve"><value>开</value></data>
+  <data name="TrackerProxySwitch.OffContent" xml:space="preserve"><value>关</value></data>
+  <data name="TrackerProxyHint.Text" xml:space="preserve"><value>使用官方 RuTracker 浏览器扩展的代理:</value></data>
+  <data name="TrackerSignIn.Content" xml:space="preserve"><value>登记在</value></data>
+  <data name="TrackerBrowserSignIn.Content" xml:space="preserve"><value>通过浏览器登录 / solve captcha</value></data>
+  <data name="TrackerBrowserBackText.Text" xml:space="preserve"><value>所有跟踪器</value></data>
+  <data name="TrackerSecureLoginTitle.Text" xml:space="preserve"><value>安全登录 RuTracker</value></data>
+  <data name="TrackerBrowserHint.Text" xml:space="preserve"><value>登录并完成 captcha. WinBitTorrent 将自动识别会议。</value></data>
+  <data name="TrackerBrowserComplete.Content" xml:space="preserve"><value>查看签名</value></data>
+  <data name="TrackerBrowserBlockedTitle.Text" xml:space="preserve"><value>登录页面没有加载</value></data>
+  <data name="TrackerBrowserBlockedHint.Text" xml:space="preserve"><value>跟踪器通常被互联网提供商阻止,然后在下面的跟踪器转换并再次尝试。</value></data>
+  <data name="TrackerBrowserRetry.Content" xml:space="preserve"><value>重新加载页面</value></data>
+  <data name="TrackerBrowserResetSession.Content" xml:space="preserve"><value>再次登记</value></data>
+  <data name="Tracker_BrowserSessionRejected" xml:space="preserve"><value>跟踪器不接受保存的会议. 使用“重新登录”来清除它。</value></data>
+  <data name="TrackerBrowserLoadingText.Text" xml:space="preserve"><value>打开签名页面......</value></data>
+  <data name="Tracker_BrowserLoadTimedOut" xml:space="preserve"><value>跟踪器在25秒内没有响应。</value></data>
+  <data name="Tracker_BrowserProxyUnavailable" xml:space="preserve"><value>Proxy 不能适用于登录浏览器,所以它直接连接: {0}</value></data>
+  <data name="TrackerQuery.PlaceholderText" xml:space="preserve"><value>查找Tracker</value></data>
+  <data name="TrackerSearch.Content" xml:space="preserve"><value>搜索</value></data>
+  <data name="TrackerStop.Content" xml:space="preserve"><value>停止</value></data>
+  <data name="TrackerColumnPublished.Header" xml:space="preserve"><value>添加</value></data>
+  <data name="TrackerOpenTopic.Content" xml:space="preserve"><value>开放主题</value></data>
+  <data name="TrackerDownload.Content" xml:space="preserve"><value>下载</value></data>
+  <data name="TrackerSignOut.Content" xml:space="preserve"><value>登记</value></data>
+  <data name="Tracker_EnterCredentials" xml:space="preserve"><value>输入您的用户名和密码。</value></data>
+  <data name="Tracker_SigningIn" xml:space="preserve"><value>签名在...</value></data>
+  <data name="Tracker_BrowserLoginStatus" xml:space="preserve"><value>完整登录和嵌入式浏览器中的任何 captcha。</value></data>
+  <data name="Tracker_ImportingBrowserSession" xml:space="preserve"><value>查看 RuTracker 會議</value></data>
+  <data name="Tracker_SessionExpired" xml:space="preserve"><value>RuTracker 会话已过期。请重新登录。</value></data>
+  <data name="Tracker_BrowserOpenFailed" xml:space="preserve"><value>无法打开 RuTracker 登录页面: {0}</value></data>
+  <data name="Tracker_BrowserNotSignedIn" xml:space="preserve"><value>登录尚未完成,请输入您的身份证并完成 captcha。</value></data>
+  <data name="Tracker_BrowserNavigationBlocked" xml:space="preserve"><value>只有 RuTracker 登录页面在这里可用。</value></data>
+  <data name="Tracker_BrowserNavigationFailed" xml:space="preserve"><value>登录页面无法上传: {0}</value></data>
+  <data name="Tracker_WaitingForBrowserLogin" xml:space="preserve"><value>正在等待登录 RuTracker…</value></data>
+  <data name="Tracker_BrowserSessionReadFailed" xml:space="preserve"><value>無法檢查 RuTracker 會議: {0}</value></data>
+  <data name="Tracker_Ready" xml:space="preserve"><value>准备好</value></data>
+  <data name="Tracker_SearchingNamed" xml:space="preserve"><value>搜尋 {0}...</value></data>
+  <data name="Tracker_SeasonQuerySuffix" xml:space="preserve"><value>季節 {0}</value></data>
+  <data name="Tracker_ResultCount" xml:space="preserve"><value>结果: {0}</value></data>
+  <data name="Tracker_QBittorrentRequired" xml:space="preserve"><value>在下载之前连接到托伦特备份。</value></data>
+  <data name="Tracker_Downloading" xml:space="preserve"><value>下载 torrent 文件</value></data>
+  <data name="Tracker_Added" xml:space="preserve"><value>托伦特添加。</value></data>
+  <data name="Tracker_AddWindowReady" xml:space="preserve"><value>Torrent 文件下载. 评论添加选项。</value></data>
+  <data name="Tracker_MagnetReady" xml:space="preserve"><value>磁铁链接准备好了. 评论添加选项。</value></data>
+  <data name="Tracker_SignedOut" xml:space="preserve"><value>已登录!与另一个帐户登录。</value></data>
+  <data name="CatalogFeaturedTitle.Text" xml:space="preserve"><value>搜索电影</value></data>
+  <data name="TrackersSectionTitle.Text" xml:space="preserve"><value>Tracker</value></data>
+  <data name="CatalogBackToSourcesText.Text" xml:space="preserve"><value>来源</value></data>
+  <data name="TrackerBackToTitle.Content" xml:space="preserve"><value>回到标题</value></data>
+  <data name="CatalogQuery.PlaceholderText" xml:space="preserve"><value>搜索电影和电视节目</value></data>
+  <data name="Catalog_Section_Trending" xml:space="preserve"><value>今天的趋势</value></data>
+  <data name="Catalog_Section_PopularMovies" xml:space="preserve"><value>受欢迎电影</value></data>
+  <data name="Catalog_Section_PopularTv" xml:space="preserve"><value>流行的电视节目</value></data>
+  <data name="Catalog_Section_TopRatedMovies" xml:space="preserve"><value>顶级评级电影</value></data>
+  <data name="Catalog_Section_TopRatedTv" xml:space="preserve"><value>顶级电视节目</value></data>
+  <data name="Catalog_Section_NowPlaying" xml:space="preserve"><value>现在在剧院</value></data>
+  <data name="Catalog_Section_Upcoming" xml:space="preserve"><value>即将到来</value></data>
+  <data name="Catalog_Section_OnTheAir" xml:space="preserve"><value>电视节目在空中</value></data>
+  <data name="CatalogSimilarTitle.Text" xml:space="preserve"><value>类似的标题</value></data>
+  <data name="CatalogDetailsHeading.Text" xml:space="preserve"><value>详情</value></data>
+  <data name="CatalogTrackerPickerTitle.Text" xml:space="preserve"><value>选择跟踪器</value></data>
+  <data name="Catalog_DirectorLabel" xml:space="preserve"><value>导演</value></data>
+  <data name="Catalog_CreatorsLabel" xml:space="preserve"><value>创造者</value></data>
+  <data name="CatalogSeasonLabel.Text" xml:space="preserve"><value>季节</value></data>
+  <data name="Catalog_SeasonLabel" xml:space="preserve"><value>季节 {0}</value></data>
+  <data name="Catalog_EpisodeCountShort" xml:space="preserve"><value>{0} 集</value></data>
+  <data name="CatalogBackText.Text" xml:space="preserve"><value>目录</value></data>
+  <data name="CatalogCastLabel.Text" xml:space="preserve"><value>卡斯特:</value></data>
+  <data name="CatalogDownload.Content" xml:space="preserve"><value>下载</value></data>
+  <data name="CatalogWatch.Content" xml:space="preserve"><value>观看</value></data>
+  <data name="Catalog_NotConfigured" xml:space="preserve"><value>在 Settings &gt; Catalog 中设置 TMDB API 键,以便下载电影/电视目录。</value></data>
+  <data name="CatalogNavHome.Content" xml:space="preserve"><value>家</value></data>
+  <data name="CatalogNavMovies.Content" xml:space="preserve"><value>电影</value></data>
+  <data name="CatalogNavTv.Content" xml:space="preserve"><value>电视节目</value></data>
+  <data name="CatalogNavFavorites.Content" xml:space="preserve"><value>喜爱</value></data>
+  <data name="CatalogFavoritesEmpty.Text" xml:space="preserve"><value>没有图标,打开一个标题并将其添加到最喜欢的。</value></data>
+  <data name="Catalog_AddFavorite" xml:space="preserve"><value>添加到喜爱</value></data>
+  <data name="Catalog_RemoveFavorite" xml:space="preserve"><value>最喜欢的</value></data>
+  <data name="Catalog_WatchUnavailable" xml:space="preserve"><value>首先下载标题来观看。</value></data>
+  <data name="Catalog_RuntimeMinutes" xml:space="preserve"><value>{0} 分钟</value></data>
+  <data name="Catalog_SeasonCount" xml:space="preserve"><value>{0}个季节</value></data>
+  <data name="SettingsCatalog.Content" xml:space="preserve"><value>目录</value></data>
+  <data name="SettingsSection_Catalog" xml:space="preserve"><value>目录</value></data>
+  <data name="Setting_catalog_tmdb_apiKey" xml:space="preserve"><value>TMDB API 密钥</value></data>
+  <data name="Setting_catalog_tmdb_apiKey_Description" xml:space="preserve"><value>从 themoviedb.org 免费 API 密钥,用于上传电影/电视目录. 你需要自己登记在 themoviedb.org 并创建密钥 - WinBitTorrent 不能为你这样做。</value></data>
+  <data name="Settings_GetTmdbKey" xml:space="preserve"><value>点火钥匙......</value></data>
+  <data name="DuplicateTorrent_Title" xml:space="preserve"><value>多伦多已经存在了</value></data>
+  <data name="DuplicateTorrent_Message" xml:space="preserve"><value>Torrent '{0}' 已经在转会列表中,你想从新来源合并跟踪器吗?</value></data>
+  <data name="DuplicateTorrent_Private" xml:space="preserve"><value>Torrent '{0}' 是私人,其跟踪器不能合并。</value></data>
+  <data name="Connection_NotConnected" xml:space="preserve"><value>不连接到一个托伦特背景。</value></data>
+  <data name="Settings_NotConnectedTitle" xml:space="preserve"><value>Torrent Backend 不连接</value></data>
+  <data name="Settings_NotConnectedMessage" xml:space="preserve"><value>连接到 torrent 背景,以查看并更改这些设置。</value></data>
+  <data name="Settings_AppliedVerified" xml:space="preserve"><value>设置已被应用并由后端验证。</value></data>
+  <data name="Settings_VerificationFailed" xml:space="preserve"><value>背景不适用于此设置: {0}</value></data>
+  <data name="SettingsConnection_ProtocolTitle" xml:space="preserve"><value>协议和听门</value></data>
+  <data name="SettingsConnection_ProtocolDescription" xml:space="preserve"><value>控制对等节点如何连接到此客户端。端口设为 0 时，由操作系统选择可用端口。</value></data>
+  <data name="SettingsConnection_LimitsTitle" xml:space="preserve"><value>连接限制</value></data>
+  <data name="SettingsConnection_LimitsDescription" xml:space="preserve"><value>输入 -1 表示不限制。较低的上限有助于减轻路由器负载和内存占用。</value></data>
+  <data name="SettingsConnection_ProxyTitle" xml:space="preserve"><value>Proxy 服务器</value></data>
+  <data name="SettingsConnection_ProxyDescription" xml:space="preserve"><value>选择哪个 torrent 流量通过 proxy 进行路由。</value></data>
+  <data name="SettingsConnection_I2pTitle" xml:space="preserve"><value>I2P(实验)</value></data>
+  <data name="SettingsConnection_I2pDescription" xml:space="preserve"><value>需要一个运行的I2P路由器与SAM桥。</value></data>
+  <data name="SettingsConnection_FilterTitle" xml:space="preserve"><value>IP 过滤</value></data>
+  <data name="SettingsConnection_FilterDescription" xml:space="preserve"><value>手动上传兼容的过滤列表或阻止个别地址。</value></data>
+  <data name="SettingsConnection_RandomPort" xml:space="preserve"><value>随机港口</value></data>
+  <data name="Setting_bittorrent_protocol" xml:space="preserve"><value>对等节点连接协议</value></data>
+  <data name="Setting_max_connec" xml:space="preserve"><value>全局最大连接数（-1 = 不限制）</value></data>
+  <data name="Setting_max_connec_per_torrent" xml:space="preserve"><value>每个种子的最大连接数（-1 = 不限制）</value></data>
+  <data name="Setting_max_uploads" xml:space="preserve"><value>全局最大上传槽数（-1 = 不限制）</value></data>
+  <data name="Setting_max_uploads_per_torrent" xml:space="preserve"><value>每个种子的最大上传槽数（-1 = 不限制）</value></data>
+  <data name="Setting_proxy_hostname_lookup" xml:space="preserve"><value>通过proxy解决主机名称</value></data>
+  <data name="Setting_proxy_auth_enabled" xml:space="preserve"><value>Proxy 需要验证</value></data>
+  <data name="Setting_proxy_username" xml:space="preserve"><value>Proxy 用户名</value></data>
+  <data name="Setting_proxy_password" xml:space="preserve"><value>Proxy 密码</value></data>
+  <data name="Setting_proxy_bittorrent" xml:space="preserve"><value>使用 Proxy for BitTorrent 流量</value></data>
+  <data name="Setting_proxy_peer_connections" xml:space="preserve"><value>对等节点连接使用代理</value></data>
+  <data name="Setting_proxy_rss" xml:space="preserve"><value>使用 proxy for RSS</value></data>
+  <data name="Setting_proxy_misc" xml:space="preserve"><value>使用 Proxy 通用流量</value></data>
+  <data name="Setting_i2p_enabled" xml:space="preserve"><value>可用 I2P</value></data>
+  <data name="Setting_i2p_address" xml:space="preserve"><value>I2P SAM 桥梁主机</value></data>
+  <data name="Setting_i2p_port" xml:space="preserve"><value>I2P SAM 桥梁</value></data>
+  <data name="Setting_i2p_mixed_mode" xml:space="preserve"><value>允许 I2P torrents (混合模式) 的常规对称</value></data>
+  <data name="Setting_ip_filter_enabled" xml:space="preserve"><value>IP 过滤器</value></data>
+  <data name="Setting_ip_filter_path" xml:space="preserve"><value>IP 过滤文件( .dat , .p2p , .p2b )</value></data>
+  <data name="Setting_ip_filter_trackers" xml:space="preserve"><value>将 IP 过滤器应用到跟踪器</value></data>
+  <data name="Setting_banned_IPs" xml:space="preserve"><value>手动禁止的 IP 地址(一行)</value></data>
+  <data name="Setting_random_port_Description" xml:space="preserve"><value>每次后端启动时都会通过固定端口进行自动选择。</value></data>
+  <data name="Setting_proxy_password_Description" xml:space="preserve"><value>Backend 存储此密码,无加密。</value></data>
+  <data name="Setting_proxy_peer_connections_Description" xml:space="preserve"><value>允许此防止直接对手连接,当 BitTorrent 投标活动时。</value></data>
+  <data name="Setting_i2p_mixed_mode_Description" xml:space="preserve"><value>混合模式可以连接到常规的 IP 对手,因此不提供 I2P 匿名性。</value></data>
+  <data name="Setting_ip_filter_path_RemoteDescription" xml:space="preserve"><value>在远程托伦特服务器上输入可访问的路径。</value></data>
+  <data name="Choice_ProtocolBoth" xml:space="preserve"><value>TCP 和 μTP</value></data>
+  <data name="Choice_ProtocolTcp" xml:space="preserve"><value>TCP 仅限</value></data>
+  <data name="Choice_ProtocolUtp" xml:space="preserve"><value>只有MTP</value></data>
+  <data name="AddTorrent_PriorityMixed" xml:space="preserve"><value>混合</value></data>
+  <data name="FilesExpandAll.Content" xml:space="preserve"><value>扩展所有</value></data>
+  <data name="FilesCollapseAll.Content" xml:space="preserve"><value>全部崩溃</value></data>
+  <data name="FilesPriority.Content" xml:space="preserve"><value>优先级</value></data>
+  <data name="FilesRemaining.Text" xml:space="preserve"><value>留下</value></data>
+  <data name="FilesAvailability.Text" xml:space="preserve"><value>可用性</value></data>
+  <data name="FilesOpen.Text" xml:space="preserve"><value>开放</value></data>
+  <data name="FilesOpenDestination.Text" xml:space="preserve"><value>打开保存文件夹</value></data>
+  <data name="Files_PriorityMixed" xml:space="preserve"><value>混合</value></data>
+  <data name="Files_SelectItemsFirst" xml:space="preserve"><value>首先选择一个或多个文件或文件夹。</value></data>
+  <data name="Files_PriorityUpdated" xml:space="preserve"><value>优先更新到 {0} 文件。</value></data>
+  <data name="Files_LocalItemUnavailable" xml:space="preserve"><value>所选择的文件或文件夹尚未本地可用。</value></data>
+  <data name="Files_SelectionUpdated" xml:space="preserve"><value>下载选项更新到 {0} 文件。</value></data>
+  <data name="AddTorrent_PriorityTorrentNotFound" xml:space="preserve"><value>Torrent 已添加,但其文件列表尚未提供。</value></data>
+  <data name="AddTorrent_PriorityFilesUnavailable" xml:space="preserve"><value>托伦特被添加,但后端没有返回适用的应用优先事项文件列表。</value></data>
+  <data name="AddTorrent_PriorityVerificationFailed" xml:space="preserve"><value>托伦特被添加,但背景不适用于所有选定的文件优先事项。</value></data>
+  <data name="Settings_EditContextMenu" xml:space="preserve"><value>编辑背景菜单...</value></data>
+  <data name="Settings_EditContextMenuDescription" xml:space="preserve"><value>选择哪个命令菜单显示当你右键单击一个托伦特,并在什么顺序。</value></data>
+  <data name="MenuEditor_Title" xml:space="preserve"><value>背景菜单编辑器</value></data>
+  <data name="MenuEditor_Back" xml:space="preserve"><value>回到设置</value></data>
+  <data name="MenuEditor_Reset" xml:space="preserve"><value>恢复缺陷</value></data>
+  <data name="MenuEditor_Hint" xml:space="preserve"><value>拖动输入重新订购它们,或者在列表之间拖动它们. 点击可用的命令将其添加到菜单中。</value></data>
+  <data name="MenuEditor_Preview" xml:space="preserve"><value>Torrent 背景菜单</value></data>
+  <data name="MenuEditor_Available" xml:space="preserve"><value>可用的命令</value></data>
+  <data name="MenuEditor_AddSeparator" xml:space="preserve"><value>添加分离器</value></data>
+  <data name="MenuEditor_Separator" xml:space="preserve"><value>分隔线</value></data>
+  <data name="MenuEditor_DragHint" xml:space="preserve"><value>拖动移动</value></data>
+  <data name="MenuEditor_RemoveHint" xml:space="preserve"><value>从菜单中删除</value></data>
+  <data name="MenuEditor_DropAdd" xml:space="preserve"><value>添加到菜单</value></data>
+  <data name="MenuEditor_DropRemove" xml:space="preserve"><value>从菜单中删除</value></data>
+  <data name="MenuEditor_MenuEmpty" xml:space="preserve"><value>菜单是空的. 从右侧列表中添加命令 - 一个空的菜单落在默认的一个。</value></data>
+  <data name="MenuEditor_AvailableEmpty" xml:space="preserve"><value>每个命令都在菜单上。</value></data>
+  <data name="Setting_notifications_enabled" xml:space="preserve"><value>顯示原住民 Windows 通知</value></data>
+  <data name="Setting_notifications_torrentAdded" xml:space="preserve"><value>显示添加 torrents 的通知</value></data>
+  <data name="Setting_notifications_enabled_Description" xml:space="preserve"><value>在 Windows 通知中心显示下载完成、种子错误和添加失败等通知。</value></data>
+  <data name="Setting_notifications_torrentAdded_Description" xml:space="preserve"><value>此外,当添加 torrent 时也通知,当自动添加 torrents 时可能会有噪音。</value></data>
+  <data name="Notification_DownloadCompleted_Title" xml:space="preserve"><value>下载完成</value></data>
+  <data name="Notification_DownloadCompleted_Message" xml:space="preserve"><value>“{0}”已完成下载。</value></data>
+  <data name="Notification_TorrentError_Title" xml:space="preserve"><value>托伦特错误</value></data>
+  <data name="Notification_TorrentError_Message" xml:space="preserve"><value>有一个错误发生在 torrent '{0}'. 查看其状态详细信息。</value></data>
+  <data name="Notification_TorrentAdded_Title" xml:space="preserve"><value>Torrent 添加</value></data>
+  <data name="Notification_TorrentAdded_Message" xml:space="preserve"><value>“{0}”被添加了。</value></data>
+  <data name="Notification_AddFailed_Title" xml:space="preserve"><value>加入Torrent失败</value></data>
+  <data name="Notification_AddFailed_Message" xml:space="preserve"><value>无法添加种子。原因：{0}</value></data>
+  <data name="Dialog_AddTorrentLinks_Title" xml:space="preserve"><value>从链接下载Torrents</value></data>
+  <data name="Dialog_AddTorrentLinks_Label" xml:space="preserve"><value>添加Torrent链接</value></data>
+  <data name="Dialog_AddTorrentLinks_Hint" xml:space="preserve"><value>一行一行(HTTP链接、磁性链接和信息黑客被接受)</value></data>
+  <data name="Dialog_AddTorrentLinks_Primary" xml:space="preserve"><value>继续</value></data>
+  <data name="Dialog_AddTorrentLinks_Required" xml:space="preserve"><value>输入至少一个托伦特链接。</value></data>
+  <data name="Dialog_AddTorrentLinks_Invalid" xml:space="preserve"><value>路线{0}不是有效的托伦特链接或信息黑客。</value></data>
+  <data name="SetupText_Appearance" xml:space="preserve"><value>出現</value></data>
+  <data name="Setup_Appearance.Text" xml:space="preserve"><value>出現</value></data>
+  <data name="SetupText_Downloads" xml:space="preserve"><value>下载</value></data>
+  <data name="Setup_Downloads.Text" xml:space="preserve"><value>下载</value></data>
+  <data name="SetupText_Ready" xml:space="preserve"><value>准备好去</value></data>
+  <data name="Setup_Ready.Text" xml:space="preserve"><value>准备好去</value></data>
+  <data name="SetupText_SystemLabel" xml:space="preserve"><value>系统</value></data>
+  <data name="Setup_SystemLabel.Text" xml:space="preserve"><value>系统</value></data>
+  <data name="SetupText_LightLabel" xml:space="preserve"><value>浅色</value></data>
+  <data name="Setup_LightLabel.Text" xml:space="preserve"><value>浅色</value></data>
+  <data name="SetupText_DarkLabel" xml:space="preserve"><value>深色</value></data>
+  <data name="Setup_DarkLabel.Text" xml:space="preserve"><value>深色</value></data>
+  <data name="SetupText_PreviewTitle" xml:space="preserve"><value>自己在家做</value></data>
+  <data name="Setup_PreviewTitle.Text" xml:space="preserve"><value>自己在家做</value></data>
+  <data name="SetupText_PreviewHint" xml:space="preserve"><value>主题即时更改,您可以在选项中随后更改。</value></data>
+  <data name="Setup_PreviewHint.Text" xml:space="preserve"><value>主题即时更改,您可以在选项中随后更改。</value></data>
+  <data name="SetupText_FolderTitle" xml:space="preserve"><value>您的文件的家</value></data>
+  <data name="Setup_FolderTitle.Text" xml:space="preserve"><value>您的文件的家</value></data>
+  <data name="SetupText_FolderHint" xml:space="preserve"><value>新 torrents 将默认使用此文件夹. 您可以选择每个下载的另一个位置。</value></data>
+  <data name="Setup_FolderHint.Text" xml:space="preserve"><value>新 torrents 将默认使用此文件夹. 您可以选择每个下载的另一个位置。</value></data>
+  <data name="SetupText_Browse" xml:space="preserve"><value>选择文件夹</value></data>
+  <data name="Setup_Browse.Content" xml:space="preserve"><value>选择文件夹</value></data>
+  <data name="SetupText_NotifyTitle" xml:space="preserve"><value>把我留在圈子里</value></data>
+  <data name="Setup_NotifyTitle.Text" xml:space="preserve"><value>把我留在圈子里</value></data>
+  <data name="SetupText_NotifyHint" xml:space="preserve"><value>显示下载完成或需要注意时通知。</value></data>
+  <data name="Setup_NotifyHint.Text" xml:space="preserve"><value>显示下载完成或需要注意时通知。</value></data>
+  <data name="SetupText_StartupTitle" xml:space="preserve"><value>从Windows开始</value></data>
+  <data name="Setup_StartupTitle.Text" xml:space="preserve"><value>从Windows开始</value></data>
+  <data name="SetupText_StartupHint" xml:space="preserve"><value>您登录时自动打开 WinBitTorrent。</value></data>
+  <data name="Setup_StartupHint.Text" xml:space="preserve"><value>您登录时自动打开 WinBitTorrent。</value></data>
+  <data name="SetupText_LinksTitle" xml:space="preserve"><value>打开一个点击的托伦特</value></data>
+  <data name="Setup_LinksTitle.Text" xml:space="preserve"><value>打开一个点击的托伦特</value></data>
+  <data name="SetupText_LinksHint" xml:space="preserve"><value>在 Windows 默认应用程序中选择 WinBitTorrent .torrent 文件和磁性链接。</value></data>
+  <data name="Setup_LinksHint.Text" xml:space="preserve"><value>在 Windows 默认应用程序中选择 WinBitTorrent .torrent 文件和磁性链接。</value></data>
+  <data name="SetupText_DefaultApps" xml:space="preserve"><value>Open Default 應用程式</value></data>
+  <data name="Setup_DefaultApps.Content" xml:space="preserve"><value>Open Default 應用程式</value></data>
+  <data name="SetupText_WindowsHint" xml:space="preserve"><value>Windows 仍然控制着初创和默认应用程序。</value></data>
+  <data name="Setup_WindowsHint.Text" xml:space="preserve"><value>Windows 仍然控制着初创和默认应用程序。</value></data>
+  <data name="SetupText_SummaryTitle" xml:space="preserve"><value>你的设置,在一眼中</value></data>
+  <data name="Setup_SummaryTitle.Text" xml:space="preserve"><value>你的设置,在一眼中</value></data>
+  <data name="SetupText_ReadyHint" xml:space="preserve"><value>一切看起来很好吗? 保存你的选择,并添加你的第一个托伦特。</value></data>
+  <data name="Setup_ReadyHint.Text" xml:space="preserve"><value>一切看起来很好吗? 保存你的选择,并添加你的第一个托伦特。</value></data>
+  <data name="SetupText_FolderPath" xml:space="preserve"><value>下载文件夹</value></data>
+  <data name="Setup_FolderPath.Header" xml:space="preserve"><value>下载文件夹</value></data>
+  <data name="SetupText_SystemTheme" xml:space="preserve"><value>使用Windows主题</value></data>
+  <data name="Setup_SystemTheme.AutomationProperties.Name" xml:space="preserve"><value>使用Windows主题</value></data>
+  <data name="SetupText_LightTheme" xml:space="preserve"><value>使用光主题</value></data>
+  <data name="Setup_LightTheme.AutomationProperties.Name" xml:space="preserve"><value>使用光主题</value></data>
+  <data name="SetupText_DarkTheme" xml:space="preserve"><value>使用黑暗主题</value></data>
+  <data name="Setup_DarkTheme.AutomationProperties.Name" xml:space="preserve"><value>使用黑暗主题</value></data>
+  <data name="SetupText_Later" xml:space="preserve"><value>稍后设置</value></data>
+  <data name="SetupText_Back" xml:space="preserve"><value>返回</value></data>
+  <data name="SetupText_AccessibleTitle" xml:space="preserve"><value>欢迎来到WinBitTorrent</value></data>
+  <data name="SetupText_TitleAppearance" xml:space="preserve"><value>选择主题</value></data>
+  <data name="SetupText_TitleDownloads" xml:space="preserve"><value>设置下载</value></data>
+  <data name="SetupText_TitleWindows" xml:space="preserve"><value>安装 Windows 集成</value></data>
+  <data name="SetupText_TitleReady" xml:space="preserve"><value>查看您的设置</value></data>
+  <data name="SetupText_StepFormat" xml:space="preserve"><value>初始设置  /  {0} / 4</value></data>
+  <data name="SetupText_Finish" xml:space="preserve"><value>开始下载</value></data>
+  <data name="SetupText_Next" xml:space="preserve"><value>继续</value></data>
+  <data name="SetupText_Saving" xml:space="preserve"><value>节省...</value></data>
+  <data name="SetupText_On" xml:space="preserve"><value>开</value></data>
+  <data name="SetupText_Off" xml:space="preserve"><value>关</value></data>
+  <data name="SetupText_SummaryTheme" xml:space="preserve"><value>主題: {0}</value></data>
+  <data name="SetupText_SummaryPath" xml:space="preserve"><value>下载: {0}</value></data>
+  <data name="SetupText_SummaryStartup" xml:space="preserve"><value>使用 Windows 启动: {0}</value></data>
+  <data name="SetupText_SummaryNotifications" xml:space="preserve"><value>报名: {0}</value></data>
+  <data name="SetupText_BackendUnavailable" xml:space="preserve"><value>下载引擎尚未连接,等一会儿,再试一次。</value></data>
+  <data name="SetupText_FolderRequired" xml:space="preserve"><value>在下载步骤中选择下载文件夹。</value></data>
+  <data name="SetupText_FolderAbsolute" xml:space="preserve"><value>使用完整的文件夹路径,如 C:\下载。</value></data>
+  <data name="SetupText_FolderNotApplied" xml:space="preserve"><value>下载引擎无法应用此文件夹. 选择另一个文件夹,然后再次尝试。</value></data>
+  <data name="SetupText_DefaultAppsFailed" xml:space="preserve"><value>打开 Windows 设置 → 应用程序 → 默认应用程序,选择 WinBitTorrent。</value></data>
+  <data name="SetupText_StartupBlocked" xml:space="preserve"><value>Windows 已禁用此应用程序的启动,在 Settings → Apps → Startup 中启动它,或者关闭此选项以继续。</value></data>
+  <data name="SetupText_StartupPolicy" xml:space="preserve"><value>Startup 由您的管理员控制,并且可能无法禁用。</value></data>
+  <data name="SetupText_Reopen" xml:space="preserve"><value>第一行设置...</value></data>
+  <data name="Setup_Reopen.Text" xml:space="preserve"><value>第一行设置...</value></data>
+  <data name="Settings_AppliedRestartLanguage" xml:space="preserve"><value>设置已保存。请重启 WinBitTorrent 以切换语言。</value></data>
+  <data name="FavoriteFolders_Title" xml:space="preserve"><value>收藏的文件夹</value></data>
+  <data name="FavoriteFolders_Description" xml:space="preserve"><value>在添加 torrent 时,选择一个单击的保存路径。</value></data>
+  <data name="FavoriteFolders_Add" xml:space="preserve"><value>添加文件夹</value></data>
+  <data name="FavoriteFolders_Edit" xml:space="preserve"><value>编辑文件夹</value></data>
+  <data name="FavoriteFolders_Name" xml:space="preserve"><value>显示名称</value></data>
+  <data name="FavoriteFolders_Star" xml:space="preserve"><value>添加文件夹到喜爱</value></data>
+  <data name="FavoriteFolders_Remove" xml:space="preserve"><value>将文件夹从喜爱中删除</value></data>
+  <data name="PowerActionMenu.Text" xml:space="preserve"><value>下载完成时</value></data>
+  <data name="PowerActionNone.Text" xml:space="preserve"><value>不要做什么</value></data>
+  <data name="PowerActionSleep.Text" xml:space="preserve"><value>睡眠</value></data>
+  <data name="PowerActionShutdown.Text" xml:space="preserve"><value>关闭下</value></data>
+  <data name="PowerTargetAll.Text" xml:space="preserve"><value>随后下载</value></data>
+  <data name="PowerTargetSelected.Text" xml:space="preserve"><value>选择的Torrent之后</value></data>
+  <data name="PowerAction_SleepFailed" xml:space="preserve"><value>Windows 没有让电脑睡觉。</value></data>
+  <data name="PowerAction_SleepCountdown" xml:space="preserve"><value>下载完成,计算机将在{0}秒内睡觉。</value></data>
+  <data name="PowerAction_ShutdownCountdown" xml:space="preserve"><value>下载完成,计算机将在{0}秒内关闭。</value></data>
+  <data name="PowerAction_Title" xml:space="preserve"><value>下载完成时</value></data>
+  <data name="PowerAction_Now" xml:space="preserve"><value>现在</value></data>
+  <data name="TorrentState_MissingFiles" xml:space="preserve"><value>找不到文件</value></data>
+  <data name="MissingLocate.Content" xml:space="preserve"><value>查找文件...</value></data>
+  <data name="MissingCheck.Content" xml:space="preserve"><value>再次检查</value></data>
+  <data name="MissingDownload.Content" xml:space="preserve"><value>下载缺失的数据</value></data>
+  <data name="Files_PriorityNotApplied" xml:space="preserve"><value>背景不适用于所有文件优先事项。</value></data>
+  <data name="Details_Expand" xml:space="preserve"><value>显示种子详情</value></data>
+  <data name="Details_Resize" xml:space="preserve"><value>点击下载 点击下载 点击下载 点击下载</value></data>
+  <data name="TorrentDetailsMenu.Text" xml:space="preserve"><value>种子详情窗格</value></data>
+  <data name="Setting_stop_seeding_on_completion" xml:space="preserve"><value>下载完成后停止种子</value></data>
+  <data name="Setting_stop_seeding_on_completion_Description" xml:space="preserve"><value>所选文件下载完毕后停止对应的种子。您可以手动开始做种。</value></data>
+</root>

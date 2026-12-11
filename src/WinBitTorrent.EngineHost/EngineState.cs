@@ -768,6 +768,7 @@ internal sealed partial class EngineState : IAsyncDisposable
         ["lsd"] = true,
         ["encryption"] = 0,
         ["queueing_enabled"] = false,
+        ["stop_seeding_on_completion"] = false,
         ["max_active_downloads"] = 3,
         ["max_active_uploads"] = 3,
 #if STORE_BUILD

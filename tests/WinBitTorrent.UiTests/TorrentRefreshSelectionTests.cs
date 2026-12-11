@@ -213,6 +213,106 @@ public sealed class TorrentRefreshSelectionTests(Xunit.Abstractions.ITestOutputH
     private const string TorrentName = "selection-regression.bin";
 
     [UiFact]
+    public void TorrentSortAndCollapsedDetailsAreRestoredAfterRestart()
+    {
+        var root = Path.Combine(Path.GetTempPath(), $"WinBitTorrent-UiLayout-{Guid.NewGuid():N}");
+        SeedLegacyTorrent(root);
+        var settingsPath = Path.Combine(root, "client-settings.json");
+        var settings = new System.Text.Json.Nodes.JsonObject
+        {
+            ["onboarding.completed"] = true,
+            ["ui.language"] = "en-US",
+            ["updates.checkOnStartup"] = false,
+            ["layout.detailsHeight"] = 200,
+            ["layout.torrentColumns"] = """[{"Key":"AddedOn","Width":145,"Visible":true}]"""
+        };
+        File.WriteAllText(settingsPath, settings.ToJsonString());
+
+        using var automation = new UIA3Automation();
+        Application Launch()
+        {
+            var start = new System.Diagnostics.ProcessStartInfo(UiFactAttribute.FindExecutable()!) { UseShellExecute = false };
+            start.Environment["WINBITTORRENT_DATA_ROOT"] = root;
+            return Application.Launch(start);
+        }
+
+        System.Text.Json.Nodes.JsonObject ReadSettings()
+            => System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(settingsPath))!.AsObject();
+
+        string? ReadSort() => ReadSettings()["layout.torrentSort"]?.GetValue<string>();
+
+        AutomationElement Find(AutomationElement window, string name)
+        {
+            var element = Retry.WhileNull(() => FindByAnyName(window, name), TimeSpan.FromSeconds(10)).Result;
+            Assert.NotNull(element);
+            return element!;
+        }
+
+        void SortByDate(AutomationElement window)
+        {
+            var row = Retry.WhileNull(() => FindSelectableTorrent(window, TorrentName), TimeSpan.FromSeconds(15)).Result;
+            Assert.NotNull(row);
+            // Added on is the first column in the fixture. The TableView version used here
+            // doesn't expose its column headers as UI Automation elements.
+            var bounds = row!.BoundingRectangle;
+            MovePointer(bounds.Left + 55, bounds.Top - 12);
+            Mouse.Click();
+        }
+
+        using var app = Launch();
+        try
+        {
+            var window = Retry.WhileNull(() => app.GetMainWindow(automation), TimeSpan.FromSeconds(20)).Result!;
+            SortByDate(window);
+            Assert.True(Retry.WhileFalse(() => ReadSort()?.Contains("\"Key\":\"AddedOn\"", StringComparison.Ordinal) == true,
+                TimeSpan.FromSeconds(5)).Success);
+            var savedSort = ReadSort();
+            Find(window, "View").Click();
+            Find(window, "Torrent details pane").Click();
+            Assert.True(Retry.WhileFalse(() => ReadSettings()["layout.detailsCollapsed"]?.GetValue<bool>() is true,
+                TimeSpan.FromSeconds(5)).Success);
+            Assert.Equal(200, ReadSettings()["layout.detailsHeight"]!.GetValue<double>());
+
+            Find(window, "File").Click();
+            Find(window, "Exit").Click();
+            Assert.True(Retry.WhileFalse(() => app.HasExited, TimeSpan.FromSeconds(20)).Success);
+
+            using var restarted = Launch();
+            try
+            {
+                var restored = Retry.WhileNull(() => restarted.GetMainWindow(automation), TimeSpan.FromSeconds(20)).Result!;
+                var expand = Retry.WhileNull(() => restored.FindFirstDescendant(cf => cf.ByAutomationId("ExpandDetailsButton")),
+                    TimeSpan.FromSeconds(5)).Result;
+                Assert.NotNull(expand);
+                expand!.AsButton().Invoke();
+                Assert.True(Retry.WhileFalse(() => ReadSettings()["layout.detailsCollapsed"]?.GetValue<bool>() is false,
+                    TimeSpan.FromSeconds(5)).Success);
+                Assert.Equal(200, ReadSettings()["layout.detailsHeight"]!.GetValue<double>());
+
+                SortByDate(restored);
+                Assert.True(Retry.WhileFalse(() => ReadSort() != savedSort, TimeSpan.FromSeconds(5)).Success);
+                Assert.Contains("\"Key\":\"AddedOn\"", ReadSort());
+
+                var grip = restored.FindFirstDescendant(cf => cf.ByAutomationId("DetailsResizeThumb"));
+                Assert.NotNull(grip);
+                var bounds = grip!.BoundingRectangle;
+                MovePointer(bounds.Left + bounds.Width / 2, bounds.Top + bounds.Height / 2);
+                Mouse.DoubleClick();
+                Assert.True(Retry.WhileFalse(() => ReadSettings()["layout.detailsCollapsed"]?.GetValue<bool>() is true,
+                    TimeSpan.FromSeconds(5)).Success);
+            }
+            finally { if (!restarted.HasExited) restarted.Kill(); }
+        }
+        finally
+        {
+            if (!app.HasExited) app.Kill();
+            try { Directory.Delete(root, true); }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
+        }
+    }
+
+    [UiFact]
     public void ResizingPanelsSavesOnlyAfterReleaseAndRestoresSizes()
     {
         var previousRoot = Environment.GetEnvironmentVariable("WINBITTORRENT_DATA_ROOT");

@@ -467,12 +467,9 @@ public sealed partial class AddTorrentWindow : Window
             int? downloadLimit = double.IsNaN(DownloadLimitBox.Value) || DownloadLimitBox.Value <= 0 ? null : checked((int)DownloadLimitBox.Value * 1024);
             int? uploadLimit = double.IsNaN(UploadLimitBox.Value) || UploadLimitBox.Value <= 0 ? null : checked((int)UploadLimitBox.Value * 1024);
             var requestedFilePriorities = GetRequestedFilePriorities(files, urls);
-            // File selection is applied through /torrents/filePrio after qBittorrent has
-            // created the torrent and assigned stable file indexes.
             var request = CreateAddRequest(files, urls, uploadLimit, downloadLimit);
-            var startAfterPriorities = requestedFilePriorities is not null && request.StartTorrent;
-            if (startAfterPriorities)
-                request = request with { StartTorrent = false };
+            var previewSource = _metadataSource;
+            var priorityHashes = _metadata is null ? null : TorrentIdentity.FromMetadata(_metadata);
 
             var pendingFiles = files.ToList();
             var pendingUrls = urls.Distinct(StringComparer.Ordinal).ToList();
@@ -493,17 +490,39 @@ public sealed partial class AddTorrentWindow : Window
                     await TorrentDuplicateChecker.MergeDuplicateAsync(_viewModel, duplicate.IsFile, duplicate.Source);
             }
 
+            if (requestedFilePriorities is not null)
+            {
+                // A preview shows one torrent even when other sources were supplied.
+                var previewFiles = pendingFiles.Where(file => string.Equals(file, previewSource, StringComparison.OrdinalIgnoreCase)).ToArray();
+                var previewUrls = pendingUrls.Where(url => string.Equals(url, previewSource, StringComparison.Ordinal)).ToArray();
+                if (previewFiles.Length + previewUrls.Length == 1)
+                {
+                    var previewRequest = request with { TorrentFiles = previewFiles, Urls = previewUrls };
+                    if (_viewModel.CanUseLocalFiles && priorityHashes is { Count: > 0 })
+                    {
+                        previewRequest = previewRequest with
+                        {
+                            FilePriorities = requestedFilePriorities, FilePriorityInfoHashes = priorityHashes.ToArray()
+                        };
+                        await _viewModel.AddAsync(previewFiles, previewUrls, previewRequest);
+                    }
+                    else
+                    {
+                        var api = _viewModel.Api;
+                        var hashes = ResolveAddedTorrentHashes(previewFiles, previewUrls);
+                        await _viewModel.AddAsync(previewFiles, previewUrls, previewRequest with { StartTorrent = false });
+                        if (!ReferenceEquals(api, _viewModel.Api))
+                            throw new InvalidOperationException(Localizer.Get("AddTorrent_PriorityTorrentNotFound", "The torrent was added, but its file list is not available yet."));
+                        await ApplyAddedFilePrioritiesAsync(hashes, requestedFilePriorities, request.StartTorrent);
+                    }
+                    RememberSourceFiles(previewFiles);
+                    pendingFiles.RemoveAll(file => string.Equals(file, previewSource, StringComparison.OrdinalIgnoreCase));
+                    pendingUrls.RemoveAll(url => string.Equals(url, previewSource, StringComparison.Ordinal));
+                }
+            }
             if (pendingFiles.Count > 0 || pendingUrls.Count > 0)
             {
-                var pendingPriorities = pendingFiles.Count + pendingUrls.Count == 1 ? requestedFilePriorities : null;
-                var pendingRequest = request with
-                {
-                    TorrentFiles = pendingFiles,
-                    Urls = pendingUrls
-                };
-                await _viewModel.AddAsync(pendingFiles, pendingUrls, pendingRequest);
-                if (pendingPriorities is not null)
-                    await ApplyAddedFilePrioritiesAsync(pendingFiles, pendingUrls, pendingPriorities, startAfterPriorities);
+                await _viewModel.AddAsync(pendingFiles, pendingUrls, request with { TorrentFiles = pendingFiles, Urls = pendingUrls });
                 RememberSourceFiles(pendingFiles);
             }
             Close();
@@ -567,27 +586,28 @@ public sealed partial class AddTorrentWindow : Window
             DownloadLimit: downloadLimit);
     }
 
-    private IReadOnlyList<int>? GetRequestedFilePriorities(IReadOnlyList<string> files, IReadOnlyList<string> urls)
+    private IReadOnlyDictionary<int, int>? GetRequestedFilePriorities(IReadOnlyList<string> files, IReadOnlyList<string> urls)
     {
-        if (files.Count + urls.Count != 1 || _metadataFiles.Count == 0 || !IsMetadataSource(files, urls))
+        if (_metadataFiles.Count == 0 || !IsMetadataSource(files, urls))
             return null;
 
-        var priorities = _metadataFiles.Select(static file => file.Priority).ToArray();
-        return priorities.Any(static priority => priority != 1) ? priorities : null;
+        var priorities = _metadataFiles.Where(static file => file.Priority != 1)
+            .ToDictionary(static file => file.Index, static file => file.Priority);
+        return priorities.Count > 0 ? priorities : null;
     }
 
     private async Task ApplyAddedFilePrioritiesAsync(
-        IReadOnlyList<string> files,
-        IReadOnlyList<string> urls,
-        IReadOnlyList<int> priorities,
+        IReadOnlySet<string> hashes,
+        IReadOnlyDictionary<int, int> priorities,
         bool startAfterApplying)
     {
         var api = _viewModel.Api
             ?? throw new InvalidOperationException(Localizer.Get("Connection_NotConnected", "Not connected to a torrent backend."));
-        var hashes = ResolveAddedTorrentHashes(files, urls);
         TorrentRowViewModel? torrent = null;
         for (var attempt = 0; attempt < 24 && torrent is null; attempt++)
         {
+            if (!ReferenceEquals(api, _viewModel.Api))
+                break;
             torrent = _viewModel.FindDuplicateTorrent(hashes);
             if (torrent is null)
                 await Task.Delay(250);
@@ -603,23 +623,21 @@ public sealed partial class AddTorrentWindow : Window
                 break;
             await Task.Delay(250);
         }
-        if (torrentFiles.Count == 0 || torrentFiles.Any(file => file.Index < 0 || file.Index >= priorities.Count))
+        var available = torrentFiles.Where(static file => !file.IsPadding).Select(static file => file.Index).ToHashSet();
+        if (!priorities.Keys.All(available.Contains))
             throw new InvalidOperationException(Localizer.Get("AddTorrent_PriorityFilesUnavailable", "The torrent was added, but the backend did not return a compatible file list for applying priorities."));
 
-        var requested = torrentFiles
-            .Select(file => (File: file, Priority: priorities[file.Index]))
-            .Where(static item => item.Priority != 1)
-            .ToList();
-        foreach (var group in requested.GroupBy(static item => item.Priority))
+        foreach (var group in priorities.GroupBy(static item => item.Value))
         {
             await api.Torrents.SetFilePriorityAsync(
-                torrent.Hash, group.Select(static item => item.File.Index), group.Key);
+                torrent.Hash, group.Select(static item => item.Key), group.Key);
         }
 
         for (var attempt = 0; attempt < 12; attempt++)
         {
             var applied = await api.Torrents.GetFilesAsync(torrent.Hash);
-            if (requested.All(item => applied.FirstOrDefault(file => file.Index == item.File.Index)?.Priority == item.Priority))
+            var appliedPriorities = applied.ToDictionary(static file => file.Index, static file => file.Priority);
+            if (priorities.All(item => appliedPriorities.TryGetValue(item.Key, out var priority) && priority == item.Value))
             {
                 if (startAfterApplying)
                     await api.Torrents.ExecuteAsync(TorrentCommand.Start, torrent.Hash);
@@ -687,11 +705,13 @@ public sealed partial class AddTorrentWindow : Window
         var info = metadata["info"] as JsonObject ?? metadata;
         if ((info["files"] ?? metadata["files"]) is JsonArray files)
         {
-            foreach (var file in files.OfType<JsonObject>())
+            for (var index = 0; index < files.Count; index++)
             {
+                if (files[index] is not JsonObject file) continue;
                 var path = MetadataPath(file["path"] ?? file["name"]);
                 var length = MetadataLength(file["length"] ?? file["size"]);
-                _metadataFiles.Add(new MetadataFileSelection(path, length));
+                var fileIndex = file["index"] is JsonValue value && value.TryGetValue<int>(out var explicitIndex) ? explicitIndex : index;
+                _metadataFiles.Add(new MetadataFileSelection(fileIndex, path, length));
             }
         }
 
@@ -703,7 +723,7 @@ public sealed partial class AddTorrentWindow : Window
         if (totalLength <= 0)
             totalLength = _metadataFiles.Sum(static file => file.Length);
         if (_metadataFiles.Count == 0 && totalLength > 0)
-            _metadataFiles.Add(new MetadataFileSelection(name, totalLength));
+            _metadataFiles.Add(new MetadataFileSelection(0, name, totalLength));
         RefreshVisibleMetadataFiles();
         TorrentNameText.Text = name;
         TorrentSummaryText.Text = $"{ValueFormatter.Size(totalLength)} · {_metadataFiles.Count} {(_metadataFiles.Count == 1 ? Localizer.Get("AddTorrent_File", "file") : Localizer.Get("AddTorrent_Files", "files"))}";
@@ -887,7 +907,7 @@ public sealed partial class AddTorrentWindow : Window
     private void SetAllMetadataFiles(bool selected)
     {
         foreach (var file in _metadataFiles)
-            file.PriorityIndex = selected ? 1 : 0;
+            file.IsSelected = selected;
     }
 
     private static string? NullIfWhiteSpace(string value) => string.IsNullOrWhiteSpace(value) ? null : value.Trim();
@@ -897,11 +917,12 @@ public sealed partial class AddTorrentWindow : Window
     private sealed record DuplicateSource(string Source, bool IsFile, TorrentRowViewModel Existing);
 }
 
-public sealed class MetadataFileSelection(string path, long length) : INotifyPropertyChanged
+public sealed class MetadataFileSelection(int index, string path, long length) : INotifyPropertyChanged
 {
     private static readonly int[] PriorityValues = [0, 1, 6, 7];
     private int _priorityIndex = 1;
 
+    public int Index { get; } = index;
     public string Path { get; } = path;
     public long Length { get; } = length;
     public string SizeText => ValueFormatter.Size(Length);
@@ -1064,9 +1085,7 @@ public sealed class MetadataTreeNode : INotifyPropertyChanged, IDisposable
 
     private void File_PropertyChanged(object? sender, PropertyChangedEventArgs e)
     {
-        if (e.PropertyName is nameof(MetadataFileSelection.PriorityIndex)
-            or nameof(MetadataFileSelection.Priority)
-            or nameof(MetadataFileSelection.IsSelected))
+        if (e.PropertyName == nameof(MetadataFileSelection.PriorityIndex))
             RaiseStateChanged();
     }
 

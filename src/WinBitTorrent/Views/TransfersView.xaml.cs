@@ -38,6 +38,9 @@ public sealed partial class TransfersView : UserControl
     private const double SidebarMaxWidth = 300;
     private const double SidebarCollapseThreshold = 112;
     private const double SidebarSplitterWidth = 10;
+    private const double DetailsDefaultHeight = 260;
+    private const double DetailsMinHeight = 140;
+    private const double DetailsCollapseThreshold = 70;
     private const double ColumnMenuMinHeight = 320;
     private const double ColumnMenuMaxHeight = 480;
 
@@ -46,16 +49,21 @@ public sealed partial class TransfersView : UserControl
     private readonly DispatcherTimer _filesRefreshTimer = new() { Interval = TimeSpan.FromSeconds(2) };
     private bool _fileEventsAttached;
     private bool _fileTreeRefreshQueued;
-    private bool _isRefreshingFiles;
+    private readonly SemaphoreSlim _filesGate = new(1);
+    private TorrentRowViewModel? _fileTreeTorrent;
     private bool _sidebarCollapsed;
     private double _sidebarDragWidth;
     private double _detailsDragHeight;
+    private double _expandedDetailsHeight = DetailsDefaultHeight;
+    private bool _detailsDragged;
     private bool _sidebarResizePending;
     private bool _detailsResizePending;
     private bool _splitterFramePending;
     private double _expandedSidebarWidth = SidebarDefaultWidth;
     private int _detailsSelectedIndex;
     private Storyboard? _detailsTransition;
+    private readonly Dictionary<TableViewColumn, SortDescription> _restoredSorts = [];
+    private bool _saveSortQueued;
 
     // Torrent context menu layout: every command keyed by the Tag it carries in XAML, plus a pool
     // of separator instances, so the flyout can be re-ordered from the saved layout on each open.
@@ -88,6 +96,9 @@ public sealed partial class TransfersView : UserControl
         ConfigureSidebarAccessibility();
         RestoreLayout();
         DataContext = App.Services.GetRequiredService<MainViewModel>();
+        RestoreSort();
+        TorrentTable.Sorting += TorrentTable_Sorting;
+        TorrentTable.ClearSorting += (_, _) => QueueSaveSort();
         ContentFilesTree.ItemsSource = _fileTreeRoots;
         _filesRefreshTimer.Tick += FilesRefreshTimer_Tick;
         // TableViewRow marks pointer events as handled, so subscribe with handledEventsToo to
@@ -104,6 +115,8 @@ public sealed partial class TransfersView : UserControl
     }
 
     private MainViewModel ViewModel => (MainViewModel)DataContext;
+    internal bool IsDetailsCollapsed { get; private set; }
+    internal event EventHandler? DetailsVisibilityChanged;
 
     private void DetailsSelector_SelectionChanged(SelectorBar sender, SelectorBarSelectionChangedEventArgs args)
     {
@@ -386,14 +399,20 @@ public sealed partial class TransfersView : UserControl
         => InputKeyboardSource.GetKeyStateForCurrentThread(key).HasFlag(CoreVirtualKeyStates.Down);
 
     private void DetailsSplitter_DragStarted(object sender, DragStartedEventArgs e)
-        => _detailsDragHeight = ContentGrid.RowDefinitions[2].ActualHeight;
+    {
+        _detailsDragged = false;
+        _detailsDragHeight = ContentGrid.RowDefinitions[2].ActualHeight;
+    }
 
     private void DetailsSplitter_DragDelta(object sender, DragDeltaEventArgs e)
     {
-        var details = ContentGrid.RowDefinitions[2];
-        var maximum = Math.Max(details.MinHeight, ContentGrid.ActualHeight
+        if (e.VerticalChange == 0)
+            return;
+
+        var maximum = Math.Max(0, ContentGrid.ActualHeight
             - ContentGrid.RowDefinitions[0].MinHeight - ContentGrid.RowDefinitions[1].ActualHeight);
-        _detailsDragHeight = Math.Clamp(_detailsDragHeight - e.VerticalChange, details.MinHeight, maximum);
+        _detailsDragHeight = Math.Clamp(_detailsDragHeight - e.VerticalChange, 0, maximum);
+        _detailsDragged = true;
         _detailsResizePending = true;
         QueueSplitterLayout();
     }
@@ -401,7 +420,48 @@ public sealed partial class TransfersView : UserControl
     private void DetailsSplitter_DragCompleted(object sender, DragCompletedEventArgs e)
     {
         ApplyPendingSplitterLayout();
-        SaveLayout();
+        if (!_detailsDragged)
+            return;
+
+        if (e.Canceled)
+        {
+            SetDetailsCollapsed(IsDetailsCollapsed, save: false);
+            return;
+        }
+
+        if (_detailsDragHeight > DetailsCollapseThreshold)
+            _expandedDetailsHeight = Math.Max(DetailsMinHeight, _detailsDragHeight);
+        SetDetailsCollapsed(_detailsDragHeight <= DetailsCollapseThreshold);
+    }
+
+    private void DetailsSplitter_DoubleTapped(object sender, DoubleTappedRoutedEventArgs e)
+    {
+        if (IsDetailsCollapsed)
+            return;
+        SetDetailsCollapsed(true);
+        e.Handled = true;
+    }
+
+    private void ExpandDetails_Click(object sender, RoutedEventArgs e) => SetDetailsCollapsed(false);
+
+    internal void SetDetailsCollapsed(bool collapsed, bool save = true)
+    {
+        IsDetailsCollapsed = collapsed;
+        ContentGrid.RowDefinitions[1].Height = new GridLength(collapsed ? 22 : 10);
+        ContentGrid.RowDefinitions[2].Height = new GridLength(collapsed ? 0 : _expandedDetailsHeight);
+        DetailsPane.Visibility = collapsed ? Visibility.Collapsed : Visibility.Visible;
+        DetailsSplitterGrip.Visibility = collapsed ? Visibility.Collapsed : Visibility.Visible;
+        ExpandDetailsButton.Visibility = collapsed ? Visibility.Visible : Visibility.Collapsed;
+        var resizeHint = collapsed
+            ? Localizer.Get("Details_Expand", "Show torrent details")
+            : Localizer.Get("Details_Resize", "Drag to resize. Double-click to collapse.");
+        ToolTipService.SetToolTip(DetailsResizeThumb, resizeHint);
+        AutomationProperties.SetName(DetailsResizeThumb, resizeHint);
+        AutomationProperties.SetName(ExpandDetailsButton, resizeHint);
+        ToolTipService.SetToolTip(ExpandDetailsButton, resizeHint);
+        DetailsVisibilityChanged?.Invoke(this, EventArgs.Empty);
+        if (save)
+            SaveLayout();
     }
 
     private void QueueSplitterLayout()
@@ -425,6 +485,7 @@ public sealed partial class TransfersView : UserControl
         {
             _detailsResizePending = false;
             ContentGrid.RowDefinitions[2].Height = new GridLength(_detailsDragHeight);
+            DetailsPane.Visibility = _detailsDragHeight > 0 ? Visibility.Visible : Visibility.Collapsed;
         }
         if (_sidebarResizePending)
         {
@@ -640,6 +701,7 @@ public sealed partial class TransfersView : UserControl
     private void RebuildFileTree()
     {
         _fileTreeRoots.Clear();
+        _fileTreeTorrent = ViewModel.SelectedTorrent;
         var filter = ContentFilesFilterBox.Text?.Trim();
         foreach (var root in TorrentFileTreeBuilder.Build(
             ViewModel.SelectedTorrent?.Name,
@@ -654,7 +716,8 @@ public sealed partial class TransfersView : UserControl
             _expandedSidebarWidth = Math.Clamp(sidebarWidth, SidebarMinExpandedWidth, SidebarMaxWidth);
         SetSidebarCollapsed(ClientSettings.GetValue("layout.sidebarCollapsed") is true, save: false);
         if (ClientSettings.GetValue("layout.detailsHeight") is double detailsHeight)
-            ContentGrid.RowDefinitions[2].Height = new GridLength(Math.Max(ContentGrid.RowDefinitions[2].MinHeight, detailsHeight));
+            _expandedDetailsHeight = Math.Max(DetailsMinHeight, detailsHeight);
+        SetDetailsCollapsed(ClientSettings.GetValue("layout.detailsCollapsed") is true, save: false);
 
         // Column order is never tracked through TableViewColumn.Order (see the comment on
         // TorrentTable_ColumnReordering for why); it is instead the physical sequence of columns
@@ -720,7 +783,8 @@ public sealed partial class TransfersView : UserControl
         {
             ["layout.sidebarWidth"] = _expandedSidebarWidth,
             ["layout.sidebarCollapsed"] = _sidebarCollapsed,
-            ["layout.detailsHeight"] = ContentGrid.RowDefinitions[2].Height.Value,
+            ["layout.detailsHeight"] = _expandedDetailsHeight,
+            ["layout.detailsCollapsed"] = IsDetailsCollapsed,
             ["layout.torrentColumns"] = JsonSerializer.Serialize(columns)
         });
     }
@@ -728,6 +792,64 @@ public sealed partial class TransfersView : UserControl
     private static string ColumnKey(TableViewColumn column)
         => column is TableViewBoundColumn bound && bound.Binding?.Path?.Path is { Length: > 0 } path
             ? path : column.SortMemberPath ?? string.Empty;
+
+    private static string ColumnSortPath(TableViewColumn column)
+        => column.SortMemberPath ?? ColumnKey(column);
+
+    private void RestoreSort()
+    {
+        if (ClientSettings.GetValue("layout.torrentSort") is not string json)
+            return;
+
+        try
+        {
+            foreach (var sort in JsonSerializer.Deserialize<List<SortState>>(json) ?? [])
+            {
+                var column = TorrentTable.Columns.FirstOrDefault(candidate =>
+                    candidate.CanSort && ColumnKey(candidate) == sort.Key);
+                if (column is null || _restoredSorts.ContainsKey(column)
+                    || sort.Direction is not (SortDirection.Ascending or SortDirection.Descending))
+                    continue;
+
+                var description = new SortDescription(ColumnSortPath(column), sort.Direction);
+                TorrentTable.SortDescriptions.Add(description);
+                column.SortDirection = sort.Direction;
+                _restoredSorts.Add(column, description);
+            }
+        }
+        catch (JsonException)
+        {
+        }
+    }
+
+    private void TorrentTable_Sorting(object? sender, TableViewSortingEventArgs args)
+    {
+        // The table removes its own column descriptors on Ctrl-click. Remove the restored
+        // descriptor as well so changing one column cannot leave two sorts for it.
+        if (args.Column is { } column && _restoredSorts.Remove(column, out var description))
+            TorrentTable.SortDescriptions.Remove(description);
+        QueueSaveSort();
+    }
+
+    private void QueueSaveSort()
+    {
+        if (_saveSortQueued)
+            return;
+
+        // Sorting and ClearSorting fire before the table updates its descriptors.
+        _saveSortQueued = DispatcherQueue.TryEnqueue(() =>
+        {
+            _saveSortQueued = false;
+            var columnsBySortPath = TorrentTable.Columns
+                .Where(column => column.SortDirection is not null)
+                .ToDictionary(ColumnSortPath, ColumnKey);
+            var sorts = new List<SortState>();
+            foreach (var sort in TorrentTable.SortDescriptions)
+                if (sort.PropertyName is { } path && columnsBySortPath.TryGetValue(path, out var key))
+                    sorts.Add(new SortState(key, sort.Direction));
+            ClientSettings.SetValue("layout.torrentSort", JsonSerializer.Serialize(sorts));
+        });
+    }
 
     private static string LocalizedColumnHeader(TableViewColumn column)
     {
@@ -1357,6 +1479,7 @@ public sealed partial class TransfersView : UserControl
 
     private async void FilesRefresh_Click(object sender, RoutedEventArgs e)
     {
+        await _filesGate.WaitAsync();
         try
         {
             await ViewModel.RefreshSelectedFilesAsync();
@@ -1366,17 +1489,18 @@ public sealed partial class TransfersView : UserControl
         {
             ShowFilesMessage(exception.Message, InfoBarSeverity.Error);
         }
+        finally { _filesGate.Release(); }
     }
 
     private async void FilesRefreshTimer_Tick(object? sender, object e)
     {
-        if (_isRefreshingFiles
+        if (IsDetailsCollapsed
             || !ViewModel.IsConnected
             || ViewModel.SelectedTorrent is null
-            || !ReferenceEquals(DetailsTabs.SelectedItem, FilesTab))
+            || !ReferenceEquals(DetailsTabs.SelectedItem, FilesTab)
+            || !_filesGate.Wait(0))
             return;
 
-        _isRefreshingFiles = true;
         try
         {
             await ViewModel.RefreshSelectedFilesAsync();
@@ -1392,7 +1516,7 @@ public sealed partial class TransfersView : UserControl
         }
         finally
         {
-            _isRefreshingFiles = false;
+            _filesGate.Release();
         }
     }
 
@@ -1432,8 +1556,14 @@ public sealed partial class TransfersView : UserControl
             return;
 
         var newValue = node.IsChecked != true;
-        checkBox.IsChecked = newValue;
-        await ApplyFileSelectionAsync([node], newValue);
+        checkBox.IsEnabled = false;
+        try
+        {
+            await ApplyFileSelectionAsync([node], newValue);
+            if (ReferenceEquals(checkBox.Tag, node))
+                checkBox.IsChecked = node.IsChecked;
+        }
+        finally { checkBox.IsEnabled = true; }
     }
 
     private async void ContextFilePriority_Click(object sender, RoutedEventArgs e)
@@ -1444,93 +1574,79 @@ public sealed partial class TransfersView : UserControl
         await ApplyFilePriorityAsync([node], priority);
     }
 
-    private async void FilePriorityCombo_DropDownClosed(object sender, object e)
+    private async void FilePriorityCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
     {
         if (sender is not ComboBox { Tag: TorrentFileTreeNode node } combo
             || combo.SelectedIndex < 0
-            || combo.SelectedIndex >= FilePriorityValues.Length)
+            || combo.SelectedIndex >= FilePriorityValues.Length
+            || combo.SelectedIndex == node.PriorityIndex)
             return;
         var priority = FilePriorityValues[combo.SelectedIndex];
-        if (node.DescendantFiles().All(file => file.Priority == priority))
-            return;
-        await ApplyFilePriorityAsync([node], priority);
-    }
-
-    private async Task ApplyFilePriorityAsync(IEnumerable<TorrentFileTreeNode> nodes, int priority)
-    {
-        if (ViewModel.Api is null || ViewModel.SelectedTorrent is null)
-            return;
-        var nodeList = nodes.ToList();
-        var files = nodeList
-            .SelectMany(static node => node.DescendantFiles())
-            .DistinctBy(static file => file.Index)
-            .ToList();
-        if (files.Count == 0)
-            return;
-
-        var previousPriorities = files.ToDictionary(static file => file.Index, static file => file.Priority);
-        foreach (var node in nodeList)
-            node.SetPriority(priority);
-        FilesInfoBar.IsOpen = false;
+        combo.IsEnabled = false;
         try
         {
-            await ViewModel.Api.Torrents.SetFilePriorityAsync(
-                ViewModel.SelectedTorrent.Hash, files.Select(static file => file.Index), priority);
+            await ApplyFilePriorityAsync([node], priority);
+            if (ReferenceEquals(combo.Tag, node))
+                combo.SelectedIndex = node.PriorityIndex;
+        }
+        finally { combo.IsEnabled = true; }
+    }
+
+    private Task ApplyFilePriorityAsync(IEnumerable<TorrentFileTreeNode> nodes, int priority)
+        => ApplyFilePriorityChangeAsync(nodes, priority, selectionOnly: false);
+
+    private Task ApplyFileSelectionAsync(IEnumerable<TorrentFileTreeNode> nodes, bool selected)
+        => ApplyFilePriorityChangeAsync(nodes, selected ? 1 : 0, selectionOnly: true);
+
+    private async Task ApplyFilePriorityChangeAsync(IEnumerable<TorrentFileTreeNode> nodes, int priority, bool selectionOnly)
+    {
+        if (ViewModel.Api is not { } api || ViewModel.SelectedTorrent is not { } torrent
+            || !ReferenceEquals(_fileTreeTorrent, torrent))
+            return;
+        var ids = nodes.SelectMany(static node => node.DescendantFiles()).Select(static file => file.Index).ToHashSet();
+
+        bool IsCurrent() => ReferenceEquals(ViewModel.Api, api) && ReferenceEquals(ViewModel.SelectedTorrent, torrent);
+        await _filesGate.WaitAsync();
+        try
+        {
+            if (!IsCurrent()) return;
+            var changed = ViewModel.SelectedFiles.Where(file => ids.Contains(file.Index) && !file.IsPadding
+                && (selectionOnly && priority != 0 ? file.Priority == 0 : file.Priority != priority))
+                .Select(static file => file.Index).ToHashSet();
+            if (changed.Count == 0) return;
+
+            FilesInfoBar.IsOpen = false;
+            await api.Torrents.SetFilePriorityAsync(torrent.Hash, changed, priority);
+            for (var attempt = 0; attempt < 12 && IsCurrent(); attempt++)
+            {
+                var files = await api.Torrents.GetFilesAsync(torrent.Hash);
+                if (files.Count(file => changed.Contains(file.Index) && file.Priority == priority) == changed.Count)
+                {
+                    if (!IsCurrent()) return;
+                    await ViewModel.RefreshSelectedFilesAsync();
+                    if (!IsCurrent()) return;
+                    RefreshFileTreeValues();
+                    var message = selectionOnly
+                        ? Localizer.Get("Files_SelectionUpdated", "Download selection updated for {0} files.")
+                        : Localizer.Get("Files_PriorityUpdated", "Priority updated for {0} files.");
+                    ShowFilesMessage(string.Format(message, changed.Count), InfoBarSeverity.Success);
+                    return;
+                }
+                await Task.Delay(200);
+            }
+            if (!IsCurrent()) return;
             await ViewModel.RefreshSelectedFilesAsync();
-            RefreshFileTreeValues();
-            ShowFilesMessage(
-                string.Format(Localizer.Get("Files_PriorityUpdated", "Priority updated for {0} files."), files.Count),
-                InfoBarSeverity.Success);
+            if (IsCurrent())
+            {
+                RefreshFileTreeValues();
+                ShowFilesMessage(Localizer.Get("Files_PriorityNotApplied", "The backend did not apply all file priorities."), InfoBarSeverity.Error);
+            }
         }
         catch (Exception exception)
         {
-            foreach (var file in files)
-                file.Priority = previousPriorities[file.Index];
-            RebuildFileTree();
-            ShowFilesMessage(exception.Message, InfoBarSeverity.Error);
+            if (IsCurrent()) ShowFilesMessage(exception.Message, InfoBarSeverity.Error);
         }
-    }
-
-    private async Task ApplyFileSelectionAsync(IEnumerable<TorrentFileTreeNode> nodes, bool selected)
-    {
-        if (ViewModel.Api is null || ViewModel.SelectedTorrent is null)
-            return;
-        var nodeList = nodes.ToList();
-        var files = nodeList
-            .SelectMany(static node => node.DescendantFiles())
-            .DistinctBy(static file => file.Index)
-            .ToList();
-        var changedFiles = files
-            .Where(file => selected ? file.Priority == 0 : file.Priority != 0)
-            .ToList();
-        if (changedFiles.Count == 0)
-        {
-            RefreshFileTreeValues();
-            return;
-        }
-
-        var previousPriorities = changedFiles.ToDictionary(static file => file.Index, static file => file.Priority);
-        foreach (var node in nodeList)
-            node.SetSelection(selected);
-        FilesInfoBar.IsOpen = false;
-        var priority = selected ? 1 : 0;
-        try
-        {
-            await ViewModel.Api.Torrents.SetFilePriorityAsync(
-                ViewModel.SelectedTorrent.Hash, changedFiles.Select(static file => file.Index), priority);
-            await ViewModel.RefreshSelectedFilesAsync();
-            RefreshFileTreeValues();
-            ShowFilesMessage(
-                string.Format(Localizer.Get("Files_SelectionUpdated", "Download selection updated for {0} files."), changedFiles.Count),
-                InfoBarSeverity.Success);
-        }
-        catch (Exception exception)
-        {
-            foreach (var file in changedFiles)
-                file.Priority = previousPriorities[file.Index];
-            RebuildFileTree();
-            ShowFilesMessage(exception.Message, InfoBarSeverity.Error);
-        }
+        finally { _filesGate.Release(); }
     }
 
     private void ShowFilesMessage(string message, InfoBarSeverity severity)
@@ -1802,4 +1918,5 @@ public sealed partial class TransfersView : UserControl
     }
 
     private sealed record ColumnState(string? Key, string Header, double Width, bool Visible);
+    private sealed record SortState(string Key, SortDirection Direction);
 }

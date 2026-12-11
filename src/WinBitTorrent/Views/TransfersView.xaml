@@ -165,7 +165,7 @@
                 <!-- A dedicated resize zone keeps the splitter visually and physically separate
                      from TableView's horizontal scrollbar. -->
                 <RowDefinition Height="10" />
-                <RowDefinition Height="260" MinHeight="140" />
+                <RowDefinition Height="260" />
             </Grid.RowDefinitions>
 
             <tv:TableView
@@ -410,6 +410,7 @@
                 x:Name="DetailsSplitter"
                 Grid.Row="1"
                 Background="Transparent"
+                DoubleTapped="DetailsSplitter_DoubleTapped"
                 PointerEntered="DetailsSplitter_PointerEntered"
                 PointerExited="Splitter_PointerExited">
                 <Border
@@ -422,17 +423,33 @@
                     IsHitTestVisible="False"
                     Opacity="0.72" />
                 <Thumb
+                    x:Name="DetailsResizeThumb"
                     AutomationProperties.AutomationId="DetailsResizeThumb"
                     Background="Transparent"
                     DragStarted="DetailsSplitter_DragStarted"
                     DragCompleted="DetailsSplitter_DragCompleted"
                     DragDelta="DetailsSplitter_DragDelta" />
+                <Button
+                    x:Name="ExpandDetailsButton"
+                    AutomationProperties.AutomationId="ExpandDetailsButton"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Stretch"
+                    MinWidth="52"
+                    MinHeight="0"
+                    Padding="0"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Visibility="Collapsed"
+                    Click="ExpandDetails_Click">
+                    <FontIcon FontSize="10" Glyph="&#xE70E;" />
+                </Button>
             </Grid>
 
             <!-- The details area is a secondary surface belonging to the selected torrent. The
                  subtle selected-element fill ties it to the active tab, while the card stroke
                  keeps it visually distinct from the torrent table in both color themes. -->
             <Border
+                x:Name="DetailsPane"
                 Grid.Row="2"
                 Background="{ThemeResource SubtleFillColorSecondaryBrush}"
                 BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
@@ -842,7 +859,7 @@
                                                 PlaceholderText="{x:Bind MixedPriorityText}"
                                                 SelectedIndex="{x:Bind PriorityIndex, Mode=OneWay}"
                                                 Tag="{Binding}"
-                                                DropDownClosed="FilePriorityCombo_DropDownClosed">
+                                                SelectionChanged="FilePriorityCombo_SelectionChanged">
                                                 <ComboBoxItem x:Uid="AddTorrentPriorityDoNotDownload" Content="Do not download" />
                                                 <ComboBoxItem x:Uid="AddTorrentPriorityNormal" Content="Normal" />
                                                 <ComboBoxItem x:Uid="AddTorrentPriorityHigh" Content="High" />

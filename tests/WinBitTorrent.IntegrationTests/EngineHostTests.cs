@@ -9,6 +9,7 @@ using System.Diagnostics;
 using Microsoft.Data.Sqlite;
 using Microsoft.Extensions.Logging.Abstractions;
 using WinBitTorrent.Core.Models;
+using WinBitTorrent.Core.Services;
 using WinBitTorrent.Infrastructure.Engine;
 
 namespace WinBitTorrent.IntegrationTests;
@@ -400,6 +401,130 @@ public sealed class EngineHostTests(Xunit.Abstractions.ITestOutputHelper output)
                 TimeSpan.FromSeconds(30));
             await host.StopAsync();
             Assert.Equal(content, await File.ReadAllBytesAsync(Path.Combine(relocated, "payload.bin")));
+        }
+        finally
+        {
+            await host.StopAsync(force: true);
+            Environment.SetEnvironmentVariable("WINBITTORRENT_ENGINE_HOST_PATH", null);
+            Environment.SetEnvironmentVariable("WINBITTORRENT_DATA_ROOT", null);
+            DeleteWritableTree(dataRoot);
+        }
+    }
+
+    [Fact]
+    public async Task FilePrioritiesKeepMetadataIndicesAndSurviveRapidEditsAndRestart()
+    {
+        var dataRoot = Path.Combine(Path.GetTempPath(), "WinBitTorrent.EngineHost.FilePriorities", Guid.NewGuid().ToString("N"));
+        Environment.SetEnvironmentVariable("WINBITTORRENT_ENGINE_HOST_PATH", FindEngineHost());
+        Environment.SetEnvironmentVariable("WINBITTORRENT_DATA_ROOT", dataRoot);
+        var content = new byte[16384];
+        new Random(91).NextBytes(content);
+        await using var webSeed = await RangeHttpFileServer.StartAsync(content, TimeSpan.Zero);
+        await using var host = new EngineHostProcess(NullLogger<EngineHostProcess>.Instance);
+        try
+        {
+            await host.StartAsync();
+            var api = host.Client!.Torrents;
+            var path = Path.Combine(dataRoot, "priority.torrent");
+            var downloads = Directory.CreateDirectory(Path.Combine(dataRoot, "downloads")).FullName;
+            using var torrent = new MemoryStream();
+            torrent.Write(Encoding.ASCII.GetBytes("d4:infod5:filesl"
+                + "d6:lengthi16384e4:pathl9:first.binee"
+                + "d4:attr1:p6:lengthi16384e4:pathl4:.pad5:16384ee"
+                + "d6:lengthi16384e4:pathl6:nested10:normal.binee"
+                + "d6:lengthi16384e4:pathl6:nested8:high.binee"
+                + "d6:lengthi16384e4:pathl8:last.bineee"
+                + "4:name8:priority12:piece lengthi16384e6:pieces100:"));
+            for (var index = 0; index < 5; index++)
+                torrent.Write(SHA1.HashData(index == 1 ? new byte[16384] : content));
+            torrent.Write("ee"u8);
+            await File.WriteAllBytesAsync(path, torrent.ToArray());
+
+            var metadata = await api.ParseMetadataAsync(path);
+            var indexes = metadata["files"]!.AsArray().Select(file => file!["index"]!.GetValue<int>());
+            Assert.Equal([0, 2, 3, 4], indexes);
+            var hash = metadata["hash"]!.GetValue<string>();
+            var request = new TorrentAddRequest([], [path], SavePath: downloads, StartTorrent: false,
+                FirstLastPiecePriority: true, FilePriorities: new Dictionary<int, int> { [0] = 0, [3] = 6, [4] = 0 },
+                FilePriorityInfoHashes: TorrentIdentity.FromMetadata(metadata).ToArray());
+            var mismatch = await Assert.ThrowsAsync<LocalEngineException>(() =>
+                api.AddAsync(request with { FilePriorityInfoHashes = [new string('a', 40)] }));
+            Assert.Contains("Torrent metadata changed", mismatch.Message);
+            Assert.Empty(await api.GetInfoAsync());
+            await api.AddAsync(request);
+
+            Assert.Equal([0, 1, 6, 0], (await api.GetFilesAsync(hash)).Where(file => !file.IsPadding).Select(file => file.Priority));
+            await api.AddWebSeedsAsync(hash, [new Uri(webSeed.Url).GetLeftPart(UriPartial.Authority) + "/"]);
+            await api.ExecuteAsync(TorrentCommand.Start, hash);
+            await WaitUntilAsync(async () => (await api.GetInfoAsync()).Single().Progress >= 1, TimeSpan.FromSeconds(25));
+            var downloaded = Path.Combine(downloads, "priority");
+            Assert.False(File.Exists(Path.Combine(downloaded, "first.bin")));
+            Assert.False(File.Exists(Path.Combine(downloaded, "last.bin")));
+            Assert.Equal(2 * content.Length, webSeed.BytesServed);
+
+            await api.ExecuteAsync(TorrentCommand.Stop, hash);
+            await api.SetFilePriorityAsync(hash, [2], 7);
+            await api.SetFilePriorityAsync(hash, [3], 1);
+            await api.SetFilePriorityAsync(hash, [2], 6);
+            await WaitUntilAsync(async () => (await api.GetFilesAsync(hash)).Where(file => !file.IsPadding)
+                .Select(file => file.Priority).SequenceEqual([0, 6, 1, 0]), TimeSpan.FromSeconds(5));
+            await host.StopAsync();
+            await host.StartAsync();
+            Assert.Equal([0, 6, 1, 0], (await host.Client!.Torrents.GetFilesAsync(hash))
+                .Where(file => !file.IsPadding).Select(file => file.Priority));
+        }
+        finally
+        {
+            await host.StopAsync(force: true);
+            Environment.SetEnvironmentVariable("WINBITTORRENT_ENGINE_HOST_PATH", null);
+            Environment.SetEnvironmentVariable("WINBITTORRENT_DATA_ROOT", null);
+            DeleteWritableTree(dataRoot);
+        }
+    }
+
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public async Task DownloadCompletionHonorsStopSeedingPreference(bool stopAfterDownload)
+    {
+        var dataRoot = Path.Combine(Path.GetTempPath(), "WinBitTorrent.EngineHost.StopAfterDownload", Guid.NewGuid().ToString("N"));
+        Environment.SetEnvironmentVariable("WINBITTORRENT_ENGINE_HOST_PATH", FindEngineHost());
+        Environment.SetEnvironmentVariable("WINBITTORRENT_DATA_ROOT", dataRoot);
+        var content = new byte[16384];
+        new Random(73).NextBytes(content);
+        await using var webSeed = await RangeHttpFileServer.StartAsync(content, TimeSpan.Zero);
+        await using var host = new EngineHostProcess(NullLogger<EngineHostProcess>.Instance);
+        try
+        {
+            await host.StartAsync();
+            await host.Client!.Application.SetPreferencesAsync(new JsonObject
+            {
+                ["stop_seeding_on_completion"] = stopAfterDownload,
+                ["queueing_enabled"] = true,
+                ["recheck_completed_torrents"] = true
+            });
+            var api = host.Client.Torrents;
+            var downloads = Directory.CreateDirectory(Path.Combine(dataRoot, "downloads")).FullName;
+            var file = Path.Combine(dataRoot, "payload.torrent");
+            await File.WriteAllBytesAsync(file, CreateSingleFileTorrent("payload.bin", content));
+            await api.AddAsync(new TorrentAddRequest([], [file], SavePath: downloads, StartTorrent: false));
+            var hash = (await api.GetInfoAsync()).Single().Hash;
+            await api.AddWebSeedsAsync(hash, [webSeed.Url]);
+            await api.ExecuteAsync(TorrentCommand.Start, hash);
+
+            var expectedState = stopAfterDownload ? "stoppedUP" : "stalledUP";
+            await WaitUntilAsync(async () => (await api.GetInfoAsync()).Single().State == expectedState,
+                TimeSpan.FromSeconds(25));
+            Assert.Equal(content, await File.ReadAllBytesAsync(Path.Combine(downloads, "payload.bin")));
+
+            await host.StopAsync();
+            await host.StartAsync();
+            api = host.Client!.Torrents;
+            await WaitUntilAsync(async () => (await api.GetInfoAsync()).Single().State == expectedState,
+                TimeSpan.FromSeconds(15));
+            await api.ExecuteAsync(TorrentCommand.Start, hash);
+            await WaitUntilAsync(async () => (await api.GetInfoAsync()).Single().State == "stalledUP",
+                TimeSpan.FromSeconds(15));
         }
         finally
         {

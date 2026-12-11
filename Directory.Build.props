@@ -11,12 +11,10 @@
   <PropertyGroup>
     <WinBitTorrentRepositoryRoot>$(MSBuildThisFileDirectory)</WinBitTorrentRepositoryRoot>
     <WinBitTorrentRuntimeRoot>$(WinBitTorrentRepositoryRoot)artifacts\runtime</WinBitTorrentRuntimeRoot>
-    <Version>2.0.2</Version>
+    <Version>2.0.4</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-    <!-- The app only ships en-US, ru-RU and be-BY; without this, every NuGet
-         package's satellite resources (Microsoft.UI.Xaml.dll.mui etc.) get
-         copied for ~75 unused cultures on every build. -->
-    <SatelliteResourceLanguages>en-US;ru-RU;be-BY</SatelliteResourceLanguages>
+    <!-- Copy framework satellite resources only for languages offered in Settings. -->
+    <SatelliteResourceLanguages>en-US;ru-RU;be-BY;de-DE;es-ES;fr-FR;it-IT;ja-JP;ko-KR;pl-PL;pt-BR;tr-TR;zh-CN</SatelliteResourceLanguages>
     <!-- Publish profiles are imported later, so recognize the selected profile before choosing assets. -->
     <_WinBitTorrentPublishProfileName>$([System.IO.Path]::GetFileNameWithoutExtension('$(PublishProfile)'))</_WinBitTorrentPublishProfileName>
     <WinBitTorrentArchitecture Condition="'$(Platform)' == 'ARM64' or '$(RuntimeIdentifier)' == 'win-arm64' or '$(_WinBitTorrentPublishProfileName)' == 'win-arm64'">arm64</WinBitTorrentArchitecture>

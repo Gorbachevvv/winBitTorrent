@@ -56,6 +56,7 @@
             </MenuBarItem>
             <MenuBarItem x:Name="WorkspaceViewMenu" x:Uid="ViewMenu" Height="28" Margin="1,0" VerticalAlignment="Center" Title="View">
                 <ToggleMenuFlyoutItem x:Uid="AlternativeSpeedLimits" Text="Alternative speed limits" IsChecked="{Binding UseAlternativeSpeedLimits, Mode=OneWay}" Click="AlternativeSpeed_Click" />
+                <ToggleMenuFlyoutItem x:Name="TorrentDetailsMenuItem" x:Uid="TorrentDetailsMenu" Text="Torrent details pane" IsChecked="True" Click="TorrentDetailsMenu_Click" />
                 <MenuFlyoutSeparator />
                 <MenuFlyoutItem x:Uid="TransfersMenu" Text="Transfers" Tag="0" Click="NavigateMenu_Click" />
                 <MenuFlyoutItem x:Uid="RssMenu" Text="RSS Reader" Tag="1" Click="NavigateMenu_Click" />
@@ -200,7 +201,7 @@
                         </Grid>
                     </Border>
 
-                    <views:TransfersView Grid.Row="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
+                    <views:TransfersView x:Name="TransferList" Grid.Row="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
                 </Grid>
             </TabViewItem>
             <TabViewItem x:Uid="RssTab" Tag="1" Header="RSS Reader" HeaderTemplate="{StaticResource WorkspaceTabHeaderTemplate}" IconSource="{StaticResource RssIcon}" CornerRadius="8" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">

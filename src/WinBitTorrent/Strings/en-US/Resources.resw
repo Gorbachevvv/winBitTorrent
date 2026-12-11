@@ -904,4 +904,10 @@
   <data name="MissingLocate.Content" xml:space="preserve"><value>Find files…</value></data>
   <data name="MissingCheck.Content" xml:space="preserve"><value>Check again</value></data>
   <data name="MissingDownload.Content" xml:space="preserve"><value>Download missing data</value></data>
+  <data name="Files_PriorityNotApplied" xml:space="preserve"><value>The backend did not apply all file priorities.</value></data>
+  <data name="Details_Expand" xml:space="preserve"><value>Show torrent details</value></data>
+  <data name="Details_Resize" xml:space="preserve"><value>Drag to resize. Double-click to collapse.</value></data>
+  <data name="TorrentDetailsMenu.Text" xml:space="preserve"><value>Torrent details pane</value></data>
+  <data name="Setting_stop_seeding_on_completion" xml:space="preserve"><value>Stop torrents when their downloads complete</value></data>
+  <data name="Setting_stop_seeding_on_completion_Description" xml:space="preserve"><value>Stops each torrent after its selected files finish downloading. You can start seeding manually.</value></data>
 </root>

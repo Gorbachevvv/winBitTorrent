@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="FileMenu.Title" xml:space="preserve"><value>ファイル</value></data>
+  <data name="EditMenu.Title" xml:space="preserve"><value>編集</value></data>
+  <data name="ViewMenu.Title" xml:space="preserve"><value>表示</value></data>
+  <data name="ToolsMenu.Title" xml:space="preserve"><value>ツール</value></data>
+  <data name="HelpMenu.Title" xml:space="preserve"><value>ヘルプ</value></data>
+  <data name="AddTorrentFile.Text" xml:space="preserve"><value>Torrent ファイルを追加…</value></data>
+  <data name="AddTorrentLink.Text" xml:space="preserve"><value>Torrent リンクを追加…</value></data>
+  <data name="CreateTorrent.Text" xml:space="preserve"><value>Torrent を作成…</value></data>
+  <data name="Exit.Text" xml:space="preserve"><value>終了</value></data>
+  <data name="Start.Text" xml:space="preserve"><value>開始</value></data>
+  <data name="Stop.Text" xml:space="preserve"><value>停止</value></data>
+  <data name="Delete.Text" xml:space="preserve"><value>削除…</value></data>
+  <data name="ForceRecheck.Text" xml:space="preserve"><value>強制再チェック</value></data>
+  <data name="Reannounce.Text" xml:space="preserve"><value>再アナウンス</value></data>
+  <data name="ServerProfiles.Text" xml:space="preserve"><value>サーバープロフィール</value></data>
+  <data name="Options.Text" xml:space="preserve"><value>設定…</value></data>
+  <data name="FilterTorrents.PlaceholderText" xml:space="preserve"><value>名前で検索</value></data>
+  <data name="TransfersTab.Header" xml:space="preserve"><value>転送</value></data>
+  <data name="RssTab.Header" xml:space="preserve"><value>RSS リーダー</value></data>
+  <data name="SearchTab.Header" xml:space="preserve"><value>検索</value></data>
+  <data name="LogTab.Header" xml:space="preserve"><value>実行ログ</value></data>
+  <data name="StatusFilter.Header" xml:space="preserve"><value>状態</value></data>
+  <data name="CategoriesFilter.Header" xml:space="preserve"><value>カテゴリ</value></data>
+  <data name="TagsFilter.Header" xml:space="preserve"><value>タグ</value></data>
+  <data name="TrackersFilter.Header" xml:space="preserve"><value>トラッカー</value></data>
+  <data name="Sidebar_Filters" xml:space="preserve"><value>フィルター</value></data>
+  <data name="Sidebar_Collapse" xml:space="preserve"><value>崩壊フィルター</value></data>
+  <data name="Sidebar_Expand" xml:space="preserve"><value>拡張フィルター</value></data>
+  <data name="Sidebar_Resize" xml:space="preserve"><value>ダブルクリックして崩壊します。</value></data>
+  <data name="AlternativeSpeedLimits.Text" xml:space="preserve"><value>代替速度制限</value></data>
+  <data name="TransfersMenu.Text" xml:space="preserve"><value>転送</value></data>
+  <data name="RssMenu.Text" xml:space="preserve"><value>RSS リーダー</value></data>
+  <data name="SearchMenu.Text" xml:space="preserve"><value>検索</value></data>
+  <data name="LogMenu.Text" xml:space="preserve"><value>実行ログ</value></data>
+  <data name="CookiesMenu.Text" xml:space="preserve"><value>クッキー</value></data>
+  <data name="StatisticsMenu.Text" xml:space="preserve"><value>統計</value></data>
+  <data name="DocumentationMenu.Text" xml:space="preserve"><value>WinBitTorrent ドキュメント</value></data>
+  <data name="AboutMenu.Text" xml:space="preserve"><value>について</value></data>
+  <data name="Dialog_AboutDescription" xml:space="preserve"><value>WinUI 3 と libtorrent 2.0.13 を使用するネイティブ BitTorrent クライアント</value></data>
+  <data name="Dialog_AboutConnectedBackend" xml:space="preserve"><value>関連バックエンド: {0}</value></data>
+  <data name="Dialog_AboutRepository" xml:space="preserve"><value>GitHub リポジトリ</value></data>
+  <data name="Dialog_AboutHomepage" xml:space="preserve"><value>ホームページ</value></data>
+  <data name="Dialog_AboutLicense" xml:space="preserve"><value>WinBitTorrent のライセンスは GPL-3.0-or-later です。サードパーティーの通知とネイティブコードのソース情報はアプリに同梱されています。</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>閉じる</value></data>
+  <data name="CheckUpdatesMenu.Text" xml:space="preserve"><value>更新を確認…</value></data>
+  <data name="Update_DialogTitle" xml:space="preserve"><value>更新があります</value></data>
+  <data name="Update_AvailableHeadline" xml:space="preserve"><value>WinBitTorrent {0} が利用可能です。</value></data>
+  <data name="Update_CurrentVersionLine" xml:space="preserve"><value>バージョンは{0}です。</value></data>
+  <data name="Update_WhatsNew" xml:space="preserve"><value>何が新しい</value></data>
+  <data name="Update_UpdateNow" xml:space="preserve"><value>現在更新</value></data>
+  <data name="Update_Later" xml:space="preserve"><value>後に</value></data>
+  <data name="Update_CheckOnStartup" xml:space="preserve"><value>プログラムが始まるときの更新をチェックする</value></data>
+  <data name="Update_Downloading" xml:space="preserve"><value>更新をダウンロード中…</value></data>
+  <data name="Update_DownloadingPercent" xml:space="preserve"><value>更新をダウンロード中… {0:P0}</value></data>
+  <data name="Update_UpToDateTitle" xml:space="preserve"><value>あなたは現在まで</value></data>
+  <data name="Update_UpToDateMessage" xml:space="preserve"><value>WinBitTorrent {0} は最新バージョンです。</value></data>
+  <data name="Update_CheckFailed" xml:space="preserve"><value>更新は今すぐ確認できませんので、後で再度お試しください。</value></data>
+  <data name="Update_FailedTitle" xml:space="preserve"><value>更新が失敗</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>アップデートはダウンロードできません。</value></data>
+  <data name="Update_LaunchFailed" xml:space="preserve"><value>インストラクターは起動できませんでした。</value></data>
+  <data name="ToolbarAddTorrent.Label" xml:space="preserve"><value>Torrent を追加</value></data>
+  <data name="ToolbarAddLink.Label" xml:space="preserve"><value>リンクを追加</value></data>
+  <data name="ToolbarStart.Label" xml:space="preserve"><value>開始</value></data>
+  <data name="ToolbarStop.Label" xml:space="preserve"><value>停止</value></data>
+  <data name="ToolbarDelete.Label" xml:space="preserve"><value>削除</value></data>
+  <data name="ToolbarQueueUp.Label" xml:space="preserve"><value>移動アップ</value></data>
+  <data name="ToolbarQueueDown.Label" xml:space="preserve"><value>ダウン移動</value></data>
+  <data name="ToolbarAlternativeLimits.Label" xml:space="preserve"><value>代替速度制限</value></data>
+  <data name="ToolbarAddTorrent.ToolTipService.ToolTip" xml:space="preserve"><value>.torrent ファイルを追加する</value></data>
+  <data name="ToolbarAddLink.ToolTipService.ToolTip" xml:space="preserve"><value>磁気リンクまたはURLを追加する</value></data>
+  <data name="ToolbarStart.ToolTipService.ToolTip" xml:space="preserve"><value>選択したトーレントをスタートさせる</value></data>
+  <data name="ToolbarStop.ToolTipService.ToolTip" xml:space="preserve"><value>選ばれたトレントを止める</value></data>
+  <data name="ToolbarDelete.ToolTipService.ToolTip" xml:space="preserve"><value>選択したトーレンを削除する</value></data>
+  <data name="ToolbarQueueUp.ToolTipService.ToolTip" xml:space="preserve"><value>ダウンロード Queue に移動する</value></data>
+  <data name="ToolbarQueueDown.ToolTipService.ToolTip" xml:space="preserve"><value>ダウンロードコインに移動する</value></data>
+  <data name="ToolbarAlternativeLimits.ToolTipService.ToolTip" xml:space="preserve"><value>代替スピード制限</value></data>
+  <data name="RetryButton.Content" xml:space="preserve"><value>帰還</value></data>
+  <data name="TorrentDropText.Text" xml:space="preserve"><value>.torrent ファイルをここにダウンロード</value></data>
+  <data name="NewCategory.Text" xml:space="preserve"><value>新しいカテゴリ...</value></data>
+  <data name="EditCategory.Text" xml:space="preserve"><value>編集カテゴリ...</value></data>
+  <data name="DeleteCategory.Text" xml:space="preserve"><value>カテゴリ削除</value></data>
+  <data name="CreateTags.Text" xml:space="preserve"><value>タグを作る...</value></data>
+  <data name="DeleteTag.Text" xml:space="preserve"><value>タグ削除</value></data>
+  <data name="ForceStart.Text" xml:space="preserve"><value>強制開始</value></data>
+  <data name="QueueMenu.Text" xml:space="preserve"><value>キュー</value></data>
+  <data name="MoveTop.Text" xml:space="preserve"><value>トップへ移動</value></data>
+  <data name="MoveUp.Text" xml:space="preserve"><value>移動アップ</value></data>
+  <data name="MoveDown.Text" xml:space="preserve"><value>ダウン移動</value></data>
+  <data name="MoveBottom.Text" xml:space="preserve"><value>ダウンへ移動</value></data>
+  <data name="SequentialDownload.Text" xml:space="preserve"><value>連続順序でダウンロード</value></data>
+  <data name="FirstLastPriority.Text" xml:space="preserve"><value>最初と最後の部分をダウンロードする</value></data>
+  <data name="SuperSeeding.Text" xml:space="preserve"><value>スーパーシードモード</value></data>
+  <data name="CategoryMenu.Text" xml:space="preserve"><value>カテゴリ</value></data>
+  <data name="AddTags.Text" xml:space="preserve"><value>タグを追加...</value></data>
+  <data name="RemoveTags.Text" xml:space="preserve"><value>タグを削除...</value></data>
+  <data name="LimitRate.Text" xml:space="preserve"><value>レベル限度</value></data>
+  <data name="TransferLimits.Text" xml:space="preserve"><value>ダウンロード・アップロード制限...</value></data>
+  <data name="ShareLimits.Text" xml:space="preserve"><value>共有比とシード時間…</value></data>
+  <data name="RenameTorrent.Text" xml:space="preserve"><value>名称...</value></data>
+  <data name="SetLocation.Text" xml:space="preserve"><value>場所設定...</value></data>
+  <data name="TrackersWebSeeds.Text" xml:space="preserve"><value>トラッカーと Web シード</value></data>
+  <data name="AddTrackers.Text" xml:space="preserve"><value>トラッカーを追加...</value></data>
+  <data name="AddWebSeeds.Text" xml:space="preserve"><value>Web シードを追加…</value></data>
+  <data name="ExportTorrent.Text" xml:space="preserve"><value>輸出・トレント</value></data>
+  <data name="OpenDestination.Text" xml:space="preserve"><value>保存先フォルダーを開く</value></data>
+  <data name="PreviewAvailableFile.Text" xml:space="preserve"><value>ファースト利用可能なファイル</value></data>
+  <data name="TagsMenu.Text" xml:space="preserve"><value>タグ</value></data>
+  <data name="CopyMenu.Text" xml:space="preserve"><value>コピー</value></data>
+  <data name="CopyName.Text" xml:space="preserve"><value>名前</value></data>
+  <data name="CopyHashV1.Text" xml:space="preserve"><value>ハッシュ V1</value></data>
+  <data name="CopyHashV2.Text" xml:space="preserve"><value>ハッシュ V2</value></data>
+  <data name="CopyMagnet.Text" xml:space="preserve"><value>マグネスリンク</value></data>
+  <data name="ColumnQueue.Header" xml:space="preserve"><value>#</value></data>
+  <data name="ColumnName.Header" xml:space="preserve"><value>名前</value></data>
+  <data name="ColumnSize.Header" xml:space="preserve"><value>サイズ</value></data>
+  <data name="ColumnTotalSize.Header" xml:space="preserve"><value>合計サイズ</value></data>
+  <data name="ColumnProgress.Header" xml:space="preserve"><value>進捗</value></data>
+  <data name="ColumnStatus.Header" xml:space="preserve"><value>状態</value></data>
+  <data name="ColumnSeeds.Header" xml:space="preserve"><value>シード</value></data>
+  <data name="ColumnPeers.Header" xml:space="preserve"><value>ピア</value></data>
+  <data name="ColumnDownSpeed.Header" xml:space="preserve"><value>ダウンロード速度</value></data>
+  <data name="ColumnUpSpeed.Header" xml:space="preserve"><value>アップロード速度</value></data>
+  <data name="ColumnEta.Header" xml:space="preserve"><value>エタ</value></data>
+  <data name="ColumnRatio.Header" xml:space="preserve"><value>共有比</value></data>
+  <data name="ColumnPopularity.Header" xml:space="preserve"><value>人気</value></data>
+  <data name="ColumnCategory.Header" xml:space="preserve"><value>カテゴリ</value></data>
+  <data name="ColumnTags.Header" xml:space="preserve"><value>タグ</value></data>
+  <data name="ColumnAddedOn.Header" xml:space="preserve"><value>追加日時</value></data>
+  <data name="ColumnCompletedOn.Header" xml:space="preserve"><value>完了日時</value></data>
+  <data name="ColumnTracker.Header" xml:space="preserve"><value>トラッカー</value></data>
+  <data name="ColumnDownLimit.Header" xml:space="preserve"><value>ダウン限界</value></data>
+  <data name="ColumnUpLimit.Header" xml:space="preserve"><value>アップグレード</value></data>
+  <data name="ColumnDownloaded.Header" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="ColumnUploaded.Header" xml:space="preserve"><value>アップロード</value></data>
+  <data name="ColumnDownloadedSession.Header" xml:space="preserve"><value>ダウンロードセッション</value></data>
+  <data name="ColumnUploadedSession.Header" xml:space="preserve"><value>アップロードセッション</value></data>
+  <data name="ColumnAmountLeft.Header" xml:space="preserve"><value>残りの金額</value></data>
+  <data name="ColumnTimeActive.Header" xml:space="preserve"><value>時間アクティブ</value></data>
+  <data name="ColumnSavePath.Header" xml:space="preserve"><value>保存先</value></data>
+  <data name="ColumnCompleted.Header" xml:space="preserve"><value>完了</value></data>
+  <data name="ColumnRatioLimit.Header" xml:space="preserve"><value>レベル限度</value></data>
+  <data name="ColumnSeenComplete.Header" xml:space="preserve"><value>最後に見た完璧</value></data>
+  <data name="ColumnLastActivity.Header" xml:space="preserve"><value>最後の活動</value></data>
+  <data name="ColumnAvailability.Header" xml:space="preserve"><value>利用可能</value></data>
+  <data name="ColumnDownloadPath.Header" xml:space="preserve"><value>ダウンロードコース</value></data>
+  <data name="ColumnInfoHashV1.Header" xml:space="preserve"><value>ハッシュ V1</value></data>
+  <data name="ColumnInfoHashV2.Header" xml:space="preserve"><value>ハッシュ V2</value></data>
+  <data name="ColumnReannounce.Header" xml:space="preserve"><value>再アナウンス</value></data>
+  <data name="ColumnPrivate.Header" xml:space="preserve"><value>プライベル</value></data>
+  <data name="ColumnCreatedOn.Header" xml:space="preserve"><value>で作られた</value></data>
+  <data name="TorrentState_Error" xml:space="preserve"><value>エラー</value></data>
+  <data name="TorrentState_Seeding" xml:space="preserve"><value>シード中</value></data>
+  <data name="TorrentState_Completed" xml:space="preserve"><value>完了</value></data>
+  <data name="TorrentState_QueuedUpload" xml:space="preserve"><value>アップロード待ち</value></data>
+  <data name="TorrentState_StalledUpload" xml:space="preserve"><value>アップロード停滞中</value></data>
+  <data name="TorrentState_Checking" xml:space="preserve"><value>チェック</value></data>
+  <data name="TorrentState_Downloading" xml:space="preserve"><value>ダウンロード中</value></data>
+  <data name="TorrentState_Stopped" xml:space="preserve"><value>停止中</value></data>
+  <data name="TorrentState_QueuedDownload" xml:space="preserve"><value>ダウンロード待ち</value></data>
+  <data name="TorrentState_StalledDownload" xml:space="preserve"><value>ダウンロード停滞中</value></data>
+  <data name="TorrentState_Allocating" xml:space="preserve"><value>割り当て</value></data>
+  <data name="TorrentState_Moving" xml:space="preserve"><value>移動</value></data>
+  <data name="TorrentState_CheckingResumeData" xml:space="preserve"><value>リサイクルデータチェック</value></data>
+  <data name="TorrentState_Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>すべて</value></data>
+  <data name="Filter_Downloading" xml:space="preserve"><value>ダウンロード中</value></data>
+  <data name="Filter_Seeding" xml:space="preserve"><value>シード中</value></data>
+  <data name="Filter_Completed" xml:space="preserve"><value>完了</value></data>
+  <data name="Filter_Stopped" xml:space="preserve"><value>停止中</value></data>
+  <data name="Filter_Active" xml:space="preserve"><value>アクティブ</value></data>
+  <data name="Filter_Inactive" xml:space="preserve"><value>無効</value></data>
+  <data name="Filter_Stalled" xml:space="preserve"><value>停滞中</value></data>
+  <data name="Filter_Errored" xml:space="preserve"><value>間違った</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>はい</value></data>
+  <data name="Common_No" xml:space="preserve"><value>ノー</value></data>
+  <data name="SettingsWindow.Title" xml:space="preserve"><value>設定</value></data>
+  <data name="SettingsBehavior.Content" xml:space="preserve"><value>動作</value></data>
+  <data name="SettingsDownloads.Content" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="SettingsConnection.Content" xml:space="preserve"><value>接続</value></data>
+  <data name="SettingsSpeed.Content" xml:space="preserve"><value>速度</value></data>
+  <data name="SettingsBitTorrent.Content" xml:space="preserve"><value>ビットトレント</value></data>
+  <data name="SettingsSearch.Content" xml:space="preserve"><value>検索</value></data>
+  <data name="SettingsRss.Content" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsWebUi.Content" xml:space="preserve"><value>ウェブ UI</value></data>
+  <data name="SettingsAdvanced.Content" xml:space="preserve"><value>詳細設定</value></data>
+  <data name="CommonCancel.Content" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="CommonApply.Content" xml:space="preserve"><value>適用</value></data>
+  <data name="SettingsSection_Behavior" xml:space="preserve"><value>動作</value></data>
+  <data name="SettingsSection_Downloads" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="SettingsSection_Connection" xml:space="preserve"><value>接続</value></data>
+  <data name="SettingsSection_Speed" xml:space="preserve"><value>速度</value></data>
+  <data name="SettingsSection_BitTorrent" xml:space="preserve"><value>ビットトレント</value></data>
+  <data name="SettingsSection_Search" xml:space="preserve"><value>検索</value></data>
+  <data name="SettingsSection_RSS" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsSection_WebUI" xml:space="preserve"><value>ウェブ UI</value></data>
+  <data name="SettingsSection_Advanced" xml:space="preserve"><value>詳細設定</value></data>
+  <data name="Settings_ManagedTooltip" xml:space="preserve"><value>WinBitTorrent によって管理され、ループバックのみで利用できます。</value></data>
+  <data name="Settings_ManagedTitle" xml:space="preserve"><value>地元プロフィール管理</value></data>
+  <data name="Settings_ManagedMessage" xml:space="preserve"><value>Web UI アドレス、ポート、および認証は WinBitTorrent によって制御されています。</value></data>
+  <data name="Settings_Applied" xml:space="preserve"><value>設定が適用されます。</value></data>
+  <data name="Choice_System" xml:space="preserve"><value>システムの既定値</value></data>
+  <data name="Choice_English" xml:space="preserve"><value>英語</value></data>
+  <data name="Choice_Russian" xml:space="preserve"><value>ロシア</value></data>
+  <data name="Choice_Belarusian" xml:space="preserve"><value>ベラルーシ</value></data>
+  <data name="Choice_SystemTheme" xml:space="preserve"><value>システム設定の使用</value></data>
+  <data name="Choice_Light" xml:space="preserve"><value>ライト</value></data>
+  <data name="Choice_Dark" xml:space="preserve"><value>ダーク</value></data>
+  <data name="Choice_None" xml:space="preserve"><value>誰も</value></data>
+  <data name="Choice_HttpProxy" xml:space="preserve"><value>HTTP</value></data>
+  <data name="Choice_Socks4" xml:space="preserve"><value>ソックス4</value></data>
+  <data name="Choice_Socks5" xml:space="preserve"><value>ソックス5</value></data>
+  <data name="Choice_EncryptionPrefer" xml:space="preserve"><value>暗号化を好む</value></data>
+  <data name="Choice_EncryptionForce" xml:space="preserve"><value>暗号化が必要</value></data>
+  <data name="Choice_EncryptionDisable" xml:space="preserve"><value>無効暗号化</value></data>
+  <data name="Choice_ResumeLegacy" xml:space="preserve"><value>ファストレースファイル</value></data>
+  <data name="Choice_ResumeSqlite" xml:space="preserve"><value>SQLite データベース</value></data>
+  <data name="Setting_ui_language" xml:space="preserve"><value>言語</value></data>
+  <data name="Setting_ui_theme" xml:space="preserve"><value>応用テーマ</value></data>
+  <data name="Setting_ui_confirmDelete" xml:space="preserve"><value>トレント削除の確認</value></data>
+  <data name="Setting_updates_checkOnStartup" xml:space="preserve"><value>プログラムが始まるときの更新をチェックする</value></data>
+  <data name="Setting_ui_compactDensity" xml:space="preserve"><value>コンパクトインターフェイス密度の使用</value></data>
+  <data name="Setting_save_path" xml:space="preserve"><value>デフォルトコース保存</value></data>
+  <data name="Setting_temp_path_enabled" xml:space="preserve"><value>不完全なトーレンを別々のフォルダーに保存する</value></data>
+  <data name="Setting_temp_path" xml:space="preserve"><value>不完全なトレントパス</value></data>
+  <data name="Setting_create_subfolder_enabled" xml:space="preserve"><value>複数のファイルを含むトレントのサブフォルダーを作成する</value></data>
+  <data name="Setting_auto_tmm_enabled" xml:space="preserve"><value>自動トレント管理</value></data>
+  <data name="Setting_preallocate_all" xml:space="preserve"><value>デスクスペースの予備</value></data>
+  <data name="Setting_listen_port" xml:space="preserve"><value>接続ポータル</value></data>
+  <data name="Setting_upnp" xml:space="preserve"><value>UPnP / NAT-PMP ポート送信を使用する</value></data>
+  <data name="Setting_random_port" xml:space="preserve"><value>スタートアップで自動的に利用可能なポートを選択する</value></data>
+  <data name="Setting_proxy_type" xml:space="preserve"><value>プロキシタイプ</value></data>
+  <data name="Setting_proxy_ip" xml:space="preserve"><value>プロキシホスト</value></data>
+  <data name="Setting_proxy_port" xml:space="preserve"><value>プロキシポート</value></data>
+  <data name="Setting_dl_limit" xml:space="preserve"><value>グローバルダウンロード制限(KiB/s, 0 = unlimited)</value></data>
+  <data name="Setting_up_limit" xml:space="preserve"><value>全体のアップロード上限（KiB/s、0 = 無制限）</value></data>
+  <data name="Setting_alt_dl_limit" xml:space="preserve"><value>ダウンロード制限(KiB/s)</value></data>
+  <data name="Setting_alt_up_limit" xml:space="preserve"><value>代替アップロード制限(KiB/s)</value></data>
+  <data name="Setting_scheduler_enabled" xml:space="preserve"><value>代替利率の制限</value></data>
+  <data name="Setting_dht" xml:space="preserve"><value>DHT を可能にする</value></data>
+  <data name="Setting_pex" xml:space="preserve"><value>ピア交換（PeX）を有効にする</value></data>
+  <data name="Setting_lsd" xml:space="preserve"><value>ローカルピア検出を有効にする</value></data>
+  <data name="Setting_encryption" xml:space="preserve"><value>暗号化モード</value></data>
+  <data name="Setting_queueing_enabled" xml:space="preserve"><value>Torrent のキュー</value></data>
+  <data name="Setting_max_active_downloads" xml:space="preserve"><value>最大アクティブダウンロード</value></data>
+  <data name="Setting_max_active_uploads" xml:space="preserve"><value>最大アクティブアップロード</value></data>
+  <data name="Setting_search_enabled" xml:space="preserve"><value>検索エンジンを有効にする</value></data>
+  <data name="Setting_python_executable_path" xml:space="preserve"><value>Python 実行可能</value></data>
+  <data name="Setting_rss_processing_enabled" xml:space="preserve"><value>RSSフィードを捕獲できる</value></data>
+  <data name="Setting_rss_refresh_interval" xml:space="preserve"><value>食事のリフレッシュ(分間)</value></data>
+  <data name="Setting_rss_max_articles_per_feed" xml:space="preserve"><value>最大数 食品ごとに</value></data>
+  <data name="Setting_rss_auto_downloading_enabled" xml:space="preserve"><value>RSS 自動ダウンロード</value></data>
+  <data name="Setting_web_ui_address" xml:space="preserve"><value>IPアドレス</value></data>
+  <data name="Setting_web_ui_port" xml:space="preserve"><value>港</value></data>
+  <data name="Setting_web_ui_username" xml:space="preserve"><value>ユーザー名</value></data>
+  <data name="Setting_web_ui_upnp" xml:space="preserve"><value>UPnP / NAT-PMP を使用する</value></data>
+  <data name="Setting_web_ui_csrf_protection_enabled" xml:space="preserve"><value>CSRFの保護</value></data>
+  <data name="Setting_resume_data_storage_type" xml:space="preserve"><value>データストレージタイプのリセット</value></data>
+  <data name="Setting_memory_working_set_limit" xml:space="preserve"><value>物理メモリ使用制限(MiB)</value></data>
+  <data name="Setting_disk_cache" xml:space="preserve"><value>ディスクキャッシュ（MiB、-1 = 自動）</value></data>
+  <data name="Setting_async_io_threads" xml:space="preserve"><value>アシンクロン I/O 線</value></data>
+  <data name="Setting_recheck_completed_torrents" xml:space="preserve"><value>レイチェック・トーレンが完成</value></data>
+  <data name="Setting_anonymous_mode" xml:space="preserve"><value>匿名モードを有効にする</value></data>
+  <data name="DetailsGeneral.Header" xml:space="preserve"><value>全般</value></data>
+  <data name="DetailsTrackers.Header" xml:space="preserve"><value>トラッカー</value></data>
+  <data name="DetailsPeers.Header" xml:space="preserve"><value>ピア</value></data>
+  <data name="DetailsHttpSources.Header" xml:space="preserve"><value>HTTP ソース</value></data>
+  <data name="DetailsContent.Header" xml:space="preserve"><value>ファイル</value></data>
+  <data name="DetailsSpeed.Header" xml:space="preserve"><value>速度</value></data>
+  <data name="DetailsGeneralSelector.Text" xml:space="preserve"><value>全般</value></data>
+  <data name="DetailsTrackersSelector.Text" xml:space="preserve"><value>トラッカー</value></data>
+  <data name="DetailsPeersSelector.Text" xml:space="preserve"><value>ピア</value></data>
+  <data name="DetailsHttpSourcesSelector.Text" xml:space="preserve"><value>HTTP ソース</value></data>
+  <data name="DetailsFilesSelector.Text" xml:space="preserve"><value>ファイル</value></data>
+  <data name="DetailsSpeedSelector.Text" xml:space="preserve"><value>速度</value></data>
+  <data name="SpeedGraphTitle.Text" xml:space="preserve"><value>転送速度</value></data>
+  <data name="SpeedGraphWindow.Text" xml:space="preserve"><value>過去3分間の歴史</value></data>
+  <data name="SpeedGraphDownload.Text" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="SpeedGraphUpload.Text" xml:space="preserve"><value>アップロード</value></data>
+  <data name="SpeedGraphPeak.Text" xml:space="preserve"><value>ピーク</value></data>
+  <data name="SpeedGraphAverage.Text" xml:space="preserve"><value>平均</value></data>
+  <data name="SpeedGraph_ThreeMinutesAgo" xml:space="preserve"><value>・3分</value></data>
+  <data name="SpeedGraph_TwoMinutesAgo" xml:space="preserve"><value>・2分</value></data>
+  <data name="SpeedGraph_OneMinuteAgo" xml:space="preserve"><value>・1分</value></data>
+  <data name="SpeedGraph_Now" xml:space="preserve"><value>現在</value></data>
+  <data name="SpeedGraphRangeOneMinute.Content" xml:space="preserve"><value>最後の瞬間</value></data>
+  <data name="SpeedGraphRangeThreeMinutes.Content" xml:space="preserve"><value>過去3分間</value></data>
+  <data name="SpeedGraphRangeFiveMinutes.Content" xml:space="preserve"><value>過去5分間</value></data>
+  <data name="SpeedGraphRangeFifteenMinutes.Content" xml:space="preserve"><value>最後の15分</value></data>
+  <data name="SpeedGraph_SecondsAgoFormat" xml:space="preserve"><value>{0} 秒</value></data>
+  <data name="SpeedGraph_MinutesAgoFormat" xml:space="preserve"><value>{0} 分</value></data>
+  <data name="DetailsProgress.Text" xml:space="preserve"><value>進捗</value></data>
+  <data name="DetailsAvailability.Text" xml:space="preserve"><value>利用可能</value></data>
+  <data name="DetailsMapComplete.Text" xml:space="preserve"><value>完全</value></data>
+  <data name="DetailsMapDownloading.Text" xml:space="preserve"><value>ダウンロード中</value></data>
+  <data name="DetailsMapMissing.Text" xml:space="preserve"><value>欠席</value></data>
+  <data name="DetailsMapUnavailable.Text" xml:space="preserve"><value>不適用</value></data>
+  <data name="DetailsMapPartial.Text" xml:space="preserve"><value>完全なコピーが 1 つ未満</value></data>
+  <data name="DetailsMapAvailable.Text" xml:space="preserve"><value>完全なコピーが 1 つ以上</value></data>
+  <data name="DetailsEmptyTitle.Text" xml:space="preserve"><value>トレントを選択</value></data>
+  <data name="DetailsEmptyDescription.Text" xml:space="preserve"><value>リストからトレントを選択して詳細を見る</value></data>
+  <data name="DetailsTimeActive.Text" xml:space="preserve"><value>時間アクティブ</value></data>
+  <data name="DetailsEta.Text" xml:space="preserve"><value>エタ</value></data>
+  <data name="DetailsDownloaded.Text" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="DetailsUploaded.Text" xml:space="preserve"><value>アップロード</value></data>
+  <data name="DetailsDownSpeed.Text" xml:space="preserve"><value>ダウンロード速度</value></data>
+  <data name="DetailsUpSpeed.Text" xml:space="preserve"><value>アップロード速度</value></data>
+  <data name="DetailsRatio.Text" xml:space="preserve"><value>共有比</value></data>
+  <data name="DetailsSavePath.Text" xml:space="preserve"><value>保存先</value></data>
+  <data name="DetailsInfoHash.Text" xml:space="preserve"><value>ハッシュ V1</value></data>
+  <data name="DetailsComment.Text" xml:space="preserve"><value>コメント</value></data>
+  <data name="RemoveSelectedTrackers.Text" xml:space="preserve"><value>選択したトラッカーを削除する</value></data>
+  <data name="BanSelectedPeers.Text" xml:space="preserve"><value>選択したピアをブロック</value></data>
+  <data name="RemoveSelectedWebSeeds.Text" xml:space="preserve"><value>選択した Web シードを削除</value></data>
+  <data name="DetailHeaderUrl.Text" xml:space="preserve"><value>URL</value></data>
+  <data name="DetailHeaderStatus.Text" xml:space="preserve"><value>状態</value></data>
+  <data name="DetailHeaderSeeds.Text" xml:space="preserve"><value>シード</value></data>
+  <data name="DetailHeaderPeers.Text" xml:space="preserve"><value>ピア</value></data>
+  <data name="DetailHeaderMessage.Text" xml:space="preserve"><value>メッセージ</value></data>
+  <data name="DetailHeaderIpPort.Text" xml:space="preserve"><value>IP / ポート</value></data>
+  <data name="DetailHeaderCountry.Text" xml:space="preserve"><value>国</value></data>
+  <data name="DetailHeaderClient.Text" xml:space="preserve"><value>顧客</value></data>
+  <data name="DetailHeaderFlags.Text" xml:space="preserve"><value>旗</value></data>
+  <data name="DetailHeaderName.Text" xml:space="preserve"><value>名前</value></data>
+  <data name="DetailHeaderSize.Text" xml:space="preserve"><value>サイズ</value></data>
+  <data name="DetailHeaderPriority.Text" xml:space="preserve"><value>優先度</value></data>
+  <data name="FilePrioritySkip.Text" xml:space="preserve"><value>ダウンロードしない</value></data>
+  <data name="FilePriorityNormal.Text" xml:space="preserve"><value>正常優先順位</value></data>
+  <data name="FilePriorityHigh.Text" xml:space="preserve"><value>優先順位</value></data>
+  <data name="FilePriorityMaximum.Text" xml:space="preserve"><value>最大優先順位</value></data>
+  <data name="Connection_Starting" xml:space="preserve"><value>スタート...</value></data>
+  <data name="Connection_StartingBackend" xml:space="preserve"><value>スタートバックエンド...</value></data>
+  <data name="Connection_Connecting" xml:space="preserve"><value>つながる...</value></data>
+  <data name="Connection_Authenticating" xml:space="preserve"><value>正確化...</value></data>
+  <data name="Connection_Connected" xml:space="preserve"><value>つながる</value></data>
+  <data name="Connection_Reconnecting" xml:space="preserve"><value>再接続...</value></data>
+  <data name="Connection_Failed" xml:space="preserve"><value>接続が失敗</value></data>
+  <data name="Connection_Stopping" xml:space="preserve"><value>停止...</value></data>
+  <data name="Connection_Disconnected" xml:space="preserve"><value>解体</value></data>
+  <data name="Status_Dht" xml:space="preserve"><value>DHT</value></data>
+  <data name="Search_Ready" xml:space="preserve"><value>準備</value></data>
+  <data name="Search_Starting" xml:space="preserve"><value>検索開始...</value></data>
+  <data name="Search_Running" xml:space="preserve"><value>走る</value></data>
+  <data name="Search_Stopped" xml:space="preserve"><value>停止中</value></data>
+  <data name="Search_Results" xml:space="preserve"><value>結果</value></data>
+  <data name="AddTorrentWindow.Title" xml:space="preserve"><value>Torrent を追加</value></data>
+  <data name="AddTorrentTitle.Text" xml:space="preserve"><value>Torrent を追加</value></data>
+  <data name="AddTorrentSources.Header" xml:space="preserve"><value>トレントリンク、磁気リンク、または地元の .torrent ファイル</value></data>
+  <data name="AddTorrentSources.PlaceholderText" xml:space="preserve"><value>1 ラインによる情報源</value></data>
+  <data name="CommonBrowse.Content" xml:space="preserve"><value>参照…</value></data>
+  <data name="AddTorrentPreview.Content" xml:space="preserve"><value>メタデータ予測</value></data>
+  <data name="AddTorrentSavePath.Header" xml:space="preserve"><value>保存先</value></data>
+  <data name="AddTorrentCategory.Header" xml:space="preserve"><value>カテゴリ</value></data>
+  <data name="AddTorrentTags.Header" xml:space="preserve"><value>タグ</value></data>
+  <data name="AddTorrentTags.PlaceholderText" xml:space="preserve"><value>タグ1、タグ2</value></data>
+  <data name="AddTorrentStart.Content" xml:space="preserve"><value>追加後に始める</value></data>
+  <data name="AddTorrentAutoTmm.Content" xml:space="preserve"><value>自動トレント管理</value></data>
+  <data name="AddTorrentSequential.Content" xml:space="preserve"><value>連続順序でダウンロード</value></data>
+  <data name="AddTorrentFirstLast.Content" xml:space="preserve"><value>最初と最後の部分をダウンロードする</value></data>
+  <data name="AddTorrentSkipCheck.Content" xml:space="preserve"><value>ハッシュチェック</value></data>
+  <data name="AddTorrentDownLimit.Header" xml:space="preserve"><value>ダウンロード制限(KiB/s)</value></data>
+  <data name="AddTorrentUpLimit.Header" xml:space="preserve"><value>アップロード制限(KiB/s)</value></data>
+  <data name="AddTorrentMetadataHint.Text" xml:space="preserve"><value>磁石、URL、またはトレントファイルを表示してそのコンテンツを検証します。</value></data>
+  <data name="CommonSelectAll.Content" xml:space="preserve"><value>すべて選択</value></data>
+  <data name="CommonSelectNone.Content" xml:space="preserve"><value>選択をすべて解除</value></data>
+  <data name="AddTorrentRawMetadata.Header" xml:space="preserve"><value>原料メタデータ</value></data>
+  <data name="AddTorrentManagementMode.Text" xml:space="preserve"><value>トレント管理モード</value></data>
+  <data name="AddTorrentManagementManual.Content" xml:space="preserve"><value>マニュアル</value></data>
+  <data name="AddTorrentManagementAutomatic.Content" xml:space="preserve"><value>自動</value></data>
+  <data name="AddTorrentSavePathLabel.Text" xml:space="preserve"><value>保存先</value></data>
+  <data name="AddTorrentUseTempPath.Content" xml:space="preserve"><value>未完のトレントへのもう一つのパスを使用する</value></data>
+  <data name="AddTorrent_SavePathRequired" xml:space="preserve"><value>節約コースを選択します。</value></data>
+  <data name="AddTorrent_DownloadPathRequired" xml:space="preserve"><value>不完全なトレントデータのためのコースを選択します。</value></data>
+  <data name="AddTorrentSettingsTitle.Text" xml:space="preserve"><value>トレント設定</value></data>
+  <data name="AddTorrentCategoryLabel.Text" xml:space="preserve"><value>カテゴリ:</value></data>
+  <data name="AddTorrentTagsLabel.Text" xml:space="preserve"><value>タグ :</value></data>
+  <data name="AddTorrentStopConditionLabel.Text" xml:space="preserve"><value>停止条件:</value></data>
+  <data name="AddTorrentStopConditionNone.Content" xml:space="preserve"><value>誰も</value></data>
+  <data name="AddTorrentContentLayoutLabel.Text" xml:space="preserve"><value>コンテンツレイアウト:</value></data>
+  <data name="AddTorrentContentLayoutOriginal.Content" xml:space="preserve"><value>オリジナル</value></data>
+  <data name="AddTorrentInfoTitle.Text" xml:space="preserve"><value>トレント情報</value></data>
+  <data name="AddTorrentInfoName.Text" xml:space="preserve"><value>名称:</value></data>
+  <data name="AddTorrentInfoSize.Text" xml:space="preserve"><value>サイズ:</value></data>
+  <data name="AddTorrentInfoDate.Text" xml:space="preserve"><value>日付:</value></data>
+  <data name="AddTorrentInfoHashV1.Text" xml:space="preserve"><value>インフォハッシュ v1:</value></data>
+  <data name="AddTorrentInfoHashV2.Text" xml:space="preserve"><value>インフォハッシュ v2:</value></data>
+  <data name="AddTorrentInfoComment.Text" xml:space="preserve"><value>コメント:</value></data>
+  <data name="AddTorrentSourcesPanel.Header" xml:space="preserve"><value>トレントソース</value></data>
+  <data name="AddTorrentDestinationTitle.Text" xml:space="preserve"><value>節約</value></data>
+  <data name="AddTorrentDestinationDescription.Text" xml:space="preserve"><value>どのように、どこでトレントが保存されるかを選択します。</value></data>
+  <data name="AddTorrentOrganizationTitle.Text" xml:space="preserve"><value>組織</value></data>
+  <data name="AddTorrentStartLabel.Text" xml:space="preserve"><value>追加後に始める</value></data>
+  <data name="AddTorrentStartDescription.Text" xml:space="preserve"><value>すぐに選択したファイルをダウンロードします。</value></data>
+  <data name="AddTorrentAdvancedTitle.Text" xml:space="preserve"><value>高度なオプション</value></data>
+  <data name="AddTorrentAdvancedDescription.Text" xml:space="preserve"><value>暫定ルート、転送注文、チェック、スピード制限</value></data>
+  <data name="AddTorrentUseTempPathLabel.Text" xml:space="preserve"><value>不完全なデータのための別々のルート</value></data>
+  <data name="AddTorrentSequentialLabel.Text" xml:space="preserve"><value>連続順序でダウンロード</value></data>
+  <data name="AddTorrentFirstLastLabel.Text" xml:space="preserve"><value>最初と最後の部分をダウンロードする</value></data>
+  <data name="AddTorrentSkipCheckLabel.Text" xml:space="preserve"><value>ハッシュチェック</value></data>
+  <data name="AddTorrentInfoDescription.Text" xml:space="preserve"><value>作成日、ハッシュ、コメント。</value></data>
+  <data name="AddTorrentSourcesDescription.Text" xml:space="preserve"><value>オリジナルのリンクを編集するか、別の .torrent ファイルを追加します。</value></data>
+  <data name="AddTorrentSourcesTitle.Text" xml:space="preserve"><value>トレントソース</value></data>
+  <data name="AddTorrentChangePath.Content" xml:space="preserve"><value>変更</value></data>
+  <data name="AddTorrentManagementGroupTitle.Text" xml:space="preserve"><value>管理と位置</value></data>
+  <data name="AddTorrentManagementGroupDescription.Text" xml:space="preserve"><value>不完全なデータの管理モードとパス</value></data>
+  <data name="AddTorrentDownloadGroupTitle.Text" xml:space="preserve"><value>チェック&amp;ダウンロード</value></data>
+  <data name="AddTorrentDownloadGroupDescription.Text" xml:space="preserve"><value>ハッシュチェック、順次ダウンロード、およびパーツ優先順位</value></data>
+  <data name="AddTorrentLimitsGroupTitle.Text" xml:space="preserve"><value>スピード制限</value></data>
+  <data name="AddTorrentLimitsGroupDescription.Text" xml:space="preserve"><value>ダウンロード・アップロード制限</value></data>
+  <data name="AddTorrentOtherGroupTitle.Text" xml:space="preserve"><value>他の</value></data>
+  <data name="AddTorrentOtherGroupDescription.Text" xml:space="preserve"><value>オリジナルリンクと追加のトレントファイル</value></data>
+  <data name="AddTorrent_MetadataNotLoaded" xml:space="preserve"><value>メタデータ未充電</value></data>
+  <data name="AddTorrentFilesTitle.Text" xml:space="preserve"><value>ファイル</value></data>
+  <data name="AddTorrent_MetadataReady" xml:space="preserve"><value>ダウンロードするファイルを選択します。</value></data>
+  <data name="AddTorrentBrowseFile.Content" xml:space="preserve"><value>トレントを追加...</value></data>
+  <data name="AddTorrentFilesFilter.PlaceholderText" xml:space="preserve"><value>フィルターファイル...</value></data>
+  <data name="AddTorrentFileNameHeader.Text" xml:space="preserve"><value>名前</value></data>
+  <data name="AddTorrentFileSizeHeader.Text" xml:space="preserve"><value>合計サイズ</value></data>
+  <data name="AddTorrentFilePriorityHeader.Text" xml:space="preserve"><value>優先度</value></data>
+  <data name="AddTorrentPriorityDoNotDownload.Content" xml:space="preserve"><value>ダウンロードしない</value></data>
+  <data name="AddTorrentPriorityNormal.Content" xml:space="preserve"><value>通常</value></data>
+  <data name="AddTorrentPriorityHigh.Content" xml:space="preserve"><value>高</value></data>
+  <data name="AddTorrentPriorityMaximum.Content" xml:space="preserve"><value>最大</value></data>
+  <data name="CommonNotAvailable" xml:space="preserve"><value>N / A</value></data>
+  <data name="CommonAdd.Content" xml:space="preserve"><value>追加</value></data>
+  <data name="SearchPattern.PlaceholderText" xml:space="preserve"><value>検索パターン</value></data>
+  <data name="SearchCategoryAll.Content" xml:space="preserve"><value>すべてのカテゴリ</value></data>
+  <data name="SearchCategoryMovies.Content" xml:space="preserve"><value>映画</value></data>
+  <data name="SearchCategoryTv.Content" xml:space="preserve"><value>テレビ番組</value></data>
+  <data name="SearchCategoryMusic.Content" xml:space="preserve"><value>音楽</value></data>
+  <data name="SearchCategoryGames.Content" xml:space="preserve"><value>ゲーム</value></data>
+  <data name="SearchCategorySoftware.Content" xml:space="preserve"><value>ソフトウェア</value></data>
+  <data name="SearchAllPlugins.PlaceholderText" xml:space="preserve"><value>すべてのプラグイン</value></data>
+  <data name="SearchButton.Content" xml:space="preserve"><value>検索</value></data>
+  <data name="SearchStop.Content" xml:space="preserve"><value>停止</value></data>
+  <data name="SearchDownload.Content" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="SearchPlugins.Content" xml:space="preserve"><value>検索プラグイン</value></data>
+  <data name="SearchColumnLeechers.Header" xml:space="preserve"><value>読者</value></data>
+  <data name="SearchColumnEngine.Header" xml:space="preserve"><value>エンジン</value></data>
+  <data name="RssNewFeed.Label" xml:space="preserve"><value>新しいフード</value></data>
+  <data name="RssNewFolder.Label" xml:space="preserve"><value>新しいフォルダー</value></data>
+  <data name="RssRefresh.Label" xml:space="preserve"><value>更新</value></data>
+  <data name="RssRemove.Label" xml:space="preserve"><value>削除</value></data>
+  <data name="RssRules.Label" xml:space="preserve"><value>RSS ルール</value></data>
+  <data name="RssFeeds.Text" xml:space="preserve"><value>栄養</value></data>
+  <data name="RssArticles.Text" xml:space="preserve"><value>記事</value></data>
+  <data name="RssOpenLink.Content" xml:space="preserve"><value>オープンリンク</value></data>
+  <data name="AddTorrent_LoadingMetadata" xml:space="preserve"><value>トレントメタデータの充電...</value></data>
+  <data name="AddTorrent_MetadataFailed" xml:space="preserve"><value>トレントメタデータは充電できません。</value></data>
+  <data name="AddTorrent_MetadataCancelled" xml:space="preserve"><value>メタデータの充電が止まりました。</value></data>
+  <data name="AddTorrentStopPreview.Content" xml:space="preserve"><value>停止</value></data>
+  <data name="AddTorrent_SourceRequired" xml:space="preserve"><value>少なくとも1つの .torrent ファイル、URL、または磁気リンクを追加します。</value></data>
+  <data name="AddTorrent_ClearUnwantedFiles" xml:space="preserve"><value>ダウンロードしないファイルの選択を解除してください。</value></data>
+  <data name="AddTorrent_LocalPrioritiesHint" xml:space="preserve"><value>アップロードされた .torrent ファイルの優先順位は、追加後にファイル タブから変更できます。</value></data>
+  <data name="AddTorrent_File" xml:space="preserve"><value>ファイル</value></data>
+  <data name="AddTorrent_Files" xml:space="preserve"><value>ファイル</value></data>
+  <data name="Common_Apply" xml:space="preserve"><value>適用</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Common_Delete" xml:space="preserve"><value>削除</value></data>
+  <data name="Common_Confirm" xml:space="preserve"><value>確認</value></data>
+  <data name="Common_OK" xml:space="preserve"><value>OK</value></data>
+  <data name="Dialog_LocalFilesUnavailableTitle" xml:space="preserve"><value>地元のファイルは利用できません。</value></data>
+  <data name="Dialog_LocalFilesUnavailableMessage" xml:space="preserve"><value>WinBitTorrent は管理された地元のバックエンドのためのフォルダーのみを開くことができます。</value></data>
+  <data name="Dialog_DestinationUnavailableTitle" xml:space="preserve"><value>目的地フォルダーは利用できません。</value></data>
+  <data name="Dialog_ReportedSavePath" xml:space="preserve"><value>バックエンドレポート ルートを保存</value></data>
+  <data name="Dialog_DownloadPath" xml:space="preserve"><value>ダウンロードコース</value></data>
+  <data name="Dialog_PathUnavailableReason" xml:space="preserve"><value>コースはまだ存在しない場合、またはトーレントメタデータが合成を完了していない場合があります。</value></data>
+  <data name="Category_Uncategorized" xml:space="preserve"><value>カテゴリなし</value></data>
+  <data name="Category_New" xml:space="preserve"><value>新しいカテゴリ...</value></data>
+  <data name="Dialog_ActionFailedTitle" xml:space="preserve"><value>行動失敗</value></data>
+  <data name="Dialog_CategoryName" xml:space="preserve"><value>カテゴリ名</value></data>
+  <data name="Dialog_DefaultSavePath" xml:space="preserve"><value>デフォルトコース保存</value></data>
+  <data name="Dialog_NewCategory" xml:space="preserve"><value>新しいカテゴリ</value></data>
+  <data name="Dialog_EditCategory" xml:space="preserve"><value>編集カテゴリ</value></data>
+  <data name="Dialog_DeleteCategory" xml:space="preserve"><value>カテゴリ削除?</value></data>
+  <data name="Dialog_DeleteCategoryMessage" xml:space="preserve"><value>「{0}」内の Torrent はカテゴリなしになります。</value></data>
+  <data name="Dialog_CreateTags" xml:space="preserve"><value>タグを作る</value></data>
+  <data name="Dialog_CommaSeparatedTags" xml:space="preserve"><value>別々のタグ名</value></data>
+  <data name="Dialog_DeleteTag" xml:space="preserve"><value>タグ削除?</value></data>
+  <data name="Dialog_DeleteTagMessage" xml:space="preserve"><value>すべてのトーレントから「{0}」を削除する?</value></data>
+  <data name="Dialog_TorrentTags" xml:space="preserve"><value>トレントタグ</value></data>
+  <data name="Dialog_DownloadLimit" xml:space="preserve"><value>ダウンロード制限(KiB/s, 0 = unlimited)</value></data>
+  <data name="Dialog_UploadLimit" xml:space="preserve"><value>アップロード制限(KiB/s、0=無制限)</value></data>
+  <data name="Dialog_TorrentRateLimits" xml:space="preserve"><value>トレント料金制限</value></data>
+  <data name="Dialog_RatioLimit" xml:space="preserve"><value>共有比の上限（-1 = 全体設定）</value></data>
+  <data name="Dialog_SeedingTimeLimit" xml:space="preserve"><value>シード時間の上限（分、-1 = 全体設定）</value></data>
+  <data name="Dialog_InactiveSeedingTime" xml:space="preserve"><value>シードのアイドル時間（分、-1 = 全体設定）</value></data>
+  <data name="Dialog_ShareLimits" xml:space="preserve"><value>シェア制限</value></data>
+  <data name="Dialog_RenameTorrent" xml:space="preserve"><value>トレント名</value></data>
+  <data name="Dialog_NewName" xml:space="preserve"><value>新名</value></data>
+  <data name="Dialog_SetTorrentLocation" xml:space="preserve"><value>トレントの位置設定</value></data>
+  <data name="Dialog_ServerPath" xml:space="preserve"><value>トレントバックエンドへの道</value></data>
+  <data name="Dialog_AddTrackers" xml:space="preserve"><value>トラッカーを追加</value></data>
+  <data name="Dialog_TrackerPerLine" xml:space="preserve"><value>1 トラッカー URL / ライン</value></data>
+  <data name="Dialog_AddHttpSources" xml:space="preserve"><value>HTTP ソースを追加する</value></data>
+  <data name="Dialog_UrlPerLine" xml:space="preserve"><value>1 ラインごとに URL</value></data>
+  <data name="Dialog_PreviewUnavailable" xml:space="preserve"><value>プレビューは利用できません。</value></data>
+  <data name="Dialog_SelectDownloadedFile" xml:space="preserve"><value>ファイルのタブでダウンロードされたファイルを選択します。</value></data>
+  <data name="Dialog_DownloadedFileNotFound" xml:space="preserve"><value>ダウンロードされたファイルは現地では見つかりませんでした。</value></data>
+  <data name="Dialog_ExpectedPath" xml:space="preserve"><value>予想通路</value></data>
+  <data name="Dialog_AlsoDeleteFiles" xml:space="preserve"><value>ディスク上のファイルも削除する</value></data>
+  <data name="Dialog_AlsoDeleteSourceFile" xml:space="preserve"><value>また、追加された .torrent ファイルを削除する</value></data>
+  <data name="Dialog_DeleteSelectedTorrents" xml:space="preserve"><value>選択した Torrent（{0} 件）を削除しますか？</value></data>
+  <data name="Filter_Uncategorized" xml:space="preserve"><value>カテゴリなし</value></data>
+  <data name="Log_Blocked" xml:space="preserve"><value>ブロック</value></data>
+  <data name="Log_Allowed" xml:space="preserve"><value>許可</value></data>
+  <data name="Log_Normal" xml:space="preserve"><value>通常</value></data>
+  <data name="Log_Information" xml:space="preserve"><value>情報</value></data>
+  <data name="Log_Warning" xml:space="preserve"><value>警告</value></data>
+  <data name="Log_Critical" xml:space="preserve"><value>批判</value></data>
+  <data name="LogNormal.Content" xml:space="preserve"><value>通常</value></data>
+  <data name="LogInformation.Content" xml:space="preserve"><value>情報</value></data>
+  <data name="LogWarning.Content" xml:space="preserve"><value>警告</value></data>
+  <data name="LogCritical.Content" xml:space="preserve"><value>批判</value></data>
+  <data name="CommonRefresh.Content" xml:space="preserve"><value>更新</value></data>
+  <data name="LogClear.Content" xml:space="preserve"><value>明確な視点</value></data>
+  <data name="LogGeneralTab.Header" xml:space="preserve"><value>一般ログ</value></data>
+  <data name="LogPeerTab.Header" xml:space="preserve"><value>ピアログ</value></data>
+  <data name="LogHeaderTime.Text" xml:space="preserve"><value>時間</value></data>
+  <data name="LogHeaderLevel.Text" xml:space="preserve"><value>レベル</value></data>
+  <data name="LogHeaderIp.Text" xml:space="preserve"><value>IPアドレス</value></data>
+  <data name="LogHeaderAction.Text" xml:space="preserve"><value>アクション</value></data>
+  <data name="LogHeaderReason.Text" xml:space="preserve"><value>理由</value></data>
+  <data name="ProfilesWindow.Title" xml:space="preserve"><value>サーバープロフィール</value></data>
+  <data name="ProfilesTitle.Text" xml:space="preserve"><value>プロファイル</value></data>
+  <data name="CommonNew.Content" xml:space="preserve"><value>新規</value></data>
+  <data name="CommonDelete.Content" xml:space="preserve"><value>削除</value></data>
+  <data name="CommonClose.Content" xml:space="preserve"><value>閉じる</value></data>
+  <data name="CommonSave.Content" xml:space="preserve"><value>保存</value></data>
+  <data name="ProfileConnection.Text" xml:space="preserve"><value>接続</value></data>
+  <data name="ProfileName.Header" xml:space="preserve"><value>プロフィール名</value></data>
+  <data name="ProfileAddress.Header" xml:space="preserve"><value>サーバーアドレス</value></data>
+  <data name="ProfileAuthentication.Header" xml:space="preserve"><value>認証</value></data>
+  <data name="ProfileUserPassword.Content" xml:space="preserve"><value>ユーザー名とパスワード</value></data>
+  <data name="ProfileApiKey.Content" xml:space="preserve"><value>メーカー API キー</value></data>
+  <data name="ProfileUsername.Header" xml:space="preserve"><value>ユーザー名</value></data>
+  <data name="ProfileSecret.Header" xml:space="preserve"><value>パスワードまたはAPIキー</value></data>
+  <data name="ProfileFingerprint.Header" xml:space="preserve"><value>TLS証明書 SHA-256 指紋(オプション)</value></data>
+  <data name="ProfileTrustFingerprint.Content" xml:space="preserve"><value>私はこの証明書の指紋を確認し、明確に信頼しています。</value></data>
+  <data name="ProfileSecretsProtected.Title" xml:space="preserve"><value>秘密は守られている。</value></data>
+  <data name="ProfileSecretsProtected.Message" xml:space="preserve"><value>パスワードおよび API キーは、JSON プロフィールから別々に Windows Credential Manager に保存されます。</value></data>
+  <data name="ProfileSaveConnect.Content" xml:space="preserve"><value>保存・接続</value></data>
+  <data name="CreateTorrentWindow.Title" xml:space="preserve"><value>トレントを作る</value></data>
+  <data name="CreateTorrentTitle.Text" xml:space="preserve"><value>新しいトレントを作る</value></data>
+  <data name="CreateTorrentSource.Header" xml:space="preserve"><value>ソースファイルまたはフォルダー</value></data>
+  <data name="CommonFile.Content" xml:space="preserve"><value>ファイル...</value></data>
+  <data name="CommonFolder.Content" xml:space="preserve"><value>フォルダー...</value></data>
+  <data name="CreateTorrentOutput.Header" xml:space="preserve"><value>出力 .torrentファイル</value></data>
+  <data name="CreateTorrentTrackers.Header" xml:space="preserve"><value>トラッカーURL(ラインごとに1つ、白いラインが新しいレベルを開始)</value></data>
+  <data name="CreateTorrentComment.Header" xml:space="preserve"><value>コメント</value></data>
+  <data name="CreateTorrentPieceSize.Header" xml:space="preserve"><value>パーツサイズ</value></data>
+  <data name="ChoiceAutomatic.Content" xml:space="preserve"><value>自動</value></data>
+  <data name="CreateTorrentPrivate.Content" xml:space="preserve"><value>プライベートトレント</value></data>
+  <data name="CreateTorrentSeed.Content" xml:space="preserve"><value>シードを開始</value></data>
+  <data name="CreateTorrentReady.Text" xml:space="preserve"><value>準備</value></data>
+  <data name="CommonCreate.Content" xml:space="preserve"><value>作成</value></data>
+  <data name="CookiesWindow.Title" xml:space="preserve"><value>クッキー</value></data>
+  <data name="CookiesTitle.Text" xml:space="preserve"><value>Backend クッキー</value></data>
+  <data name="CookiesJson.Header" xml:space="preserve"><value>JSON クッキーアレイ</value></data>
+  <data name="CookiesSave.Content" xml:space="preserve"><value>クッキー保存</value></data>
+  <data name="SearchPluginsWindow.Title" xml:space="preserve"><value>検索プラグイン</value></data>
+  <data name="SearchPluginsTitle.Text" xml:space="preserve"><value>検索プラグイン</value></data>
+  <data name="PluginsInstall.Content" xml:space="preserve"><value>インストール...</value></data>
+  <data name="PluginsUninstall.Content" xml:space="preserve"><value>解体</value></data>
+  <data name="PluginsEnable.Content" xml:space="preserve"><value>有効にする</value></data>
+  <data name="PluginsDisable.Content" xml:space="preserve"><value>無効にする</value></data>
+  <data name="PluginsUpdate.Content" xml:space="preserve"><value>更新をチェック</value></data>
+  <data name="RssRulesWindow.Title" xml:space="preserve"><value>RSSダウンロードルール</value></data>
+  <data name="RssRulesListTitle.Text" xml:space="preserve"><value>ルール</value></data>
+  <data name="RssRuleTitle.Text" xml:space="preserve"><value>自動ダウンロードルール</value></data>
+  <data name="RssRuleName.Header" xml:space="preserve"><value>ルール名</value></data>
+  <data name="RssRuleEnabled.Header" xml:space="preserve"><value>許可</value></data>
+  <data name="RssRuleMustContain.Header" xml:space="preserve"><value>含まれるべき</value></data>
+  <data name="RssRuleMustContain.PlaceholderText" xml:space="preserve"><value>単語によって分離された</value></data>
+  <data name="RssRuleMustNotContain.Header" xml:space="preserve"><value>含まれるべきではない</value></data>
+  <data name="RssRuleEpisode.Header" xml:space="preserve"><value>エピソードフィルター</value></data>
+  <data name="RssRuleCategory.Header" xml:space="preserve"><value>カテゴリ分類</value></data>
+  <data name="RssRuleFeeds.Header" xml:space="preserve"><value>食料にルールを適用する</value></data>
+  <data name="RssRuleFeeds.PlaceholderText" xml:space="preserve"><value>フィードのパスを 1 行に 1 つ入力します。すべてのフィードを使う場合は空欄のままにします。</value></data>
+  <data name="RssRuleSavePath.Header" xml:space="preserve"><value>別のディレクトリに保存する</value></data>
+  <data name="RssRuleRegex.Content" xml:space="preserve"><value>定期的な表現</value></data>
+  <data name="RssRuleSmartFilter.Content" xml:space="preserve"><value>スマートエピソードフィルター</value></data>
+  <data name="RssRulePaused.Content" xml:space="preserve"><value>トレントを追加する停止</value></data>
+  <data name="RssRuleSave.Content" xml:space="preserve"><value>ルール保存</value></data>
+  <data name="WindowTitle_AddTorrent" xml:space="preserve"><value>Torrent を追加</value></data>
+  <data name="WindowTitle_Cookies" xml:space="preserve"><value>クッキー</value></data>
+  <data name="WindowTitle_CreateTorrent" xml:space="preserve"><value>トレントを作る</value></data>
+  <data name="WindowTitle_Profiles" xml:space="preserve"><value>サーバープロフィール</value></data>
+  <data name="WindowTitle_RssRules" xml:space="preserve"><value>RSSダウンロードルール</value></data>
+  <data name="WindowTitle_SearchPlugins" xml:space="preserve"><value>検索プラグイン</value></data>
+  <data name="WindowTitle_Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="Tray_Show" xml:space="preserve"><value>WinBitTorrentを表示する</value></data>
+  <data name="Tray_Hide" xml:space="preserve"><value>WinBitTorrent を隠す</value></data>
+  <data name="Tray_AddTorrentFile" xml:space="preserve"><value>トレントファイルを追加する</value></data>
+  <data name="Tray_AddTorrentLink" xml:space="preserve"><value>トレントリンクを追加する</value></data>
+  <data name="Tray_AlternativeSpeedLimits" xml:space="preserve"><value>代替速度制限</value></data>
+  <data name="Tray_GlobalSpeedLimits" xml:space="preserve"><value>グローバルスピード制限...</value></data>
+  <data name="Tray_StartAll" xml:space="preserve"><value>すべてをまとめ</value></data>
+  <data name="Tray_StopAll" xml:space="preserve"><value>すべての休憩</value></data>
+  <data name="Tray_Options" xml:space="preserve"><value>設定…</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>WinBitTorrent を終了</value></data>
+  <data name="TrackersMenu.Text" xml:space="preserve"><value>トラッカー検索</value></data>
+  <data name="TrackersTab.Header" xml:space="preserve"><value>トラッカー</value></data>
+  <data name="TrackerPickerTitle.Text" xml:space="preserve"><value>トラッカー検索</value></data>
+  <data name="TrackerPickerSubtitle.Text" xml:space="preserve"><value>トラッカーを選択します. より多くのプロバイダーが後で追加されます。</value></data>
+  <data name="TrackerBackText.Text" xml:space="preserve"><value>すべてのトラッカー</value></data>
+  <data name="TrackerBackSearchText.Text" xml:space="preserve"><value>すべてのトラッカー</value></data>
+  <data name="TrackerLoginTitle.Text" xml:space="preserve"><value>RuTracker にサインイン</value></data>
+  <data name="TrackerLoginSubtitle.Text" xml:space="preserve"><value>あなたの認証は、Windows Credential Manager に安全に保存されます。</value></data>
+  <data name="TrackerUserName.Header" xml:space="preserve"><value>ユーザー名</value></data>
+  <data name="TrackerPassword.Header" xml:space="preserve"><value>パスワード</value></data>
+  <data name="TrackerProxySwitch.Header" xml:space="preserve"><value>RuTracker プロキシ</value></data>
+  <data name="TrackerProxySwitch.OnContent" xml:space="preserve"><value>オン</value></data>
+  <data name="TrackerProxySwitch.OffContent" xml:space="preserve"><value>オフ</value></data>
+  <data name="TrackerProxyHint.Text" xml:space="preserve"><value>公式 RuTracker ブラウザ拡張子からプロキシを使用する:</value></data>
+  <data name="TrackerSignIn.Content" xml:space="preserve"><value>サインイン</value></data>
+  <data name="TrackerBrowserSignIn.Content" xml:space="preserve"><value>ブラウザを介してサインイン / solve captcha</value></data>
+  <data name="TrackerBrowserBackText.Text" xml:space="preserve"><value>すべてのトラッカー</value></data>
+  <data name="TrackerSecureLoginTitle.Text" xml:space="preserve"><value>RuTracker への安全なログイン</value></data>
+  <data name="TrackerBrowserHint.Text" xml:space="preserve"><value>ログインしてキャプチャを完了します. WinBitTorrent はセッションを自動的に認識します。</value></data>
+  <data name="TrackerBrowserComplete.Content" xml:space="preserve"><value>チェックイン</value></data>
+  <data name="TrackerBrowserBlockedTitle.Text" xml:space="preserve"><value>サインインページは充電されていません。</value></data>
+  <data name="TrackerBrowserBlockedHint.Text" xml:space="preserve"><value>トラッカーは通常、インターネットプロバイダーによってブロックされます. 下のトラッカープロキシをスイッチして再度試してみてください。</value></data>
+  <data name="TrackerBrowserRetry.Content" xml:space="preserve"><value>ページを再アップロード</value></data>
+  <data name="TrackerBrowserResetSession.Content" xml:space="preserve"><value>またサインアップ</value></data>
+  <data name="Tracker_BrowserSessionRejected" xml:space="preserve"><value>トラッカーは保存されたセッションを受け入れませんでした. 削除するには「再度サインイン」を使用します。</value></data>
+  <data name="TrackerBrowserLoadingText.Text" xml:space="preserve"><value>サインインページを開く...</value></data>
+  <data name="Tracker_BrowserLoadTimedOut" xml:space="preserve"><value>トラッカーは25秒以内に反応しなかった。</value></data>
+  <data name="Tracker_BrowserProxyUnavailable" xml:space="preserve"><value>プロキシはサインインブラウザに適用されなかったので、直接接続している: {0}</value></data>
+  <data name="TrackerQuery.PlaceholderText" xml:space="preserve"><value>トラッカーを検索</value></data>
+  <data name="TrackerSearch.Content" xml:space="preserve"><value>検索</value></data>
+  <data name="TrackerStop.Content" xml:space="preserve"><value>停止</value></data>
+  <data name="TrackerColumnPublished.Header" xml:space="preserve"><value>追加</value></data>
+  <data name="TrackerOpenTopic.Content" xml:space="preserve"><value>オープンテーマ</value></data>
+  <data name="TrackerDownload.Content" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="TrackerSignOut.Content" xml:space="preserve"><value>サインアップ</value></data>
+  <data name="Tracker_EnterCredentials" xml:space="preserve"><value>ユーザー名とパスワードを入力</value></data>
+  <data name="Tracker_SigningIn" xml:space="preserve"><value>サインは...</value></data>
+  <data name="Tracker_BrowserLoginStatus" xml:space="preserve"><value>完全なサインインと内蔵ブラウザのキャプチャ。</value></data>
+  <data name="Tracker_ImportingBrowserSession" xml:space="preserve"><value>RuTracker セッションをチェック...</value></data>
+  <data name="Tracker_SessionExpired" xml:space="preserve"><value>RuTracker のセッションが切れました。もう一度ログインしてください。</value></data>
+  <data name="Tracker_BrowserOpenFailed" xml:space="preserve"><value>RuTrackerのサインインページを開くことはできません: {0}</value></data>
+  <data name="Tracker_BrowserNotSignedIn" xml:space="preserve"><value>登録はまだ完了していません. クレジットを入力してキャプチャを完了します。</value></data>
+  <data name="Tracker_BrowserNavigationBlocked" xml:space="preserve"><value>RuTrackerのサインインページだけがここで利用できます。</value></data>
+  <data name="Tracker_BrowserNavigationFailed" xml:space="preserve"><value>サインインページはダウンロードできません: {0}</value></data>
+  <data name="Tracker_WaitingForBrowserLogin" xml:space="preserve"><value>RuTracker へのログインを待っています…</value></data>
+  <data name="Tracker_BrowserSessionReadFailed" xml:space="preserve"><value>RuTracker セッションをチェックできない: {0}</value></data>
+  <data name="Tracker_Ready" xml:space="preserve"><value>準備</value></data>
+  <data name="Tracker_SearchingNamed" xml:space="preserve"><value>検索結果 {0}...</value></data>
+  <data name="Tracker_SeasonQuerySuffix" xml:space="preserve"><value>シーズン {0}</value></data>
+  <data name="Tracker_ResultCount" xml:space="preserve"><value>結果: {0}</value></data>
+  <data name="Tracker_QBittorrentRequired" xml:space="preserve"><value>ダウンロード前にトレントバックエンドに接続します。</value></data>
+  <data name="Tracker_Downloading" xml:space="preserve"><value>トレントファイルのダウンロード</value></data>
+  <data name="Tracker_Added" xml:space="preserve"><value>トレントが追加。</value></data>
+  <data name="Tracker_AddWindowReady" xml:space="preserve"><value>トレントファイルをダウンロードしました. レビュー オプションを追加します。</value></data>
+  <data name="Tracker_MagnetReady" xml:space="preserve"><value>マグネートリンク準備完了 レビュー オプションを追加</value></data>
+  <data name="Tracker_SignedOut" xml:space="preserve"><value>別口座で入力!別の口座で入力</value></data>
+  <data name="CatalogFeaturedTitle.Text" xml:space="preserve"><value>映画の検索</value></data>
+  <data name="TrackersSectionTitle.Text" xml:space="preserve"><value>トラッカー</value></data>
+  <data name="CatalogBackToSourcesText.Text" xml:space="preserve"><value>ソース</value></data>
+  <data name="TrackerBackToTitle.Content" xml:space="preserve"><value>タイトルに戻る</value></data>
+  <data name="CatalogQuery.PlaceholderText" xml:space="preserve"><value>映画やテレビ番組を検索</value></data>
+  <data name="Catalog_Section_Trending" xml:space="preserve"><value>今日のトレンド</value></data>
+  <data name="Catalog_Section_PopularMovies" xml:space="preserve"><value>人気映画</value></data>
+  <data name="Catalog_Section_PopularTv" xml:space="preserve"><value>人気テレビ番組</value></data>
+  <data name="Catalog_Section_TopRatedMovies" xml:space="preserve"><value>トップ評価映画</value></data>
+  <data name="Catalog_Section_TopRatedTv" xml:space="preserve"><value>トップ評価テレビ番組</value></data>
+  <data name="Catalog_Section_NowPlaying" xml:space="preserve"><value>今は劇場で</value></data>
+  <data name="Catalog_Section_Upcoming" xml:space="preserve"><value>まもなく来る</value></data>
+  <data name="Catalog_Section_OnTheAir" xml:space="preserve"><value>空中でのテレビ番組</value></data>
+  <data name="CatalogSimilarTitle.Text" xml:space="preserve"><value>類似タイトル</value></data>
+  <data name="CatalogDetailsHeading.Text" xml:space="preserve"><value>詳細</value></data>
+  <data name="CatalogTrackerPickerTitle.Text" xml:space="preserve"><value>トラッカーを選ぶ</value></data>
+  <data name="Catalog_DirectorLabel" xml:space="preserve"><value>ディレクター</value></data>
+  <data name="Catalog_CreatorsLabel" xml:space="preserve"><value>クリエイター</value></data>
+  <data name="CatalogSeasonLabel.Text" xml:space="preserve"><value>季節</value></data>
+  <data name="Catalog_SeasonLabel" xml:space="preserve"><value>シーズン {0}</value></data>
+  <data name="Catalog_EpisodeCountShort" xml:space="preserve"><value>全 {0} 話</value></data>
+  <data name="CatalogBackText.Text" xml:space="preserve"><value>カタログ</value></data>
+  <data name="CatalogCastLabel.Text" xml:space="preserve"><value>キャスト:</value></data>
+  <data name="CatalogDownload.Content" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="CatalogWatch.Content" xml:space="preserve"><value>見る</value></data>
+  <data name="Catalog_NotConfigured" xml:space="preserve"><value>設定 &gt; カタログで TMDB API キーを設定して、映画/TV カタログをアップロードします。</value></data>
+  <data name="CatalogNavHome.Content" xml:space="preserve"><value>ホーム &gt;</value></data>
+  <data name="CatalogNavMovies.Content" xml:space="preserve"><value>映画</value></data>
+  <data name="CatalogNavTv.Content" xml:space="preserve"><value>テレビ番組</value></data>
+  <data name="CatalogNavFavorites.Content" xml:space="preserve"><value>お気に入り</value></data>
+  <data name="CatalogFavoritesEmpty.Text" xml:space="preserve"><value>まだブックマークはありません. タイトルを開いてお気に入りに追加します。</value></data>
+  <data name="Catalog_AddFavorite" xml:space="preserve"><value>お気に入りに追加</value></data>
+  <data name="Catalog_RemoveFavorite" xml:space="preserve"><value>お気に入り</value></data>
+  <data name="Catalog_WatchUnavailable" xml:space="preserve"><value>最初にタイトルをダウンロードして見る。</value></data>
+  <data name="Catalog_RuntimeMinutes" xml:space="preserve"><value>{0} 分</value></data>
+  <data name="Catalog_SeasonCount" xml:space="preserve"><value>{0}シーズン</value></data>
+  <data name="SettingsCatalog.Content" xml:space="preserve"><value>カタログ</value></data>
+  <data name="SettingsSection_Catalog" xml:space="preserve"><value>カタログ</value></data>
+  <data name="Setting_catalog_tmdb_apiKey" xml:space="preserve"><value>TMDB API キー</value></data>
+  <data name="Setting_catalog_tmdb_apiKey_Description" xml:space="preserve"><value>themoviedb.org から無料の API キー、映画/TV カタログをアップロードするために使用されます. あなた自身で themoviedb.org に登録し、キーを生成する必要があります - WinBitTorrent はあなたのためにそれを行うことはできません。</value></data>
+  <data name="Settings_GetTmdbKey" xml:space="preserve"><value>火の鍵を...</value></data>
+  <data name="DuplicateTorrent_Title" xml:space="preserve"><value>トレントはすでに存在している。</value></data>
+  <data name="DuplicateTorrent_Message" xml:space="preserve"><value>Torrent '{0}' はすでに転送リストにあります. 新しいソースからトラッカーを組み合わせたいですか?</value></data>
+  <data name="DuplicateTorrent_Private" xml:space="preserve"><value>トレント「{0}」はプライベートで、トラッカーは合併できない。</value></data>
+  <data name="Connection_NotConnected" xml:space="preserve"><value>トレントバックエンドに接続されていない。</value></data>
+  <data name="Settings_NotConnectedTitle" xml:space="preserve"><value>トレントバックエンドは接続されません。</value></data>
+  <data name="Settings_NotConnectedMessage" xml:space="preserve"><value>トレントバックエンドに接続して、これらの設定を表示し変更します。</value></data>
+  <data name="Settings_AppliedVerified" xml:space="preserve"><value>設定が適用され、バックエンドによって確認されました。</value></data>
+  <data name="Settings_VerificationFailed" xml:space="preserve"><value>バックエンドはこれらの設定を適用しませんでした: {0}</value></data>
+  <data name="SettingsConnection_ProtocolTitle" xml:space="preserve"><value>プロトコルと聴覚ポート</value></data>
+  <data name="SettingsConnection_ProtocolDescription" xml:space="preserve"><value>ピアがこのクライアントに接続する方法を設定します。ポートを 0 にすると、OS が空いているポートを選びます。</value></data>
+  <data name="SettingsConnection_LimitsTitle" xml:space="preserve"><value>接続制限</value></data>
+  <data name="SettingsConnection_LimitsDescription" xml:space="preserve"><value>制限しない場合は -1 を指定します。上限を低めにすると、ルーターの負荷やメモリ使用量を抑えられます。</value></data>
+  <data name="SettingsConnection_ProxyTitle" xml:space="preserve"><value>プロキシサーバー</value></data>
+  <data name="SettingsConnection_ProxyDescription" xml:space="preserve"><value>トレントトラフィックがプロキシを通じてルーティングされるものを選択します。</value></data>
+  <data name="SettingsConnection_I2pTitle" xml:space="preserve"><value>I2P(実験)</value></data>
+  <data name="SettingsConnection_I2pDescription" xml:space="preserve"><value>実行するI2PルーターとSAMブリッジが必要です。</value></data>
+  <data name="SettingsConnection_FilterTitle" xml:space="preserve"><value>IPフィルター</value></data>
+  <data name="SettingsConnection_FilterDescription" xml:space="preserve"><value>互換性のあるフィルターリストをアップロードするか、個々のアドレスを手動でブロックします。</value></data>
+  <data name="SettingsConnection_RandomPort" xml:space="preserve"><value>ランダムポート</value></data>
+  <data name="Setting_bittorrent_protocol" xml:space="preserve"><value>ピア接続プロトコル</value></data>
+  <data name="Setting_max_connec" xml:space="preserve"><value>全体の最大接続数（-1 = 無制限）</value></data>
+  <data name="Setting_max_connec_per_torrent" xml:space="preserve"><value>Torrent ごとの最大接続数（-1 = 無制限）</value></data>
+  <data name="Setting_max_uploads" xml:space="preserve"><value>全体の最大アップロードスロット数（-1 = 無制限）</value></data>
+  <data name="Setting_max_uploads_per_torrent" xml:space="preserve"><value>Torrent ごとの最大アップロードスロット数（-1 = 無制限）</value></data>
+  <data name="Setting_proxy_hostname_lookup" xml:space="preserve"><value>プロキシを通じてホスト名を解決する</value></data>
+  <data name="Setting_proxy_auth_enabled" xml:space="preserve"><value>プロキシは認証が必要です。</value></data>
+  <data name="Setting_proxy_username" xml:space="preserve"><value>プロキシユーザー名</value></data>
+  <data name="Setting_proxy_password" xml:space="preserve"><value>プロキシパスワード</value></data>
+  <data name="Setting_proxy_bittorrent" xml:space="preserve"><value>プロキシを使用して BitTorrent トラフィック</value></data>
+  <data name="Setting_proxy_peer_connections" xml:space="preserve"><value>ピア接続でプロキシを使用する</value></data>
+  <data name="Setting_proxy_rss" xml:space="preserve"><value>プロキシを使用して RSS</value></data>
+  <data name="Setting_proxy_misc" xml:space="preserve"><value>一般トラフィックのためのプロキシ</value></data>
+  <data name="Setting_i2p_enabled" xml:space="preserve"><value>I2Pの機能</value></data>
+  <data name="Setting_i2p_address" xml:space="preserve"><value>I2P SAM ブリッジ ホスト</value></data>
+  <data name="Setting_i2p_port" xml:space="preserve"><value>I2P サム橋</value></data>
+  <data name="Setting_i2p_mixed_mode" xml:space="preserve"><value>I2P トーレント(混合モード)の定期的なペアを許可する</value></data>
+  <data name="Setting_ip_filter_enabled" xml:space="preserve"><value>IPフィルターを有効にする</value></data>
+  <data name="Setting_ip_filter_path" xml:space="preserve"><value>IP フィルターファイル (.dat, .p2p, .p2b)</value></data>
+  <data name="Setting_ip_filter_trackers" xml:space="preserve"><value>IPフィルターをトラッカーに適用</value></data>
+  <data name="Setting_banned_IPs" xml:space="preserve"><value>手動で禁止されたIPアドレス(1行ごとに)</value></data>
+  <data name="Setting_random_port_Description" xml:space="preserve"><value>各バックエンドのスタート時に自動選択で固定ポートを超える。</value></data>
+  <data name="Setting_proxy_password_Description" xml:space="preserve"><value>バックエンドは、暗号化なしでこのパスワードを保存します。</value></data>
+  <data name="Setting_proxy_peer_connections_Description" xml:space="preserve"><value>これは、BitTorrentプロキシングがアクティブであるときに直接のペア接続を防止することを可能にします。</value></data>
+  <data name="Setting_i2p_mixed_mode_Description" xml:space="preserve"><value>混合モードは通常の IP パイヤーに接続することができ、したがって I2P の匿名性を提供しません。</value></data>
+  <data name="Setting_ip_filter_path_RemoteDescription" xml:space="preserve"><value>遠隔トレントサーバーでアクセス可能なルートを入力します。</value></data>
+  <data name="Choice_ProtocolBoth" xml:space="preserve"><value>TCP と μTP</value></data>
+  <data name="Choice_ProtocolTcp" xml:space="preserve"><value>TCPのみ</value></data>
+  <data name="Choice_ProtocolUtp" xml:space="preserve"><value>MTPのみ</value></data>
+  <data name="AddTorrent_PriorityMixed" xml:space="preserve"><value>混在</value></data>
+  <data name="FilesExpandAll.Content" xml:space="preserve"><value>拡大すべて</value></data>
+  <data name="FilesCollapseAll.Content" xml:space="preserve"><value>すべて崩壊</value></data>
+  <data name="FilesPriority.Content" xml:space="preserve"><value>優先度</value></data>
+  <data name="FilesRemaining.Text" xml:space="preserve"><value>留まる</value></data>
+  <data name="FilesAvailability.Text" xml:space="preserve"><value>利用可能</value></data>
+  <data name="FilesOpen.Text" xml:space="preserve"><value>オープン</value></data>
+  <data name="FilesOpenDestination.Text" xml:space="preserve"><value>保存先フォルダーを開く</value></data>
+  <data name="Files_PriorityMixed" xml:space="preserve"><value>混在</value></data>
+  <data name="Files_SelectItemsFirst" xml:space="preserve"><value>まず1つまたは複数のファイルまたはフォルダーを選択します。</value></data>
+  <data name="Files_PriorityUpdated" xml:space="preserve"><value>優先順位は {0} ファイルに更新されました。</value></data>
+  <data name="Files_LocalItemUnavailable" xml:space="preserve"><value>選択したファイルまたはフォルダーは、現地ではまだ利用できません。</value></data>
+  <data name="Files_SelectionUpdated" xml:space="preserve"><value>ダウンロード選択は、{0}ファイルに更新されました。</value></data>
+  <data name="AddTorrent_PriorityTorrentNotFound" xml:space="preserve"><value>トレントが追加されましたが、ファイルリストはまだ利用できません。</value></data>
+  <data name="AddTorrent_PriorityFilesUnavailable" xml:space="preserve"><value>トレントが追加されたが、バックエンドは適用優先順位のための互換性のあるファイルリストを返さなかった。</value></data>
+  <data name="AddTorrent_PriorityVerificationFailed" xml:space="preserve"><value>トレントが追加されましたが、バックエンドはすべての選択されたファイルの優先順位を適用しませんでした。</value></data>
+  <data name="Settings_EditContextMenu" xml:space="preserve"><value>コンテキストメニューを編集...</value></data>
+  <data name="Settings_EditContextMenuDescription" xml:space="preserve"><value>どのメニューをコマンドするかを選択すると、トレントを右クリックし、どのような順序で表示されます。</value></data>
+  <data name="MenuEditor_Title" xml:space="preserve"><value>コンテキストメニュー編集</value></data>
+  <data name="MenuEditor_Back" xml:space="preserve"><value>設定に戻る</value></data>
+  <data name="MenuEditor_Reset" xml:space="preserve"><value>デフォルトの復元</value></data>
+  <data name="MenuEditor_Hint" xml:space="preserve"><value>エントリーを引き出してそれらを再注文するか、リストの間でそれらを引き出す。</value></data>
+  <data name="MenuEditor_Preview" xml:space="preserve"><value>トレントコンテキストメニュー</value></data>
+  <data name="MenuEditor_Available" xml:space="preserve"><value>利用可能なコマンド</value></data>
+  <data name="MenuEditor_AddSeparator" xml:space="preserve"><value>分離器を追加する</value></data>
+  <data name="MenuEditor_Separator" xml:space="preserve"><value>区切り線</value></data>
+  <data name="MenuEditor_DragHint" xml:space="preserve"><value>動くドラッグ</value></data>
+  <data name="MenuEditor_RemoveHint" xml:space="preserve"><value>メニューから削除</value></data>
+  <data name="MenuEditor_DropAdd" xml:space="preserve"><value>メニューに追加</value></data>
+  <data name="MenuEditor_DropRemove" xml:space="preserve"><value>メニューから削除</value></data>
+  <data name="MenuEditor_MenuEmpty" xml:space="preserve"><value>右側のリストからコマンドを追加する - 空っぽのメニューがデフォルト1に戻ります。</value></data>
+  <data name="MenuEditor_AvailableEmpty" xml:space="preserve"><value>すべてのコマンドはすでにメニューにあります。</value></data>
+  <data name="Setting_notifications_enabled" xml:space="preserve"><value>インテリジェント Windows 通知を表示する</value></data>
+  <data name="Setting_notifications_torrentAdded" xml:space="preserve"><value>追加トーレンに関する通知を表示する</value></data>
+  <data name="Setting_notifications_enabled_Description" xml:space="preserve"><value>ダウンロードの完了、Torrent のエラー、追加の失敗を Windows の通知センターに表示します。</value></data>
+  <data name="Setting_notifications_torrentAdded_Description" xml:space="preserve"><value>また、トレントが追加されたときに通知します. トレントが自動的に追加されたときに騒音になる可能性があります。</value></data>
+  <data name="Notification_DownloadCompleted_Title" xml:space="preserve"><value>ダウンロード完了</value></data>
+  <data name="Notification_DownloadCompleted_Message" xml:space="preserve"><value>「{0}」のダウンロードが終了しました。</value></data>
+  <data name="Notification_TorrentError_Title" xml:space="preserve"><value>トレントエラー</value></data>
+  <data name="Notification_TorrentError_Message" xml:space="preserve"><value>トレントのエラーが発生しました '{0}'. 詳細については、その状態を確認してください。</value></data>
+  <data name="Notification_TorrentAdded_Title" xml:space="preserve"><value>トレント追加</value></data>
+  <data name="Notification_TorrentAdded_Message" xml:space="preserve"><value>「{0}」が追加されました。</value></data>
+  <data name="Notification_AddFailed_Title" xml:space="preserve"><value>トレントが失敗</value></data>
+  <data name="Notification_AddFailed_Message" xml:space="preserve"><value>Torrent を追加できませんでした。理由: {0}</value></data>
+  <data name="Dialog_AddTorrentLinks_Title" xml:space="preserve"><value>リンクからトーレンをダウンロード</value></data>
+  <data name="Dialog_AddTorrentLinks_Label" xml:space="preserve"><value>トレントリンクを追加する</value></data>
+  <data name="Dialog_AddTorrentLinks_Hint" xml:space="preserve"><value>1 ラインごとに (HTTP リンク、磁気リンク、および情報ハッシュが受け入れられます)</value></data>
+  <data name="Dialog_AddTorrentLinks_Primary" xml:space="preserve"><value>続ける</value></data>
+  <data name="Dialog_AddTorrentLinks_Required" xml:space="preserve"><value>少なくとも1つのトレントリンクを入力します。</value></data>
+  <data name="Dialog_AddTorrentLinks_Invalid" xml:space="preserve"><value>ライン{0}は有効なトレントリンクや情報ハッシュではありません。</value></data>
+  <data name="SetupText_Appearance" xml:space="preserve"><value>出演</value></data>
+  <data name="Setup_Appearance.Text" xml:space="preserve"><value>出演</value></data>
+  <data name="SetupText_Downloads" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="Setup_Downloads.Text" xml:space="preserve"><value>ダウンロード</value></data>
+  <data name="SetupText_Ready" xml:space="preserve"><value>行く準備</value></data>
+  <data name="Setup_Ready.Text" xml:space="preserve"><value>行く準備</value></data>
+  <data name="SetupText_SystemLabel" xml:space="preserve"><value>システム</value></data>
+  <data name="Setup_SystemLabel.Text" xml:space="preserve"><value>システム</value></data>
+  <data name="SetupText_LightLabel" xml:space="preserve"><value>ライト</value></data>
+  <data name="Setup_LightLabel.Text" xml:space="preserve"><value>ライト</value></data>
+  <data name="SetupText_DarkLabel" xml:space="preserve"><value>ダーク</value></data>
+  <data name="Setup_DarkLabel.Text" xml:space="preserve"><value>ダーク</value></data>
+  <data name="SetupText_PreviewTitle" xml:space="preserve"><value>自宅で作る</value></data>
+  <data name="Setup_PreviewTitle.Text" xml:space="preserve"><value>自宅で作る</value></data>
+  <data name="SetupText_PreviewHint" xml:space="preserve"><value>テーマは直ちに変更されます. オプションではいつでも後で変更できます。</value></data>
+  <data name="Setup_PreviewHint.Text" xml:space="preserve"><value>テーマは直ちに変更されます. オプションではいつでも後で変更できます。</value></data>
+  <data name="SetupText_FolderTitle" xml:space="preserve"><value>あなたのファイルのためのホーム</value></data>
+  <data name="Setup_FolderTitle.Text" xml:space="preserve"><value>あなたのファイルのためのホーム</value></data>
+  <data name="SetupText_FolderHint" xml:space="preserve"><value>新しいトーレンはこのフォルダーをデフォルトで使用します. ダウンロードごとに別の場所を選択できます。</value></data>
+  <data name="Setup_FolderHint.Text" xml:space="preserve"><value>新しいトーレンはこのフォルダーをデフォルトで使用します. ダウンロードごとに別の場所を選択できます。</value></data>
+  <data name="SetupText_Browse" xml:space="preserve"><value>フォルダー選び...</value></data>
+  <data name="Setup_Browse.Content" xml:space="preserve"><value>フォルダー選び...</value></data>
+  <data name="SetupText_NotifyTitle" xml:space="preserve"><value>僕をロープに押し付けて</value></data>
+  <data name="Setup_NotifyTitle.Text" xml:space="preserve"><value>僕をロープに押し付けて</value></data>
+  <data name="SetupText_NotifyHint" xml:space="preserve"><value>ダウンロードが完了したときに通知を表示するか、注意が必要です。</value></data>
+  <data name="Setup_NotifyHint.Text" xml:space="preserve"><value>ダウンロードが完了したときに通知を表示するか、注意が必要です。</value></data>
+  <data name="SetupText_StartupTitle" xml:space="preserve"><value>Windowsからスタート</value></data>
+  <data name="Setup_StartupTitle.Text" xml:space="preserve"><value>Windowsからスタート</value></data>
+  <data name="SetupText_StartupHint" xml:space="preserve"><value>WinBitTorrent を自動的にオープンすると、ログインします。</value></data>
+  <data name="Setup_StartupHint.Text" xml:space="preserve"><value>WinBitTorrent を自動的にオープンすると、ログインします。</value></data>
+  <data name="SetupText_LinksTitle" xml:space="preserve"><value>1クリックでトーレントを開く</value></data>
+  <data name="Setup_LinksTitle.Text" xml:space="preserve"><value>1クリックでトーレントを開く</value></data>
+  <data name="SetupText_LinksHint" xml:space="preserve"><value>WinBitTorrent を選択する .torrent ファイルと Windows デフォルト アプリケーションの磁気リンク。</value></data>
+  <data name="Setup_LinksHint.Text" xml:space="preserve"><value>WinBitTorrent を選択する .torrent ファイルと Windows デフォルト アプリケーションの磁気リンク。</value></data>
+  <data name="SetupText_DefaultApps" xml:space="preserve"><value>オープンデフォルトアプリ</value></data>
+  <data name="Setup_DefaultApps.Content" xml:space="preserve"><value>オープンデフォルトアプリ</value></data>
+  <data name="SetupText_WindowsHint" xml:space="preserve"><value>Windows は、スタートアップとデフォルトアプリのコントロールを維持しています。</value></data>
+  <data name="Setup_WindowsHint.Text" xml:space="preserve"><value>Windows は、スタートアップとデフォルトアプリのコントロールを維持しています。</value></data>
+  <data name="SetupText_SummaryTitle" xml:space="preserve"><value>あなたの設定は、一見で</value></data>
+  <data name="Setup_SummaryTitle.Text" xml:space="preserve"><value>あなたの設定は、一見で</value></data>
+  <data name="SetupText_ReadyHint" xml:space="preserve"><value>すべてがうまく見えますか? あなたの選択を保存し、最初のトレントを追加します。</value></data>
+  <data name="Setup_ReadyHint.Text" xml:space="preserve"><value>すべてがうまく見えますか? あなたの選択を保存し、最初のトレントを追加します。</value></data>
+  <data name="SetupText_FolderPath" xml:space="preserve"><value>ダウンロード先のフォルダー</value></data>
+  <data name="Setup_FolderPath.Header" xml:space="preserve"><value>ダウンロード先のフォルダー</value></data>
+  <data name="SetupText_SystemTheme" xml:space="preserve"><value>Windows テーマの使い方</value></data>
+  <data name="Setup_SystemTheme.AutomationProperties.Name" xml:space="preserve"><value>Windows テーマの使い方</value></data>
+  <data name="SetupText_LightTheme" xml:space="preserve"><value>ライトテーマの使い方</value></data>
+  <data name="Setup_LightTheme.AutomationProperties.Name" xml:space="preserve"><value>ライトテーマの使い方</value></data>
+  <data name="SetupText_DarkTheme" xml:space="preserve"><value>暗いテーマを使う</value></data>
+  <data name="Setup_DarkTheme.AutomationProperties.Name" xml:space="preserve"><value>暗いテーマを使う</value></data>
+  <data name="SetupText_Later" xml:space="preserve"><value>後で設定</value></data>
+  <data name="SetupText_Back" xml:space="preserve"><value>戻る</value></data>
+  <data name="SetupText_AccessibleTitle" xml:space="preserve"><value>WinBitTorrent へようこそ</value></data>
+  <data name="SetupText_TitleAppearance" xml:space="preserve"><value>テーマを選択</value></data>
+  <data name="SetupText_TitleDownloads" xml:space="preserve"><value>ダウンロード設定</value></data>
+  <data name="SetupText_TitleWindows" xml:space="preserve"><value>Windows 統合の設定</value></data>
+  <data name="SetupText_TitleReady" xml:space="preserve"><value>設定を検討する</value></data>
+  <data name="SetupText_StepFormat" xml:space="preserve"><value>初期設定  /  {0} / 4</value></data>
+  <data name="SetupText_Finish" xml:space="preserve"><value>ダウンロード開始</value></data>
+  <data name="SetupText_Next" xml:space="preserve"><value>続ける</value></data>
+  <data name="SetupText_Saving" xml:space="preserve"><value>節約...</value></data>
+  <data name="SetupText_On" xml:space="preserve"><value>オン</value></data>
+  <data name="SetupText_Off" xml:space="preserve"><value>オフ</value></data>
+  <data name="SetupText_SummaryTheme" xml:space="preserve"><value>テーマ: {0}</value></data>
+  <data name="SetupText_SummaryPath" xml:space="preserve"><value>ダウンロード: {0}</value></data>
+  <data name="SetupText_SummaryStartup" xml:space="preserve"><value>Windows でスタートする: {0}</value></data>
+  <data name="SetupText_SummaryNotifications" xml:space="preserve"><value>通報数: {0}</value></data>
+  <data name="SetupText_BackendUnavailable" xml:space="preserve"><value>ダウンロードエンジンはまだ接続されていません. しばらく待って再度試してみてください。</value></data>
+  <data name="SetupText_FolderRequired" xml:space="preserve"><value>ダウンロードのステップでダウンロードフォルダーを選択します。</value></data>
+  <data name="SetupText_FolderAbsolute" xml:space="preserve"><value>C:\ダウンロードなどの完全なフォルダーパスを使用します。</value></data>
+  <data name="SetupText_FolderNotApplied" xml:space="preserve"><value>ダウンロードエンジンはこのフォルダーを適用できなかったので、別のフォルダーを選択して再度試してみてください。</value></data>
+  <data name="SetupText_DefaultAppsFailed" xml:space="preserve"><value>Windows Settings → Apps → Default apps を開いて WinBitTorrent を選択します。</value></data>
+  <data name="SetupText_StartupBlocked" xml:space="preserve"><value>Windows は、このアプリのスタートアップを無効にしています. Settings → Apps → Startup でそれを有効にするか、このオプションをオフにして継続します。</value></data>
+  <data name="SetupText_StartupPolicy" xml:space="preserve"><value>スタートアップは管理者によって制御されており、無効にならない場合があります。</value></data>
+  <data name="SetupText_Reopen" xml:space="preserve"><value>ファーストラウンドセットアップ...</value></data>
+  <data name="Setup_Reopen.Text" xml:space="preserve"><value>ファーストラウンドセットアップ...</value></data>
+  <data name="Settings_AppliedRestartLanguage" xml:space="preserve"><value>設定を保存しました。言語を切り替えるには WinBitTorrent を再起動してください。</value></data>
+  <data name="FavoriteFolders_Title" xml:space="preserve"><value>お気に入りのフォルダー</value></data>
+  <data name="FavoriteFolders_Description" xml:space="preserve"><value>トレントを追加する際に1クリックで保存コースを選択します。</value></data>
+  <data name="FavoriteFolders_Add" xml:space="preserve"><value>フォルダーを追加</value></data>
+  <data name="FavoriteFolders_Edit" xml:space="preserve"><value>編集フォルダー</value></data>
+  <data name="FavoriteFolders_Name" xml:space="preserve"><value>表示名称</value></data>
+  <data name="FavoriteFolders_Star" xml:space="preserve"><value>ファミリーにフォルダーを追加する</value></data>
+  <data name="FavoriteFolders_Remove" xml:space="preserve"><value>ファミリーからフォルダーを削除する</value></data>
+  <data name="PowerActionMenu.Text" xml:space="preserve"><value>ダウンロード完了時</value></data>
+  <data name="PowerActionNone.Text" xml:space="preserve"><value>何もしない</value></data>
+  <data name="PowerActionSleep.Text" xml:space="preserve"><value>睡眠</value></data>
+  <data name="PowerActionShutdown.Text" xml:space="preserve"><value>閉じる</value></data>
+  <data name="PowerTargetAll.Text" xml:space="preserve"><value>すべてのダウンロード</value></data>
+  <data name="PowerTargetSelected.Text" xml:space="preserve"><value>選ばれたトレントの後</value></data>
+  <data name="PowerAction_SleepFailed" xml:space="preserve"><value>ウィンドウはコンピュータを眠らせなかった。</value></data>
+  <data name="PowerAction_SleepCountdown" xml:space="preserve"><value>ダウンロードは完了します. コンピュータは{0}秒で眠りにつくでしょう。</value></data>
+  <data name="PowerAction_ShutdownCountdown" xml:space="preserve"><value>ダウンロードは完了します. コンピュータは{0}秒で閉鎖されます。</value></data>
+  <data name="PowerAction_Title" xml:space="preserve"><value>ダウンロード完了時</value></data>
+  <data name="PowerAction_Now" xml:space="preserve"><value>現在</value></data>
+  <data name="TorrentState_MissingFiles" xml:space="preserve"><value>ファイルが見つかりません</value></data>
+  <data name="MissingLocate.Content" xml:space="preserve"><value>ファイルを見つける...</value></data>
+  <data name="MissingCheck.Content" xml:space="preserve"><value>再度チェック</value></data>
+  <data name="MissingDownload.Content" xml:space="preserve"><value>不足しているデータをダウンロード</value></data>
+  <data name="Files_PriorityNotApplied" xml:space="preserve"><value>バックエンドは、すべてのファイル優先順位を適用しませんでした。</value></data>
+  <data name="Details_Expand" xml:space="preserve"><value>Torrent の詳細を表示</value></data>
+  <data name="Details_Resize" xml:space="preserve"><value>ダブルクリックして崩壊します。</value></data>
+  <data name="TorrentDetailsMenu.Text" xml:space="preserve"><value>Torrent の詳細ペイン</value></data>
+  <data name="Setting_stop_seeding_on_completion" xml:space="preserve"><value>ダウンロード完了時に Torrent を停止する</value></data>
+  <data name="Setting_stop_seeding_on_completion_Description" xml:space="preserve"><value>選択したファイルのダウンロードが完了すると、その Torrent を停止します。シードは手動で開始できます。</value></data>
+</root>

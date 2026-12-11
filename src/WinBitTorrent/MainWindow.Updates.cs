@@ -118,6 +118,7 @@ public sealed partial class MainWindow
         var dialog = new ContentDialog
         {
             XamlRoot = RootGrid.XamlRoot,
+            RequestedTheme = RootGrid.ActualTheme,
             Title = Localizer.Get("Update_DialogTitle", "Update available"),
             Content = body,
             PrimaryButtonText = Localizer.Get("Update_UpdateNow", "Update now"),
@@ -148,6 +149,7 @@ public sealed partial class MainWindow
         var progressDialog = new ContentDialog
         {
             XamlRoot = RootGrid.XamlRoot,
+            RequestedTheme = RootGrid.ActualTheme,
             Title = Localizer.Get("Update_DialogTitle", "Update available"),
             Content = new StackPanel { Spacing = 12, Children = { progressText, progressBar } },
             CloseButtonText = Localizer.Get("Common_Cancel", "Cancel")
@@ -222,6 +224,7 @@ public sealed partial class MainWindow
         var dialog = new ContentDialog
         {
             XamlRoot = RootGrid.XamlRoot,
+            RequestedTheme = RootGrid.ActualTheme,
             Title = title,
             Content = new TextBlock { Text = message, TextWrapping = TextWrapping.Wrap },
             CloseButtonText = Localizer.Get("Common_Close", "Close")

@@ -806,7 +806,7 @@ public sealed partial class MainViewModel : ObservableObject, IAsyncDisposable
         var pieceAvailabilityTask = GetPieceAvailabilityOrEmptyAsync(api, selected.Hash, cancellationToken);
         await Task.WhenAll(filesTask, pieceAvailabilityTask);
         var files = await filesTask;
-        if (!string.Equals(SelectedTorrent?.Hash, selected.Hash, StringComparison.OrdinalIgnoreCase))
+        if (cancellationToken.IsCancellationRequested || !ReferenceEquals(SelectedTorrent, selected) || !ReferenceEquals(_api, api))
             return;
 
         SelectedAvailabilitySegments = BuildAvailabilitySegments(
@@ -826,6 +826,7 @@ public sealed partial class MainViewModel : ObservableObject, IAsyncDisposable
                 current.Progress = updated.Progress;
                 current.Priority = updated.Priority;
                 current.IsSeed = updated.IsSeed;
+                current.IsPadding = updated.IsPadding;
                 current.Availability = updated.Availability;
             }
             return;

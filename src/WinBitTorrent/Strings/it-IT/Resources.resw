@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="FileMenu.Title" xml:space="preserve"><value>File</value></data>
+  <data name="EditMenu.Title" xml:space="preserve"><value>Modifica</value></data>
+  <data name="ViewMenu.Title" xml:space="preserve"><value>Visualizza</value></data>
+  <data name="ToolsMenu.Title" xml:space="preserve"><value>Strumenti</value></data>
+  <data name="HelpMenu.Title" xml:space="preserve"><value>Aiuto</value></data>
+  <data name="AddTorrentFile.Text" xml:space="preserve"><value>Aggiungi file torrent…</value></data>
+  <data name="AddTorrentLink.Text" xml:space="preserve"><value>Aggiungi link torrent…</value></data>
+  <data name="CreateTorrent.Text" xml:space="preserve"><value>Crea torrent…</value></data>
+  <data name="Exit.Text" xml:space="preserve"><value>Esci</value></data>
+  <data name="Start.Text" xml:space="preserve"><value>Avvia</value></data>
+  <data name="Stop.Text" xml:space="preserve"><value>Ferma</value></data>
+  <data name="Delete.Text" xml:space="preserve"><value>Elimina…</value></data>
+  <data name="ForceRecheck.Text" xml:space="preserve"><value>Forza verifica</value></data>
+  <data name="Reannounce.Text" xml:space="preserve"><value>Riannuncia</value></data>
+  <data name="ServerProfiles.Text" xml:space="preserve"><value>Il profilo del server...</value></data>
+  <data name="Options.Text" xml:space="preserve"><value>Opzioni…</value></data>
+  <data name="FilterTorrents.PlaceholderText" xml:space="preserve"><value>Cerca per nome</value></data>
+  <data name="TransfersTab.Header" xml:space="preserve"><value>Trasferimenti</value></data>
+  <data name="RssTab.Header" xml:space="preserve"><value>Lettore RSS</value></data>
+  <data name="SearchTab.Header" xml:space="preserve"><value>Cerca</value></data>
+  <data name="LogTab.Header" xml:space="preserve"><value>Registro attività</value></data>
+  <data name="StatusFilter.Header" xml:space="preserve"><value>Stato</value></data>
+  <data name="CategoriesFilter.Header" xml:space="preserve"><value>Categorie</value></data>
+  <data name="TagsFilter.Header" xml:space="preserve"><value>Etichette</value></data>
+  <data name="TrackersFilter.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="Sidebar_Filters" xml:space="preserve"><value>Filtri</value></data>
+  <data name="Sidebar_Collapse" xml:space="preserve"><value>Il filtro crollato</value></data>
+  <data name="Sidebar_Expand" xml:space="preserve"><value>espandere i filtri</value></data>
+  <data name="Sidebar_Resize" xml:space="preserve"><value>Clicca a doppio clic per crollare.</value></data>
+  <data name="AlternativeSpeedLimits.Text" xml:space="preserve"><value>Limiti di velocità alternativi</value></data>
+  <data name="TransfersMenu.Text" xml:space="preserve"><value>Trasferimenti</value></data>
+  <data name="RssMenu.Text" xml:space="preserve"><value>Lettore RSS</value></data>
+  <data name="SearchMenu.Text" xml:space="preserve"><value>Cerca</value></data>
+  <data name="LogMenu.Text" xml:space="preserve"><value>Registro attività</value></data>
+  <data name="CookiesMenu.Text" xml:space="preserve"><value>I cookie</value></data>
+  <data name="StatisticsMenu.Text" xml:space="preserve"><value>Statistiche</value></data>
+  <data name="DocumentationMenu.Text" xml:space="preserve"><value>Documentazione di WinBitTorrent</value></data>
+  <data name="AboutMenu.Text" xml:space="preserve"><value>di</value></data>
+  <data name="Dialog_AboutDescription" xml:space="preserve"><value>Client BitTorrent nativo con WinUI 3 e libtorrent 2.0.13</value></data>
+  <data name="Dialog_AboutConnectedBackend" xml:space="preserve"><value>Connessione di backend: {0}</value></data>
+  <data name="Dialog_AboutRepository" xml:space="preserve"><value>Ristoranti di GitHub</value></data>
+  <data name="Dialog_AboutHomepage" xml:space="preserve"><value>Pagina iniziale</value></data>
+  <data name="Dialog_AboutLicense" xml:space="preserve"><value>WinBitTorrent è distribuito con licenza GPL-3.0-or-later. L’app include le note sulle terze parti e le informazioni sul codice sorgente nativo.</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>Chiudi</value></data>
+  <data name="CheckUpdatesMenu.Text" xml:space="preserve"><value>Controlla aggiornamenti…</value></data>
+  <data name="Update_DialogTitle" xml:space="preserve"><value>Aggiornamento disponibile</value></data>
+  <data name="Update_AvailableHeadline" xml:space="preserve"><value>WinBitTorrent {0} è disponibile.</value></data>
+  <data name="Update_CurrentVersionLine" xml:space="preserve"><value>Si tratta di una versione {0}.</value></data>
+  <data name="Update_WhatsNew" xml:space="preserve"><value>Che cosa è nuovo</value></data>
+  <data name="Update_UpdateNow" xml:space="preserve"><value>Aggiornamento ora</value></data>
+  <data name="Update_Later" xml:space="preserve"><value>Successivamente</value></data>
+  <data name="Update_CheckOnStartup" xml:space="preserve"><value>Verificare gli aggiornamenti quando il programma inizia</value></data>
+  <data name="Update_Downloading" xml:space="preserve"><value>Scaricamento dell’aggiornamento…</value></data>
+  <data name="Update_DownloadingPercent" xml:space="preserve"><value>Scaricamento dell’aggiornamento… {0:P0}</value></data>
+  <data name="Update_UpToDateTitle" xml:space="preserve"><value>Siete aggiornati</value></data>
+  <data name="Update_UpToDateMessage" xml:space="preserve"><value>WinBitTorrent {0} è la versione più recente.</value></data>
+  <data name="Update_CheckFailed" xml:space="preserve"><value>Non è possibile controllare gli aggiornamenti in questo momento. si prega di provare di nuovo più tardi.</value></data>
+  <data name="Update_FailedTitle" xml:space="preserve"><value>Aggiornamento fallito</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>L’aggiornamento non può essere scaricato.</value></data>
+  <data name="Update_LaunchFailed" xml:space="preserve"><value>L’installazione non poteva essere avviata.</value></data>
+  <data name="ToolbarAddTorrent.Label" xml:space="preserve"><value>Aggiungi torrent</value></data>
+  <data name="ToolbarAddLink.Label" xml:space="preserve"><value>Aggiungi link</value></data>
+  <data name="ToolbarStart.Label" xml:space="preserve"><value>Avvia</value></data>
+  <data name="ToolbarStop.Label" xml:space="preserve"><value>Ferma</value></data>
+  <data name="ToolbarDelete.Label" xml:space="preserve"><value>Elimina</value></data>
+  <data name="ToolbarQueueUp.Label" xml:space="preserve"><value>Si muove</value></data>
+  <data name="ToolbarQueueDown.Label" xml:space="preserve"><value>spostare sotto</value></data>
+  <data name="ToolbarAlternativeLimits.Label" xml:space="preserve"><value>Limiti di velocità alternativi</value></data>
+  <data name="ToolbarAddTorrent.ToolTipService.ToolTip" xml:space="preserve"><value>Aggiungi un file .torrent</value></data>
+  <data name="ToolbarAddLink.ToolTipService.ToolTip" xml:space="preserve"><value>Aggiungi un link magnetico o URL</value></data>
+  <data name="ToolbarStart.ToolTipService.ToolTip" xml:space="preserve"><value>Inizia il torrente selezionato</value></data>
+  <data name="ToolbarStop.ToolTipService.ToolTip" xml:space="preserve"><value>Stop ai torrenti selezionati</value></data>
+  <data name="ToolbarDelete.ToolTipService.ToolTip" xml:space="preserve"><value>Rimuovere i torrenti selezionati</value></data>
+  <data name="ToolbarQueueUp.ToolTipService.ToolTip" xml:space="preserve"><value>Movi in cima alla download quue</value></data>
+  <data name="ToolbarQueueDown.ToolTipService.ToolTip" xml:space="preserve"><value>Spostare nella download quue</value></data>
+  <data name="ToolbarAlternativeLimits.ToolTipService.ToolTip" xml:space="preserve"><value>Raccogliere i limiti di velocità alternativi</value></data>
+  <data name="RetryButton.Content" xml:space="preserve"><value>Ritorno</value></data>
+  <data name="TorrentDropText.Text" xml:space="preserve"><value>Rimuovere i file torrent qui</value></data>
+  <data name="NewCategory.Text" xml:space="preserve"><value>Nuova categoria...</value></data>
+  <data name="EditCategory.Text" xml:space="preserve"><value>Edito della categoria...</value></data>
+  <data name="DeleteCategory.Text" xml:space="preserve"><value>Rimuovere categoria</value></data>
+  <data name="CreateTags.Text" xml:space="preserve"><value>Creazione di tag...</value></data>
+  <data name="DeleteTag.Text" xml:space="preserve"><value>Rimuovere tag</value></data>
+  <data name="ForceStart.Text" xml:space="preserve"><value>Forza avvio</value></data>
+  <data name="QueueMenu.Text" xml:space="preserve"><value>Coda</value></data>
+  <data name="MoveTop.Text" xml:space="preserve"><value>Si muove verso il top</value></data>
+  <data name="MoveUp.Text" xml:space="preserve"><value>Si muove</value></data>
+  <data name="MoveDown.Text" xml:space="preserve"><value>spostare sotto</value></data>
+  <data name="MoveBottom.Text" xml:space="preserve"><value>Movimento verso il basso</value></data>
+  <data name="SequentialDownload.Text" xml:space="preserve"><value>Scarica in ordine sequenziale</value></data>
+  <data name="FirstLastPriority.Text" xml:space="preserve"><value>Scarica il primo e l'ultimo pezzo</value></data>
+  <data name="SuperSeeding.Text" xml:space="preserve"><value>Modalità super seeding</value></data>
+  <data name="CategoryMenu.Text" xml:space="preserve"><value>Categoria</value></data>
+  <data name="AddTags.Text" xml:space="preserve"><value>Aggiungi tag...</value></data>
+  <data name="RemoveTags.Text" xml:space="preserve"><value>Rimuovere i tag...</value></data>
+  <data name="LimitRate.Text" xml:space="preserve"><value>Tasso limite</value></data>
+  <data name="TransferLimits.Text" xml:space="preserve"><value>Download e upload limiti...</value></data>
+  <data name="ShareLimits.Text" xml:space="preserve"><value>Rapporto e durata della condivisione…</value></data>
+  <data name="RenameTorrent.Text" xml:space="preserve"><value>Il nome...</value></data>
+  <data name="SetLocation.Text" xml:space="preserve"><value>La localizzazione...</value></data>
+  <data name="TrackersWebSeeds.Text" xml:space="preserve"><value>Tracker e seed web</value></data>
+  <data name="AddTrackers.Text" xml:space="preserve"><value>Aggiungi tracker...</value></data>
+  <data name="AddWebSeeds.Text" xml:space="preserve"><value>Aggiungi seed web…</value></data>
+  <data name="ExportTorrent.Text" xml:space="preserve"><value>L’esportazione di torrent...</value></data>
+  <data name="OpenDestination.Text" xml:space="preserve"><value>Apri cartella di destinazione</value></data>
+  <data name="PreviewAvailableFile.Text" xml:space="preserve"><value>Primo file disponibili</value></data>
+  <data name="TagsMenu.Text" xml:space="preserve"><value>Etichette</value></data>
+  <data name="CopyMenu.Text" xml:space="preserve"><value>Copia</value></data>
+  <data name="CopyName.Text" xml:space="preserve"><value>Nome</value></data>
+  <data name="CopyHashV1.Text" xml:space="preserve"><value>Informazioni hash v1</value></data>
+  <data name="CopyHashV2.Text" xml:space="preserve"><value>Informazioni su hash v2</value></data>
+  <data name="CopyMagnet.Text" xml:space="preserve"><value>Il link magnetico</value></data>
+  <data name="ColumnQueue.Header" xml:space="preserve"><value>#</value></data>
+  <data name="ColumnName.Header" xml:space="preserve"><value>Nome</value></data>
+  <data name="ColumnSize.Header" xml:space="preserve"><value>Dimensione</value></data>
+  <data name="ColumnTotalSize.Header" xml:space="preserve"><value>Dimensione totale</value></data>
+  <data name="ColumnProgress.Header" xml:space="preserve"><value>Avanzamento</value></data>
+  <data name="ColumnStatus.Header" xml:space="preserve"><value>Stato</value></data>
+  <data name="ColumnSeeds.Header" xml:space="preserve"><value>Seed</value></data>
+  <data name="ColumnPeers.Header" xml:space="preserve"><value>Peer</value></data>
+  <data name="ColumnDownSpeed.Header" xml:space="preserve"><value>Vel. download</value></data>
+  <data name="ColumnUpSpeed.Header" xml:space="preserve"><value>Vel. upload</value></data>
+  <data name="ColumnEta.Header" xml:space="preserve"><value>di ETA</value></data>
+  <data name="ColumnRatio.Header" xml:space="preserve"><value>Rapporto</value></data>
+  <data name="ColumnPopularity.Header" xml:space="preserve"><value>Popolarità</value></data>
+  <data name="ColumnCategory.Header" xml:space="preserve"><value>Categoria</value></data>
+  <data name="ColumnTags.Header" xml:space="preserve"><value>Etichette</value></data>
+  <data name="ColumnAddedOn.Header" xml:space="preserve"><value>Data di aggiunta</value></data>
+  <data name="ColumnCompletedOn.Header" xml:space="preserve"><value>Data di completamento</value></data>
+  <data name="ColumnTracker.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="ColumnDownLimit.Header" xml:space="preserve"><value>Dimostrazione limite</value></data>
+  <data name="ColumnUpLimit.Header" xml:space="preserve"><value>Il limite</value></data>
+  <data name="ColumnDownloaded.Header" xml:space="preserve"><value>scaricato</value></data>
+  <data name="ColumnUploaded.Header" xml:space="preserve"><value>Il caricamento</value></data>
+  <data name="ColumnDownloadedSession.Header" xml:space="preserve"><value>Sessione scaricata</value></data>
+  <data name="ColumnUploadedSession.Header" xml:space="preserve"><value>Sessione aggiornata</value></data>
+  <data name="ColumnAmountLeft.Header" xml:space="preserve"><value>L'importo lasciato</value></data>
+  <data name="ColumnTimeActive.Header" xml:space="preserve"><value>Il tempo attivo</value></data>
+  <data name="ColumnSavePath.Header" xml:space="preserve"><value>Percorso di salvataggio</value></data>
+  <data name="ColumnCompleted.Header" xml:space="preserve"><value>Completato</value></data>
+  <data name="ColumnRatioLimit.Header" xml:space="preserve"><value>Il limite di rapporto</value></data>
+  <data name="ColumnSeenComplete.Header" xml:space="preserve"><value>Ultimo visto completo</value></data>
+  <data name="ColumnLastActivity.Header" xml:space="preserve"><value>Ultima attività</value></data>
+  <data name="ColumnAvailability.Header" xml:space="preserve"><value>Disponibilità</value></data>
+  <data name="ColumnDownloadPath.Header" xml:space="preserve"><value>Scarica il percorso</value></data>
+  <data name="ColumnInfoHashV1.Header" xml:space="preserve"><value>Informazioni hash v1</value></data>
+  <data name="ColumnInfoHashV2.Header" xml:space="preserve"><value>Informazioni su hash v2</value></data>
+  <data name="ColumnReannounce.Header" xml:space="preserve"><value>Riannuncia</value></data>
+  <data name="ColumnPrivate.Header" xml:space="preserve"><value>privato</value></data>
+  <data name="ColumnCreatedOn.Header" xml:space="preserve"><value>Creato su</value></data>
+  <data name="TorrentState_Error" xml:space="preserve"><value>errore</value></data>
+  <data name="TorrentState_Seeding" xml:space="preserve"><value>In condivisione</value></data>
+  <data name="TorrentState_Completed" xml:space="preserve"><value>Completato</value></data>
+  <data name="TorrentState_QueuedUpload" xml:space="preserve"><value>Caricamento in coda</value></data>
+  <data name="TorrentState_StalledUpload" xml:space="preserve"><value>Caricamento in stallo</value></data>
+  <data name="TorrentState_Checking" xml:space="preserve"><value>Il controllo</value></data>
+  <data name="TorrentState_Downloading" xml:space="preserve"><value>In scaricamento</value></data>
+  <data name="TorrentState_Stopped" xml:space="preserve"><value>Fermato</value></data>
+  <data name="TorrentState_QueuedDownload" xml:space="preserve"><value>Scaricamento in coda</value></data>
+  <data name="TorrentState_StalledDownload" xml:space="preserve"><value>Scaricamento in stallo</value></data>
+  <data name="TorrentState_Allocating" xml:space="preserve"><value>allocazione</value></data>
+  <data name="TorrentState_Moving" xml:space="preserve"><value>Movimento</value></data>
+  <data name="TorrentState_CheckingResumeData" xml:space="preserve"><value>Verificare i dati di ritorno</value></data>
+  <data name="TorrentState_Unknown" xml:space="preserve"><value>Sconosciuto</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>Tutti</value></data>
+  <data name="Filter_Downloading" xml:space="preserve"><value>In scaricamento</value></data>
+  <data name="Filter_Seeding" xml:space="preserve"><value>In condivisione</value></data>
+  <data name="Filter_Completed" xml:space="preserve"><value>Completato</value></data>
+  <data name="Filter_Stopped" xml:space="preserve"><value>Fermato</value></data>
+  <data name="Filter_Active" xml:space="preserve"><value>attivo</value></data>
+  <data name="Filter_Inactive" xml:space="preserve"><value>Inattiva</value></data>
+  <data name="Filter_Stalled" xml:space="preserve"><value>In stallo</value></data>
+  <data name="Filter_Errored" xml:space="preserve"><value>sbagliato</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Sì</value></data>
+  <data name="Common_No" xml:space="preserve"><value>No</value></data>
+  <data name="SettingsWindow.Title" xml:space="preserve"><value>Impostazioni</value></data>
+  <data name="SettingsBehavior.Content" xml:space="preserve"><value>Comportamento</value></data>
+  <data name="SettingsDownloads.Content" xml:space="preserve"><value>Scaricamenti</value></data>
+  <data name="SettingsConnection.Content" xml:space="preserve"><value>Connessione</value></data>
+  <data name="SettingsSpeed.Content" xml:space="preserve"><value>Velocità</value></data>
+  <data name="SettingsBitTorrent.Content" xml:space="preserve"><value>di BitTorrent</value></data>
+  <data name="SettingsSearch.Content" xml:space="preserve"><value>Cerca</value></data>
+  <data name="SettingsRss.Content" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsWebUi.Content" xml:space="preserve"><value>Il sito UI</value></data>
+  <data name="SettingsAdvanced.Content" xml:space="preserve"><value>Avanzate</value></data>
+  <data name="CommonCancel.Content" xml:space="preserve"><value>Annulla</value></data>
+  <data name="CommonApply.Content" xml:space="preserve"><value>Applica</value></data>
+  <data name="SettingsSection_Behavior" xml:space="preserve"><value>Comportamento</value></data>
+  <data name="SettingsSection_Downloads" xml:space="preserve"><value>Scaricamenti</value></data>
+  <data name="SettingsSection_Connection" xml:space="preserve"><value>Connessione</value></data>
+  <data name="SettingsSection_Speed" xml:space="preserve"><value>Velocità</value></data>
+  <data name="SettingsSection_BitTorrent" xml:space="preserve"><value>di BitTorrent</value></data>
+  <data name="SettingsSection_Search" xml:space="preserve"><value>Cerca</value></data>
+  <data name="SettingsSection_RSS" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsSection_WebUI" xml:space="preserve"><value>Il sito UI</value></data>
+  <data name="SettingsSection_Advanced" xml:space="preserve"><value>Avanzate</value></data>
+  <data name="Settings_ManagedTooltip" xml:space="preserve"><value>Gestione da WinBitTorrent e disponibile solo tramite loopback.</value></data>
+  <data name="Settings_ManagedTitle" xml:space="preserve"><value>Il profilo locale gestito</value></data>
+  <data name="Settings_ManagedMessage" xml:space="preserve"><value>L'indirizzo UI Web, il porto e l'autenticazione sono controllati da WinBitTorrent.</value></data>
+  <data name="Settings_Applied" xml:space="preserve"><value>Le impostazioni applicate.</value></data>
+  <data name="Choice_System" xml:space="preserve"><value>Predefinito di sistema</value></data>
+  <data name="Choice_English" xml:space="preserve"><value>Inglese</value></data>
+  <data name="Choice_Russian" xml:space="preserve"><value>russo</value></data>
+  <data name="Choice_Belarusian" xml:space="preserve"><value>Bielorussia</value></data>
+  <data name="Choice_SystemTheme" xml:space="preserve"><value>Utilizzare il sistema di impostazione</value></data>
+  <data name="Choice_Light" xml:space="preserve"><value>Chiaro</value></data>
+  <data name="Choice_Dark" xml:space="preserve"><value>Scuro</value></data>
+  <data name="Choice_None" xml:space="preserve"><value>Nessuno</value></data>
+  <data name="Choice_HttpProxy" xml:space="preserve"><value>di HTTP</value></data>
+  <data name="Choice_Socks4" xml:space="preserve"><value>Sottos4</value></data>
+  <data name="Choice_Socks5" xml:space="preserve"><value>Sotto 5</value></data>
+  <data name="Choice_EncryptionPrefer" xml:space="preserve"><value>Preferisce la crittografia</value></data>
+  <data name="Choice_EncryptionForce" xml:space="preserve"><value>Richiesta di crittografia</value></data>
+  <data name="Choice_EncryptionDisable" xml:space="preserve"><value>Criptazione disabilitata</value></data>
+  <data name="Choice_ResumeLegacy" xml:space="preserve"><value>Fastresume dei file</value></data>
+  <data name="Choice_ResumeSqlite" xml:space="preserve"><value>Database di SQLite</value></data>
+  <data name="Setting_ui_language" xml:space="preserve"><value>Lingua</value></data>
+  <data name="Setting_ui_theme" xml:space="preserve"><value>tema applicazione</value></data>
+  <data name="Setting_ui_confirmDelete" xml:space="preserve"><value>Confirmare il torrent deletion</value></data>
+  <data name="Setting_updates_checkOnStartup" xml:space="preserve"><value>Verificare gli aggiornamenti quando il programma inizia</value></data>
+  <data name="Setting_ui_compactDensity" xml:space="preserve"><value>Utilizzare la densità interfaccia compatta</value></data>
+  <data name="Setting_save_path" xml:space="preserve"><value>Il salvataggio del cammino</value></data>
+  <data name="Setting_temp_path_enabled" xml:space="preserve"><value>Mantenere torrenti incompleti in una cartella separata</value></data>
+  <data name="Setting_temp_path" xml:space="preserve"><value>Il percorso torrente incompleto</value></data>
+  <data name="Setting_create_subfolder_enabled" xml:space="preserve"><value>Creare un subfile per torrents con più file</value></data>
+  <data name="Setting_auto_tmm_enabled" xml:space="preserve"><value>Gestione automatica del torrent</value></data>
+  <data name="Setting_preallocate_all" xml:space="preserve"><value>Spazio disco pre-allocato</value></data>
+  <data name="Setting_listen_port" xml:space="preserve"><value>Port di connessione in arrivo</value></data>
+  <data name="Setting_upnp" xml:space="preserve"><value>Utilizzare UPnP / NAT-PMP port forwarding</value></data>
+  <data name="Setting_random_port" xml:space="preserve"><value>Scegli un porto disponibile automaticamente su startup</value></data>
+  <data name="Setting_proxy_type" xml:space="preserve"><value>Tipo di Proxy</value></data>
+  <data name="Setting_proxy_ip" xml:space="preserve"><value>Proxy ospite</value></data>
+  <data name="Setting_proxy_port" xml:space="preserve"><value>Port di Proxy</value></data>
+  <data name="Setting_dl_limit" xml:space="preserve"><value>Limite di download globale (KiB/s, 0 = illimitato)</value></data>
+  <data name="Setting_up_limit" xml:space="preserve"><value>Limite globale di upload (KiB/s, 0 = illimitato)</value></data>
+  <data name="Setting_alt_dl_limit" xml:space="preserve"><value>Limiti di download alternativi (KiB/s)</value></data>
+  <data name="Setting_alt_up_limit" xml:space="preserve"><value>Limiti di upload alternativi (KiB/s)</value></data>
+  <data name="Setting_scheduler_enabled" xml:space="preserve"><value>Il calendario delle tariffe alternative</value></data>
+  <data name="Setting_dht" xml:space="preserve"><value>Possibilità di DHT</value></data>
+  <data name="Setting_pex" xml:space="preserve"><value>Attiva lo scambio di peer (PeX)</value></data>
+  <data name="Setting_lsd" xml:space="preserve"><value>Attiva l’individuazione dei peer locali</value></data>
+  <data name="Setting_encryption" xml:space="preserve"><value>Modalità di crittografia</value></data>
+  <data name="Setting_queueing_enabled" xml:space="preserve"><value>Coda dei torrent</value></data>
+  <data name="Setting_max_active_downloads" xml:space="preserve"><value>Il massimo dei download attivi</value></data>
+  <data name="Setting_max_active_uploads" xml:space="preserve"><value>Il massimo di caricamento attivo</value></data>
+  <data name="Setting_search_enabled" xml:space="preserve"><value>Attivare il motore di ricerca</value></data>
+  <data name="Setting_python_executable_path" xml:space="preserve"><value>Python eseguibile</value></data>
+  <data name="Setting_rss_processing_enabled" xml:space="preserve"><value>Permesso di catturare i feed RSS</value></data>
+  <data name="Setting_rss_refresh_interval" xml:space="preserve"><value>Intervallo di raffreddamento del cibo (minuti)</value></data>
+  <data name="Setting_rss_max_articles_per_feed" xml:space="preserve"><value>Il massimo di articoli per feed</value></data>
+  <data name="Setting_rss_auto_downloading_enabled" xml:space="preserve"><value>Permette il download automatico di RSS</value></data>
+  <data name="Setting_web_ui_address" xml:space="preserve"><value>Indirizzo IP</value></data>
+  <data name="Setting_web_ui_port" xml:space="preserve"><value>Il porto</value></data>
+  <data name="Setting_web_ui_username" xml:space="preserve"><value>Nome utente</value></data>
+  <data name="Setting_web_ui_upnp" xml:space="preserve"><value>Utilizzare UPnP / NAT-PMP</value></data>
+  <data name="Setting_web_ui_csrf_protection_enabled" xml:space="preserve"><value>Consente la protezione CSRF</value></data>
+  <data name="Setting_resume_data_storage_type" xml:space="preserve"><value>Tipo di archiviazione dei dati</value></data>
+  <data name="Setting_memory_working_set_limit" xml:space="preserve"><value>Limiti di utilizzo della memoria fisica (MiB)</value></data>
+  <data name="Setting_disk_cache" xml:space="preserve"><value>Cache disco (MiB, -1 = automatico)</value></data>
+  <data name="Setting_async_io_threads" xml:space="preserve"><value>I / O asinfrontiati</value></data>
+  <data name="Setting_recheck_completed_torrents" xml:space="preserve"><value>I torrenti di Recheck in fase di completamento</value></data>
+  <data name="Setting_anonymous_mode" xml:space="preserve"><value>Impostazione di modalità anonime</value></data>
+  <data name="DetailsGeneral.Header" xml:space="preserve"><value>Generale</value></data>
+  <data name="DetailsTrackers.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="DetailsPeers.Header" xml:space="preserve"><value>Peer</value></data>
+  <data name="DetailsHttpSources.Header" xml:space="preserve"><value>Fonte HTTP</value></data>
+  <data name="DetailsContent.Header" xml:space="preserve"><value>File</value></data>
+  <data name="DetailsSpeed.Header" xml:space="preserve"><value>Velocità</value></data>
+  <data name="DetailsGeneralSelector.Text" xml:space="preserve"><value>Generale</value></data>
+  <data name="DetailsTrackersSelector.Text" xml:space="preserve"><value>Tracker</value></data>
+  <data name="DetailsPeersSelector.Text" xml:space="preserve"><value>Peer</value></data>
+  <data name="DetailsHttpSourcesSelector.Text" xml:space="preserve"><value>Fonte HTTP</value></data>
+  <data name="DetailsFilesSelector.Text" xml:space="preserve"><value>File</value></data>
+  <data name="DetailsSpeedSelector.Text" xml:space="preserve"><value>Velocità</value></data>
+  <data name="SpeedGraphTitle.Text" xml:space="preserve"><value>velocità di trasferimento</value></data>
+  <data name="SpeedGraphWindow.Text" xml:space="preserve"><value>Storia degli ultimi 3 minuti</value></data>
+  <data name="SpeedGraphDownload.Text" xml:space="preserve"><value>Scarica</value></data>
+  <data name="SpeedGraphUpload.Text" xml:space="preserve"><value>Caricamento</value></data>
+  <data name="SpeedGraphPeak.Text" xml:space="preserve"><value>Il picco</value></data>
+  <data name="SpeedGraphAverage.Text" xml:space="preserve"><value>di media</value></data>
+  <data name="SpeedGraph_ThreeMinutesAgo" xml:space="preserve"><value>- 3 minuti</value></data>
+  <data name="SpeedGraph_TwoMinutesAgo" xml:space="preserve"><value>- 2 minuti</value></data>
+  <data name="SpeedGraph_OneMinuteAgo" xml:space="preserve"><value>- 1 minuto</value></data>
+  <data name="SpeedGraph_Now" xml:space="preserve"><value>Adesso</value></data>
+  <data name="SpeedGraphRangeOneMinute.Content" xml:space="preserve"><value>Ultimo minuto</value></data>
+  <data name="SpeedGraphRangeThreeMinutes.Content" xml:space="preserve"><value>Ultime 3 minuti</value></data>
+  <data name="SpeedGraphRangeFiveMinutes.Content" xml:space="preserve"><value>Ultimi 5 minuti</value></data>
+  <data name="SpeedGraphRangeFifteenMinutes.Content" xml:space="preserve"><value>Ultimi 15 minuti</value></data>
+  <data name="SpeedGraph_SecondsAgoFormat" xml:space="preserve"><value>{0} s</value></data>
+  <data name="SpeedGraph_MinutesAgoFormat" xml:space="preserve"><value>{0} min</value></data>
+  <data name="DetailsProgress.Text" xml:space="preserve"><value>Avanzamento</value></data>
+  <data name="DetailsAvailability.Text" xml:space="preserve"><value>Disponibilità</value></data>
+  <data name="DetailsMapComplete.Text" xml:space="preserve"><value>Completo</value></data>
+  <data name="DetailsMapDownloading.Text" xml:space="preserve"><value>In scaricamento</value></data>
+  <data name="DetailsMapMissing.Text" xml:space="preserve"><value>scomparso</value></data>
+  <data name="DetailsMapUnavailable.Text" xml:space="preserve"><value>Inadeguato</value></data>
+  <data name="DetailsMapPartial.Text" xml:space="preserve"><value>Meno di una copia</value></data>
+  <data name="DetailsMapAvailable.Text" xml:space="preserve"><value>Una o più copie</value></data>
+  <data name="DetailsEmptyTitle.Text" xml:space="preserve"><value>Scegli un torrente</value></data>
+  <data name="DetailsEmptyDescription.Text" xml:space="preserve"><value>Selezionare un torrent nella lista per visualizzare i suoi dettagli</value></data>
+  <data name="DetailsTimeActive.Text" xml:space="preserve"><value>Il tempo attivo</value></data>
+  <data name="DetailsEta.Text" xml:space="preserve"><value>di ETA</value></data>
+  <data name="DetailsDownloaded.Text" xml:space="preserve"><value>scaricato</value></data>
+  <data name="DetailsUploaded.Text" xml:space="preserve"><value>Il caricamento</value></data>
+  <data name="DetailsDownSpeed.Text" xml:space="preserve"><value>Vel. download</value></data>
+  <data name="DetailsUpSpeed.Text" xml:space="preserve"><value>Vel. upload</value></data>
+  <data name="DetailsRatio.Text" xml:space="preserve"><value>Rapporto</value></data>
+  <data name="DetailsSavePath.Text" xml:space="preserve"><value>Percorso di salvataggio</value></data>
+  <data name="DetailsInfoHash.Text" xml:space="preserve"><value>Informazioni hash v1</value></data>
+  <data name="DetailsComment.Text" xml:space="preserve"><value>Commento</value></data>
+  <data name="RemoveSelectedTrackers.Text" xml:space="preserve"><value>Rimuovere i tracciatori selezionati</value></data>
+  <data name="BanSelectedPeers.Text" xml:space="preserve"><value>Blocca i peer selezionati</value></data>
+  <data name="RemoveSelectedWebSeeds.Text" xml:space="preserve"><value>Rimuovi seed web selezionati</value></data>
+  <data name="DetailHeaderUrl.Text" xml:space="preserve"><value>di URL</value></data>
+  <data name="DetailHeaderStatus.Text" xml:space="preserve"><value>Stato</value></data>
+  <data name="DetailHeaderSeeds.Text" xml:space="preserve"><value>Seed</value></data>
+  <data name="DetailHeaderPeers.Text" xml:space="preserve"><value>Peer</value></data>
+  <data name="DetailHeaderMessage.Text" xml:space="preserve"><value>Messaggio</value></data>
+  <data name="DetailHeaderIpPort.Text" xml:space="preserve"><value>IP / Port</value></data>
+  <data name="DetailHeaderCountry.Text" xml:space="preserve"><value>Paese</value></data>
+  <data name="DetailHeaderClient.Text" xml:space="preserve"><value>Cliente</value></data>
+  <data name="DetailHeaderFlags.Text" xml:space="preserve"><value>Bandiera</value></data>
+  <data name="DetailHeaderName.Text" xml:space="preserve"><value>Nome</value></data>
+  <data name="DetailHeaderSize.Text" xml:space="preserve"><value>Dimensione</value></data>
+  <data name="DetailHeaderPriority.Text" xml:space="preserve"><value>Priorità</value></data>
+  <data name="FilePrioritySkip.Text" xml:space="preserve"><value>Non scaricare</value></data>
+  <data name="FilePriorityNormal.Text" xml:space="preserve"><value>priorità normali</value></data>
+  <data name="FilePriorityHigh.Text" xml:space="preserve"><value>alta priorità</value></data>
+  <data name="FilePriorityMaximum.Text" xml:space="preserve"><value>Priorità massima</value></data>
+  <data name="Connection_Starting" xml:space="preserve"><value>Iniziamo...</value></data>
+  <data name="Connection_StartingBackend" xml:space="preserve"><value>Inizia il backend...</value></data>
+  <data name="Connection_Connecting" xml:space="preserve"><value>Connessione...</value></data>
+  <data name="Connection_Authenticating" xml:space="preserve"><value>Autenticare...</value></data>
+  <data name="Connection_Connected" xml:space="preserve"><value>collegato</value></data>
+  <data name="Connection_Reconnecting" xml:space="preserve"><value>Riconciliazione...</value></data>
+  <data name="Connection_Failed" xml:space="preserve"><value>La connessione fallita</value></data>
+  <data name="Connection_Stopping" xml:space="preserve"><value>Stop...</value></data>
+  <data name="Connection_Disconnected" xml:space="preserve"><value>Disconnessi</value></data>
+  <data name="Status_Dht" xml:space="preserve"><value>Il DHT</value></data>
+  <data name="Search_Ready" xml:space="preserve"><value>Preparati</value></data>
+  <data name="Search_Starting" xml:space="preserve"><value>Inizia la ricerca...</value></data>
+  <data name="Search_Running" xml:space="preserve"><value>corsa</value></data>
+  <data name="Search_Stopped" xml:space="preserve"><value>Fermato</value></data>
+  <data name="Search_Results" xml:space="preserve"><value>Risultati</value></data>
+  <data name="AddTorrentWindow.Title" xml:space="preserve"><value>Aggiungi torrent</value></data>
+  <data name="AddTorrentTitle.Text" xml:space="preserve"><value>Aggiungi torrent</value></data>
+  <data name="AddTorrentSources.Header" xml:space="preserve"><value>Link torrent, link magnetici o file .torrent locali</value></data>
+  <data name="AddTorrentSources.PlaceholderText" xml:space="preserve"><value>Una fonte per linea</value></data>
+  <data name="CommonBrowse.Content" xml:space="preserve"><value>Sfoglia…</value></data>
+  <data name="AddTorrentPreview.Content" xml:space="preserve"><value>Previsioni metadati</value></data>
+  <data name="AddTorrentSavePath.Header" xml:space="preserve"><value>Percorso di salvataggio</value></data>
+  <data name="AddTorrentCategory.Header" xml:space="preserve"><value>Categoria</value></data>
+  <data name="AddTorrentTags.Header" xml:space="preserve"><value>Etichette</value></data>
+  <data name="AddTorrentTags.PlaceholderText" xml:space="preserve"><value>Tag1 e tag2</value></data>
+  <data name="AddTorrentStart.Content" xml:space="preserve"><value>Inizia dopo l’aggiunta</value></data>
+  <data name="AddTorrentAutoTmm.Content" xml:space="preserve"><value>Gestione automatica del torrent</value></data>
+  <data name="AddTorrentSequential.Content" xml:space="preserve"><value>Scarica in ordine sequenziale</value></data>
+  <data name="AddTorrentFirstLast.Content" xml:space="preserve"><value>Scarica il primo e l'ultimo pezzo</value></data>
+  <data name="AddTorrentSkipCheck.Content" xml:space="preserve"><value>Scopri il hash check</value></data>
+  <data name="AddTorrentDownLimit.Header" xml:space="preserve"><value>Limiti di download (KiB/s)</value></data>
+  <data name="AddTorrentUpLimit.Header" xml:space="preserve"><value>Limiti di caricamento (KiB/s)</value></data>
+  <data name="AddTorrentMetadataHint.Text" xml:space="preserve"><value>Previsione di un file magnetico, URL o torrent per controllare il suo contenuto.</value></data>
+  <data name="CommonSelectAll.Content" xml:space="preserve"><value>Seleziona tutto</value></data>
+  <data name="CommonSelectNone.Content" xml:space="preserve"><value>Deseleziona tutto</value></data>
+  <data name="AddTorrentRawMetadata.Header" xml:space="preserve"><value>Metadati crudi</value></data>
+  <data name="AddTorrentManagementMode.Text" xml:space="preserve"><value>Modalità di gestione torrent</value></data>
+  <data name="AddTorrentManagementManual.Content" xml:space="preserve"><value>Manuale</value></data>
+  <data name="AddTorrentManagementAutomatic.Content" xml:space="preserve"><value>automatico</value></data>
+  <data name="AddTorrentSavePathLabel.Text" xml:space="preserve"><value>Percorso di salvataggio</value></data>
+  <data name="AddTorrentUseTempPath.Content" xml:space="preserve"><value>Utilizzare un altro percorso per il torrent incompleto</value></data>
+  <data name="AddTorrent_SavePathRequired" xml:space="preserve"><value>Selezionare un percorso di risparmio.</value></data>
+  <data name="AddTorrent_DownloadPathRequired" xml:space="preserve"><value>Selezionare un percorso per i dati torrent incompleti.</value></data>
+  <data name="AddTorrentSettingsTitle.Text" xml:space="preserve"><value>Impostazioni torrent</value></data>
+  <data name="AddTorrentCategoryLabel.Text" xml:space="preserve"><value>La categoria:</value></data>
+  <data name="AddTorrentTagsLabel.Text" xml:space="preserve"><value>Il tag:</value></data>
+  <data name="AddTorrentStopConditionLabel.Text" xml:space="preserve"><value>Condizione di sospensione:</value></data>
+  <data name="AddTorrentStopConditionNone.Content" xml:space="preserve"><value>Nessuno</value></data>
+  <data name="AddTorrentContentLayoutLabel.Text" xml:space="preserve"><value>Il layout dei contenuti:</value></data>
+  <data name="AddTorrentContentLayoutOriginal.Content" xml:space="preserve"><value>Originale</value></data>
+  <data name="AddTorrentInfoTitle.Text" xml:space="preserve"><value>Informazioni torrent</value></data>
+  <data name="AddTorrentInfoName.Text" xml:space="preserve"><value>Il nome:</value></data>
+  <data name="AddTorrentInfoSize.Text" xml:space="preserve"><value>di dimensioni:</value></data>
+  <data name="AddTorrentInfoDate.Text" xml:space="preserve"><value>La data:</value></data>
+  <data name="AddTorrentInfoHashV1.Text" xml:space="preserve"><value>Informazioni su Hash V1:</value></data>
+  <data name="AddTorrentInfoHashV2.Text" xml:space="preserve"><value>Il nuovo hash v2:</value></data>
+  <data name="AddTorrentInfoComment.Text" xml:space="preserve"><value>Il commento:</value></data>
+  <data name="AddTorrentSourcesPanel.Header" xml:space="preserve"><value>Le fonti torrent</value></data>
+  <data name="AddTorrentDestinationTitle.Text" xml:space="preserve"><value>Il risparmio</value></data>
+  <data name="AddTorrentDestinationDescription.Text" xml:space="preserve"><value>Scegli come e dove il torrent sarà salvato.</value></data>
+  <data name="AddTorrentOrganizationTitle.Text" xml:space="preserve"><value>Organizzazione</value></data>
+  <data name="AddTorrentStartLabel.Text" xml:space="preserve"><value>Inizia dopo l’aggiunta</value></data>
+  <data name="AddTorrentStartDescription.Text" xml:space="preserve"><value>Inizia a scaricare i file selezionati immediatamente.</value></data>
+  <data name="AddTorrentAdvancedTitle.Text" xml:space="preserve"><value>Opzioni avanzate</value></data>
+  <data name="AddTorrentAdvancedDescription.Text" xml:space="preserve"><value>Passo temporaneo, ordine di trasferimento, controllo e limiti di velocità.</value></data>
+  <data name="AddTorrentUseTempPathLabel.Text" xml:space="preserve"><value>Un percorso separato per i dati incompleti</value></data>
+  <data name="AddTorrentSequentialLabel.Text" xml:space="preserve"><value>Scarica in ordine sequenziale</value></data>
+  <data name="AddTorrentFirstLastLabel.Text" xml:space="preserve"><value>Scarica il primo e l'ultimo pezzo</value></data>
+  <data name="AddTorrentSkipCheckLabel.Text" xml:space="preserve"><value>Scopri il hash check</value></data>
+  <data name="AddTorrentInfoDescription.Text" xml:space="preserve"><value>Data di creazione, hash e commenti.</value></data>
+  <data name="AddTorrentSourcesDescription.Text" xml:space="preserve"><value>Editare il link originale o aggiungere un altro file .torrent.</value></data>
+  <data name="AddTorrentSourcesTitle.Text" xml:space="preserve"><value>Le fonti torrent</value></data>
+  <data name="AddTorrentChangePath.Content" xml:space="preserve"><value>Cambiamento</value></data>
+  <data name="AddTorrentManagementGroupTitle.Text" xml:space="preserve"><value>Gestione e posizione</value></data>
+  <data name="AddTorrentManagementGroupDescription.Text" xml:space="preserve"><value>Modalità di gestione e percorso per i dati incompleti</value></data>
+  <data name="AddTorrentDownloadGroupTitle.Text" xml:space="preserve"><value>Controllo e download</value></data>
+  <data name="AddTorrentDownloadGroupDescription.Text" xml:space="preserve"><value>Hash checking, download sequenziale e priorità di pezzo</value></data>
+  <data name="AddTorrentLimitsGroupTitle.Text" xml:space="preserve"><value>Limiti di velocità</value></data>
+  <data name="AddTorrentLimitsGroupDescription.Text" xml:space="preserve"><value>Download e upload limiti</value></data>
+  <data name="AddTorrentOtherGroupTitle.Text" xml:space="preserve"><value>Altri</value></data>
+  <data name="AddTorrentOtherGroupDescription.Text" xml:space="preserve"><value>Link originali e altri file torrent</value></data>
+  <data name="AddTorrent_MetadataNotLoaded" xml:space="preserve"><value>Metadati non caricati</value></data>
+  <data name="AddTorrentFilesTitle.Text" xml:space="preserve"><value>File</value></data>
+  <data name="AddTorrent_MetadataReady" xml:space="preserve"><value>Metadati caricati. selezionare i file da scaricare.</value></data>
+  <data name="AddTorrentBrowseFile.Content" xml:space="preserve"><value>Aggiungi torrent...</value></data>
+  <data name="AddTorrentFilesFilter.PlaceholderText" xml:space="preserve"><value>Il filtro dei file...</value></data>
+  <data name="AddTorrentFileNameHeader.Text" xml:space="preserve"><value>Nome</value></data>
+  <data name="AddTorrentFileSizeHeader.Text" xml:space="preserve"><value>Dimensione totale</value></data>
+  <data name="AddTorrentFilePriorityHeader.Text" xml:space="preserve"><value>Priorità</value></data>
+  <data name="AddTorrentPriorityDoNotDownload.Content" xml:space="preserve"><value>Non scaricare</value></data>
+  <data name="AddTorrentPriorityNormal.Content" xml:space="preserve"><value>Normale</value></data>
+  <data name="AddTorrentPriorityHigh.Content" xml:space="preserve"><value>Alta</value></data>
+  <data name="AddTorrentPriorityMaximum.Content" xml:space="preserve"><value>Il massimo</value></data>
+  <data name="CommonNotAvailable" xml:space="preserve"><value>N / A</value></data>
+  <data name="CommonAdd.Content" xml:space="preserve"><value>Aggiungi</value></data>
+  <data name="SearchPattern.PlaceholderText" xml:space="preserve"><value>Modello di ricerca</value></data>
+  <data name="SearchCategoryAll.Content" xml:space="preserve"><value>Tutte le categorie</value></data>
+  <data name="SearchCategoryMovies.Content" xml:space="preserve"><value>Il film</value></data>
+  <data name="SearchCategoryTv.Content" xml:space="preserve"><value>spettacoli televisivi</value></data>
+  <data name="SearchCategoryMusic.Content" xml:space="preserve"><value>Musica</value></data>
+  <data name="SearchCategoryGames.Content" xml:space="preserve"><value>Giochi</value></data>
+  <data name="SearchCategorySoftware.Content" xml:space="preserve"><value>Il software</value></data>
+  <data name="SearchAllPlugins.PlaceholderText" xml:space="preserve"><value>Tutti i plugins</value></data>
+  <data name="SearchButton.Content" xml:space="preserve"><value>Cerca</value></data>
+  <data name="SearchStop.Content" xml:space="preserve"><value>Ferma</value></data>
+  <data name="SearchDownload.Content" xml:space="preserve"><value>Scarica</value></data>
+  <data name="SearchPlugins.Content" xml:space="preserve"><value>La ricerca di plugins...</value></data>
+  <data name="SearchColumnLeechers.Header" xml:space="preserve"><value>Il lettore</value></data>
+  <data name="SearchColumnEngine.Header" xml:space="preserve"><value>motore</value></data>
+  <data name="RssNewFeed.Label" xml:space="preserve"><value>Nuova alimentazione</value></data>
+  <data name="RssNewFolder.Label" xml:space="preserve"><value>Il nuovo folder</value></data>
+  <data name="RssRefresh.Label" xml:space="preserve"><value>Aggiorna</value></data>
+  <data name="RssRemove.Label" xml:space="preserve"><value>Rimuovi</value></data>
+  <data name="RssRules.Label" xml:space="preserve"><value>Regole RSS</value></data>
+  <data name="RssFeeds.Text" xml:space="preserve"><value>Il cibo</value></data>
+  <data name="RssArticles.Text" xml:space="preserve"><value>Articoli</value></data>
+  <data name="RssOpenLink.Content" xml:space="preserve"><value>Link aperti</value></data>
+  <data name="AddTorrent_LoadingMetadata" xml:space="preserve"><value>Caricamento dei metadati torrent.</value></data>
+  <data name="AddTorrent_MetadataFailed" xml:space="preserve"><value>I metadati torrent non possono essere caricati.</value></data>
+  <data name="AddTorrent_MetadataCancelled" xml:space="preserve"><value>Il caricamento dei metadati è stato interrotto.</value></data>
+  <data name="AddTorrentStopPreview.Content" xml:space="preserve"><value>Ferma</value></data>
+  <data name="AddTorrent_SourceRequired" xml:space="preserve"><value>Aggiungi almeno un file .torrent, URL o link magnetico.</value></data>
+  <data name="AddTorrent_ClearUnwantedFiles" xml:space="preserve"><value>Deseleziona i file che non vuoi scaricare.</value></data>
+  <data name="AddTorrent_LocalPrioritiesHint" xml:space="preserve"><value>Le priorità del file .torrent caricato possono essere modificate dalla scheda Fichieri dopo l'aggiunta.</value></data>
+  <data name="AddTorrent_File" xml:space="preserve"><value>Il file</value></data>
+  <data name="AddTorrent_Files" xml:space="preserve"><value>Il file</value></data>
+  <data name="Common_Apply" xml:space="preserve"><value>Applica</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Annulla</value></data>
+  <data name="Common_Delete" xml:space="preserve"><value>Elimina</value></data>
+  <data name="Common_Confirm" xml:space="preserve"><value>conferma</value></data>
+  <data name="Common_OK" xml:space="preserve"><value>OK</value></data>
+  <data name="Dialog_LocalFilesUnavailableTitle" xml:space="preserve"><value>I file locali non sono disponibili</value></data>
+  <data name="Dialog_LocalFilesUnavailableMessage" xml:space="preserve"><value>Questo torrent appartiene a un profilo remoto. WinBitTorrent può aprire solo cartelle per il backend locale gestito.</value></data>
+  <data name="Dialog_DestinationUnavailableTitle" xml:space="preserve"><value>La cartella di destinazione non è disponibile</value></data>
+  <data name="Dialog_ReportedSavePath" xml:space="preserve"><value>Backend-reportato salvare la strada</value></data>
+  <data name="Dialog_DownloadPath" xml:space="preserve"><value>Scarica il percorso</value></data>
+  <data name="Dialog_PathUnavailableReason" xml:space="preserve"><value>Il percorso potrebbe non esistere ancora, o i metadati torrent non hanno finito di sincronizzare.</value></data>
+  <data name="Category_Uncategorized" xml:space="preserve"><value>Senza categoria</value></data>
+  <data name="Category_New" xml:space="preserve"><value>Nuova categoria...</value></data>
+  <data name="Dialog_ActionFailedTitle" xml:space="preserve"><value>L’azione fallita</value></data>
+  <data name="Dialog_CategoryName" xml:space="preserve"><value>Nome di categoria</value></data>
+  <data name="Dialog_DefaultSavePath" xml:space="preserve"><value>Il salvataggio del cammino</value></data>
+  <data name="Dialog_NewCategory" xml:space="preserve"><value>Nuova categoria</value></data>
+  <data name="Dialog_EditCategory" xml:space="preserve"><value>Categorie Edit</value></data>
+  <data name="Dialog_DeleteCategory" xml:space="preserve"><value>Rimuovere la categoria?</value></data>
+  <data name="Dialog_DeleteCategoryMessage" xml:space="preserve"><value>I torrent in «{0}» rimarranno senza categoria.</value></data>
+  <data name="Dialog_CreateTags" xml:space="preserve"><value>Creare tag</value></data>
+  <data name="Dialog_CommaSeparatedTags" xml:space="preserve"><value>Nomi di tag separati</value></data>
+  <data name="Dialog_DeleteTag" xml:space="preserve"><value>Rimuovere il tag?</value></data>
+  <data name="Dialog_DeleteTagMessage" xml:space="preserve"><value>Rimuovere “{0}” da tutti i torrenti?</value></data>
+  <data name="Dialog_TorrentTags" xml:space="preserve"><value>Tag di torrent</value></data>
+  <data name="Dialog_DownloadLimit" xml:space="preserve"><value>Limiti di download (KiB/s, 0 = illimitato)</value></data>
+  <data name="Dialog_UploadLimit" xml:space="preserve"><value>Limite di caricamento (KiB/s, 0 = illimitato)</value></data>
+  <data name="Dialog_TorrentRateLimits" xml:space="preserve"><value>Limiti dei tassi di torrent</value></data>
+  <data name="Dialog_RatioLimit" xml:space="preserve"><value>Limite del rapporto (-1 = globale)</value></data>
+  <data name="Dialog_SeedingTimeLimit" xml:space="preserve"><value>Limite del tempo di condivisione (min, -1 = globale)</value></data>
+  <data name="Dialog_InactiveSeedingTime" xml:space="preserve"><value>Durata della condivisione inattiva (min, -1 = globale)</value></data>
+  <data name="Dialog_ShareLimits" xml:space="preserve"><value>Condividi i limiti</value></data>
+  <data name="Dialog_RenameTorrent" xml:space="preserve"><value>Il nome del torrent</value></data>
+  <data name="Dialog_NewName" xml:space="preserve"><value>Nuovo nome</value></data>
+  <data name="Dialog_SetTorrentLocation" xml:space="preserve"><value>Localizzazione torrent</value></data>
+  <data name="Dialog_ServerPath" xml:space="preserve"><value>Il percorso sul backend del torrent</value></data>
+  <data name="Dialog_AddTrackers" xml:space="preserve"><value>Aggiungi tracker</value></data>
+  <data name="Dialog_TrackerPerLine" xml:space="preserve"><value>Un tracciatore URL per linea</value></data>
+  <data name="Dialog_AddHttpSources" xml:space="preserve"><value>Aggiungi fonti HTTP</value></data>
+  <data name="Dialog_UrlPerLine" xml:space="preserve"><value>Un URL per linea</value></data>
+  <data name="Dialog_PreviewUnavailable" xml:space="preserve"><value>Previsioni non disponibili</value></data>
+  <data name="Dialog_SelectDownloadedFile" xml:space="preserve"><value>Selezionare un file scaricato nella scheda File prima.</value></data>
+  <data name="Dialog_DownloadedFileNotFound" xml:space="preserve"><value>Il file scaricato non è stato trovato localmente.</value></data>
+  <data name="Dialog_ExpectedPath" xml:space="preserve"><value>Il percorso atteso</value></data>
+  <data name="Dialog_AlsoDeleteFiles" xml:space="preserve"><value>Elimina anche i file dal disco</value></data>
+  <data name="Dialog_AlsoDeleteSourceFile" xml:space="preserve"><value>Rimuovere anche il file .torrent che è stato aggiunto da</value></data>
+  <data name="Dialog_DeleteSelectedTorrents" xml:space="preserve"><value>Eliminare i torrent selezionati ({0})?</value></data>
+  <data name="Filter_Uncategorized" xml:space="preserve"><value>Senza categoria</value></data>
+  <data name="Log_Blocked" xml:space="preserve"><value>Bloccato</value></data>
+  <data name="Log_Allowed" xml:space="preserve"><value>Permesso</value></data>
+  <data name="Log_Normal" xml:space="preserve"><value>Normale</value></data>
+  <data name="Log_Information" xml:space="preserve"><value>Informazioni</value></data>
+  <data name="Log_Warning" xml:space="preserve"><value>Avvertimento</value></data>
+  <data name="Log_Critical" xml:space="preserve"><value>Critico</value></data>
+  <data name="LogNormal.Content" xml:space="preserve"><value>Normale</value></data>
+  <data name="LogInformation.Content" xml:space="preserve"><value>Informazioni</value></data>
+  <data name="LogWarning.Content" xml:space="preserve"><value>Avvertimento</value></data>
+  <data name="LogCritical.Content" xml:space="preserve"><value>Critico</value></data>
+  <data name="CommonRefresh.Content" xml:space="preserve"><value>Aggiorna</value></data>
+  <data name="LogClear.Content" xml:space="preserve"><value>Vista chiara</value></data>
+  <data name="LogGeneralTab.Header" xml:space="preserve"><value>Il log generale</value></data>
+  <data name="LogPeerTab.Header" xml:space="preserve"><value>Registro peer</value></data>
+  <data name="LogHeaderTime.Text" xml:space="preserve"><value>Il tempo</value></data>
+  <data name="LogHeaderLevel.Text" xml:space="preserve"><value>livello</value></data>
+  <data name="LogHeaderIp.Text" xml:space="preserve"><value>Indirizzo IP</value></data>
+  <data name="LogHeaderAction.Text" xml:space="preserve"><value>azione</value></data>
+  <data name="LogHeaderReason.Text" xml:space="preserve"><value>ragione</value></data>
+  <data name="ProfilesWindow.Title" xml:space="preserve"><value>Profili di server</value></data>
+  <data name="ProfilesTitle.Text" xml:space="preserve"><value>Profili</value></data>
+  <data name="CommonNew.Content" xml:space="preserve"><value>Nuovo</value></data>
+  <data name="CommonDelete.Content" xml:space="preserve"><value>Elimina</value></data>
+  <data name="CommonClose.Content" xml:space="preserve"><value>Chiudi</value></data>
+  <data name="CommonSave.Content" xml:space="preserve"><value>Salva</value></data>
+  <data name="ProfileConnection.Text" xml:space="preserve"><value>Connessione</value></data>
+  <data name="ProfileName.Header" xml:space="preserve"><value>Nome profilo</value></data>
+  <data name="ProfileAddress.Header" xml:space="preserve"><value>Indirizzo server</value></data>
+  <data name="ProfileAuthentication.Header" xml:space="preserve"><value>autenticazione</value></data>
+  <data name="ProfileUserPassword.Content" xml:space="preserve"><value>Nome utente e password</value></data>
+  <data name="ProfileApiKey.Content" xml:space="preserve"><value>La chiave di API</value></data>
+  <data name="ProfileUsername.Header" xml:space="preserve"><value>Nome utente</value></data>
+  <data name="ProfileSecret.Header" xml:space="preserve"><value>Password o chiave API</value></data>
+  <data name="ProfileFingerprint.Header" xml:space="preserve"><value>Certificato di impronte digitali SHA-256 (opzionale)</value></data>
+  <data name="ProfileTrustFingerprint.Content" xml:space="preserve"><value>Ho verificato e esplicitamente fiducia in questa impronta del certificato</value></data>
+  <data name="ProfileSecretsProtected.Title" xml:space="preserve"><value>I segreti sono protetti</value></data>
+  <data name="ProfileSecretsProtected.Message" xml:space="preserve"><value>Le password e le chiavi API vengono salvate in Windows Credential Manager, separatamente dal profilo JSON.</value></data>
+  <data name="ProfileSaveConnect.Content" xml:space="preserve"><value>Salva e connetti</value></data>
+  <data name="CreateTorrentWindow.Title" xml:space="preserve"><value>Creazione di torrent</value></data>
+  <data name="CreateTorrentTitle.Text" xml:space="preserve"><value>Creare un nuovo torrent</value></data>
+  <data name="CreateTorrentSource.Header" xml:space="preserve"><value>File di sorgente o cartella</value></data>
+  <data name="CommonFile.Content" xml:space="preserve"><value>Il file...</value></data>
+  <data name="CommonFolder.Content" xml:space="preserve"><value>Il Folder...</value></data>
+  <data name="CreateTorrentOutput.Header" xml:space="preserve"><value>Il file .torrent</value></data>
+  <data name="CreateTorrentTrackers.Header" xml:space="preserve"><value>URL di tracciatore (uno per linea, una linea bianca inizia un nuovo livello)</value></data>
+  <data name="CreateTorrentComment.Header" xml:space="preserve"><value>Commento</value></data>
+  <data name="CreateTorrentPieceSize.Header" xml:space="preserve"><value>Pezzi di dimensioni</value></data>
+  <data name="ChoiceAutomatic.Content" xml:space="preserve"><value>automatico</value></data>
+  <data name="CreateTorrentPrivate.Content" xml:space="preserve"><value>Torrente privato</value></data>
+  <data name="CreateTorrentSeed.Content" xml:space="preserve"><value>Avvia condivisione</value></data>
+  <data name="CreateTorrentReady.Text" xml:space="preserve"><value>Preparati</value></data>
+  <data name="CommonCreate.Content" xml:space="preserve"><value>Crea</value></data>
+  <data name="CookiesWindow.Title" xml:space="preserve"><value>I cookie</value></data>
+  <data name="CookiesTitle.Text" xml:space="preserve"><value>Backend dei cookie</value></data>
+  <data name="CookiesJson.Header" xml:space="preserve"><value>Cookie di JSON Array</value></data>
+  <data name="CookiesSave.Content" xml:space="preserve"><value>Salva i cookie</value></data>
+  <data name="SearchPluginsWindow.Title" xml:space="preserve"><value>La ricerca di plugins</value></data>
+  <data name="SearchPluginsTitle.Text" xml:space="preserve"><value>La ricerca di plugins</value></data>
+  <data name="PluginsInstall.Content" xml:space="preserve"><value>Installazione...</value></data>
+  <data name="PluginsUninstall.Content" xml:space="preserve"><value>Disinstallazione</value></data>
+  <data name="PluginsEnable.Content" xml:space="preserve"><value>Attiva</value></data>
+  <data name="PluginsDisable.Content" xml:space="preserve"><value>Disattiva</value></data>
+  <data name="PluginsUpdate.Content" xml:space="preserve"><value>Verificare gli aggiornamenti</value></data>
+  <data name="RssRulesWindow.Title" xml:space="preserve"><value>Regole di download RSS</value></data>
+  <data name="RssRulesListTitle.Text" xml:space="preserve"><value>Regole</value></data>
+  <data name="RssRuleTitle.Text" xml:space="preserve"><value>Regola di download automatico</value></data>
+  <data name="RssRuleName.Header" xml:space="preserve"><value>Nome Regola</value></data>
+  <data name="RssRuleEnabled.Header" xml:space="preserve"><value>abilitato</value></data>
+  <data name="RssRuleMustContain.Header" xml:space="preserve"><value>Bisogna contenere</value></data>
+  <data name="RssRuleMustContain.PlaceholderText" xml:space="preserve"><value>Parole separate da Daia</value></data>
+  <data name="RssRuleMustNotContain.Header" xml:space="preserve"><value>Non deve contenere</value></data>
+  <data name="RssRuleEpisode.Header" xml:space="preserve"><value>Episodio Filter</value></data>
+  <data name="RssRuleCategory.Header" xml:space="preserve"><value>Assegnazione categoria</value></data>
+  <data name="RssRuleFeeds.Header" xml:space="preserve"><value>Applicare la regola ai cibi</value></data>
+  <data name="RssRuleFeeds.PlaceholderText" xml:space="preserve"><value>Un percorso del feed per riga. Lascia vuoto per includere tutti i feed.</value></data>
+  <data name="RssRuleSavePath.Header" xml:space="preserve"><value>Inserisci in un altro directory</value></data>
+  <data name="RssRuleRegex.Content" xml:space="preserve"><value>Utilizzare espressioni regolari</value></data>
+  <data name="RssRuleSmartFilter.Content" xml:space="preserve"><value>Utilizzare Smart Episodio Filter</value></data>
+  <data name="RssRulePaused.Content" xml:space="preserve"><value>Aggiungi torrenti interrotti</value></data>
+  <data name="RssRuleSave.Content" xml:space="preserve"><value>Salva la regola</value></data>
+  <data name="WindowTitle_AddTorrent" xml:space="preserve"><value>Aggiungi torrent</value></data>
+  <data name="WindowTitle_Cookies" xml:space="preserve"><value>I cookie</value></data>
+  <data name="WindowTitle_CreateTorrent" xml:space="preserve"><value>Creazione di torrent</value></data>
+  <data name="WindowTitle_Profiles" xml:space="preserve"><value>Profili di server</value></data>
+  <data name="WindowTitle_RssRules" xml:space="preserve"><value>Regole di download RSS</value></data>
+  <data name="WindowTitle_SearchPlugins" xml:space="preserve"><value>La ricerca di plugins</value></data>
+  <data name="WindowTitle_Settings" xml:space="preserve"><value>Impostazioni</value></data>
+  <data name="Tray_Show" xml:space="preserve"><value>Visualizza WinBitTorrent</value></data>
+  <data name="Tray_Hide" xml:space="preserve"><value>Nascondi WinBitTorrent</value></data>
+  <data name="Tray_AddTorrentFile" xml:space="preserve"><value>Aggiungi il file torrent</value></data>
+  <data name="Tray_AddTorrentLink" xml:space="preserve"><value>Aggiungi torrent link...</value></data>
+  <data name="Tray_AlternativeSpeedLimits" xml:space="preserve"><value>Limiti di velocità alternativi</value></data>
+  <data name="Tray_GlobalSpeedLimits" xml:space="preserve"><value>Limiti di velocità globali.</value></data>
+  <data name="Tray_StartAll" xml:space="preserve"><value>Riflessioni tutti</value></data>
+  <data name="Tray_StopAll" xml:space="preserve"><value>Pausa tutti</value></data>
+  <data name="Tray_Options" xml:space="preserve"><value>Opzioni…</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Esci da WinBitTorrent</value></data>
+  <data name="TrackersMenu.Text" xml:space="preserve"><value>Ricerca nei tracker</value></data>
+  <data name="TrackersTab.Header" xml:space="preserve"><value>Tracker</value></data>
+  <data name="TrackerPickerTitle.Text" xml:space="preserve"><value>Ricerca nei tracker</value></data>
+  <data name="TrackerPickerSubtitle.Text" xml:space="preserve"><value>Scegli un tracker. più fornitori possono essere aggiunti in seguito.</value></data>
+  <data name="TrackerBackText.Text" xml:space="preserve"><value>Tutti i Tracker</value></data>
+  <data name="TrackerBackSearchText.Text" xml:space="preserve"><value>Tutti i Tracker</value></data>
+  <data name="TrackerLoginTitle.Text" xml:space="preserve"><value>Iscriviti a RuTracker</value></data>
+  <data name="TrackerLoginSubtitle.Text" xml:space="preserve"><value>Le tue credenziali vengono salvate in modo sicuro nel Windows Credential Manager.</value></data>
+  <data name="TrackerUserName.Header" xml:space="preserve"><value>Nome utente</value></data>
+  <data name="TrackerPassword.Header" xml:space="preserve"><value>Password</value></data>
+  <data name="TrackerProxySwitch.Header" xml:space="preserve"><value>Proxy di RuTracker</value></data>
+  <data name="TrackerProxySwitch.OnContent" xml:space="preserve"><value>Attivo</value></data>
+  <data name="TrackerProxySwitch.OffContent" xml:space="preserve"><value>Disattivo</value></data>
+  <data name="TrackerProxyHint.Text" xml:space="preserve"><value>Utilizza il proxy dall'estensione del browser ufficiale RuTracker:</value></data>
+  <data name="TrackerSignIn.Content" xml:space="preserve"><value>Scrivi in</value></data>
+  <data name="TrackerBrowserSignIn.Content" xml:space="preserve"><value>Iscriviti tramite browser / solve captcha</value></data>
+  <data name="TrackerBrowserBackText.Text" xml:space="preserve"><value>Tutti i Tracker</value></data>
+  <data name="TrackerSecureLoginTitle.Text" xml:space="preserve"><value>Accesso sicuro a RuTracker</value></data>
+  <data name="TrackerBrowserHint.Text" xml:space="preserve"><value>Iscriviti e completare il captcha. WinBitTorrent riconoscerà automaticamente la sessione.</value></data>
+  <data name="TrackerBrowserComplete.Content" xml:space="preserve"><value>Verificare il Sign-in</value></data>
+  <data name="TrackerBrowserBlockedTitle.Text" xml:space="preserve"><value>La pagina di iscrizione non ha caricato</value></data>
+  <data name="TrackerBrowserBlockedHint.Text" xml:space="preserve"><value>Il tracker è solitamente bloccato dal fornitore di Internet.Switch il proxy tracker qui sotto e prova di nuovo.</value></data>
+  <data name="TrackerBrowserRetry.Content" xml:space="preserve"><value>Ricarica la pagina</value></data>
+  <data name="TrackerBrowserResetSession.Content" xml:space="preserve"><value>Iscriviti di nuovo</value></data>
+  <data name="Tracker_BrowserSessionRejected" xml:space="preserve"><value>Il tracciatore non ha accettato la sessione salvata. Utilizzare "Sign in again" per rimuoverla.</value></data>
+  <data name="TrackerBrowserLoadingText.Text" xml:space="preserve"><value>Aprire la pagina di iscrizione...</value></data>
+  <data name="Tracker_BrowserLoadTimedOut" xml:space="preserve"><value>Il tracker non ha risposto entro 25 secondi.</value></data>
+  <data name="Tracker_BrowserProxyUnavailable" xml:space="preserve"><value>Il proxy non poteva essere applicato al browser iscritto, quindi si connette direttamente: {0}</value></data>
+  <data name="TrackerQuery.PlaceholderText" xml:space="preserve"><value>Cerca il tracker</value></data>
+  <data name="TrackerSearch.Content" xml:space="preserve"><value>Cerca</value></data>
+  <data name="TrackerStop.Content" xml:space="preserve"><value>Ferma</value></data>
+  <data name="TrackerColumnPublished.Header" xml:space="preserve"><value>Aggiunto</value></data>
+  <data name="TrackerOpenTopic.Content" xml:space="preserve"><value>Il tema aperto</value></data>
+  <data name="TrackerDownload.Content" xml:space="preserve"><value>Scarica</value></data>
+  <data name="TrackerSignOut.Content" xml:space="preserve"><value>Scrivi fuori</value></data>
+  <data name="Tracker_EnterCredentials" xml:space="preserve"><value>Inserisci il tuo nome utente e password.</value></data>
+  <data name="Tracker_SigningIn" xml:space="preserve"><value>Signata in...</value></data>
+  <data name="Tracker_BrowserLoginStatus" xml:space="preserve"><value>Complete iscrizioni e qualsiasi captcha nel browser incorporato.</value></data>
+  <data name="Tracker_ImportingBrowserSession" xml:space="preserve"><value>Controllare la sessione di RuTracker...</value></data>
+  <data name="Tracker_SessionExpired" xml:space="preserve"><value>La sessione di RuTracker è scaduta. Accedi di nuovo.</value></data>
+  <data name="Tracker_BrowserOpenFailed" xml:space="preserve"><value>Non poteva aprire la pagina di iscrizione RuTracker: {0}</value></data>
+  <data name="Tracker_BrowserNotSignedIn" xml:space="preserve"><value>La registrazione non è ancora stata completata. iscriviti le tue credenziali e completati il captcha.</value></data>
+  <data name="Tracker_BrowserNavigationBlocked" xml:space="preserve"><value>Solo la pagina di iscrizione RuTracker è disponibile qui.</value></data>
+  <data name="Tracker_BrowserNavigationFailed" xml:space="preserve"><value>La pagina di iscrizione non può essere caricata: {0}</value></data>
+  <data name="Tracker_WaitingForBrowserLogin" xml:space="preserve"><value>In attesa dell’accesso a RuTracker…</value></data>
+  <data name="Tracker_BrowserSessionReadFailed" xml:space="preserve"><value>Non è possibile controllare la sessione di RuTracker: {0}</value></data>
+  <data name="Tracker_Ready" xml:space="preserve"><value>Preparati</value></data>
+  <data name="Tracker_SearchingNamed" xml:space="preserve"><value>La ricerca è di {0}...</value></data>
+  <data name="Tracker_SeasonQuerySuffix" xml:space="preserve"><value>Stagione {0}</value></data>
+  <data name="Tracker_ResultCount" xml:space="preserve"><value>Risultati: {0}</value></data>
+  <data name="Tracker_QBittorrentRequired" xml:space="preserve"><value>Connettiti a un backend torrent prima di scaricare.</value></data>
+  <data name="Tracker_Downloading" xml:space="preserve"><value>Scarica il file torrent...</value></data>
+  <data name="Tracker_Added" xml:space="preserve"><value>Torrent aggiunto.</value></data>
+  <data name="Tracker_AddWindowReady" xml:space="preserve"><value>Il file torrent è stato scaricato. recensione aggiungere opzioni.</value></data>
+  <data name="Tracker_MagnetReady" xml:space="preserve"><value>Magnet link pronto. recensione aggiungere opzioni.</value></data>
+  <data name="Tracker_SignedOut" xml:space="preserve"><value>Iscriviti con un altro account.</value></data>
+  <data name="CatalogFeaturedTitle.Text" xml:space="preserve"><value>La ricerca dei film</value></data>
+  <data name="TrackersSectionTitle.Text" xml:space="preserve"><value>Tracker</value></data>
+  <data name="CatalogBackToSourcesText.Text" xml:space="preserve"><value>Le fonti</value></data>
+  <data name="TrackerBackToTitle.Content" xml:space="preserve"><value>Ritorno al titolo</value></data>
+  <data name="CatalogQuery.PlaceholderText" xml:space="preserve"><value>Film e spettacoli televisivi</value></data>
+  <data name="Catalog_Section_Trending" xml:space="preserve"><value>Il trend oggi</value></data>
+  <data name="Catalog_Section_PopularMovies" xml:space="preserve"><value>Film popolari</value></data>
+  <data name="Catalog_Section_PopularTv" xml:space="preserve"><value>I popolari spettacoli televisivi</value></data>
+  <data name="Catalog_Section_TopRatedMovies" xml:space="preserve"><value>Top Film classificati</value></data>
+  <data name="Catalog_Section_TopRatedTv" xml:space="preserve"><value>I migliori spettacoli televisivi</value></data>
+  <data name="Catalog_Section_NowPlaying" xml:space="preserve"><value>Ora in teatro</value></data>
+  <data name="Catalog_Section_Upcoming" xml:space="preserve"><value>Presto arriva</value></data>
+  <data name="Catalog_Section_OnTheAir" xml:space="preserve"><value>I programmi televisivi in aria</value></data>
+  <data name="CatalogSimilarTitle.Text" xml:space="preserve"><value>Titoli simili</value></data>
+  <data name="CatalogDetailsHeading.Text" xml:space="preserve"><value>Dettagli</value></data>
+  <data name="CatalogTrackerPickerTitle.Text" xml:space="preserve"><value>Scegli un tracker</value></data>
+  <data name="Catalog_DirectorLabel" xml:space="preserve"><value>Direttore</value></data>
+  <data name="Catalog_CreatorsLabel" xml:space="preserve"><value>Creatori</value></data>
+  <data name="CatalogSeasonLabel.Text" xml:space="preserve"><value>Stagione</value></data>
+  <data name="Catalog_SeasonLabel" xml:space="preserve"><value>Stagione {0}</value></data>
+  <data name="Catalog_EpisodeCountShort" xml:space="preserve"><value>{0} ep.</value></data>
+  <data name="CatalogBackText.Text" xml:space="preserve"><value>Il catalogo</value></data>
+  <data name="CatalogCastLabel.Text" xml:space="preserve"><value>Il cast:</value></data>
+  <data name="CatalogDownload.Content" xml:space="preserve"><value>Scarica</value></data>
+  <data name="CatalogWatch.Content" xml:space="preserve"><value>Guardate</value></data>
+  <data name="Catalog_NotConfigured" xml:space="preserve"><value>Inserisci una chiave API TMDB in Settings &gt; Catalog per caricare il catalogo film/TV.</value></data>
+  <data name="CatalogNavHome.Content" xml:space="preserve"><value>Home →</value></data>
+  <data name="CatalogNavMovies.Content" xml:space="preserve"><value>Il film</value></data>
+  <data name="CatalogNavTv.Content" xml:space="preserve"><value>spettacoli televisivi</value></data>
+  <data name="CatalogNavFavorites.Content" xml:space="preserve"><value>I preferiti</value></data>
+  <data name="CatalogFavoritesEmpty.Text" xml:space="preserve"><value>Non ci sono ancora bookmarks. Apri un titolo e aggiungelo ai preferiti.</value></data>
+  <data name="Catalog_AddFavorite" xml:space="preserve"><value>Aggiungi ai preferiti</value></data>
+  <data name="Catalog_RemoveFavorite" xml:space="preserve"><value>nei preferiti</value></data>
+  <data name="Catalog_WatchUnavailable" xml:space="preserve"><value>Scarica il titolo prima di guardarlo.</value></data>
+  <data name="Catalog_RuntimeMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="Catalog_SeasonCount" xml:space="preserve"><value>{0} stagioni</value></data>
+  <data name="SettingsCatalog.Content" xml:space="preserve"><value>Il catalogo</value></data>
+  <data name="SettingsSection_Catalog" xml:space="preserve"><value>Il catalogo</value></data>
+  <data name="Setting_catalog_tmdb_apiKey" xml:space="preserve"><value>TMB API chiave</value></data>
+  <data name="Setting_catalog_tmdb_apiKey_Description" xml:space="preserve"><value>Libero chiave API da themoviedb.org, utilizzato per caricare il catalogo film/TV. Hai bisogno di registrarti su themoviedb.org e generare la chiave — WinBitTorrent non può farlo per te.</value></data>
+  <data name="Settings_GetTmdbKey" xml:space="preserve"><value>La chiave di fuoco...</value></data>
+  <data name="DuplicateTorrent_Title" xml:space="preserve"><value>Torrent è già presente</value></data>
+  <data name="DuplicateTorrent_Message" xml:space="preserve"><value>Torrent '{0}' è già nella lista di trasferimenti. Vuoi unire i tracciatori dalla nuova fonte?</value></data>
+  <data name="DuplicateTorrent_Private" xml:space="preserve"><value>Torrent '{0}' è privato. i suoi tracciatori non possono essere fussi.</value></data>
+  <data name="Connection_NotConnected" xml:space="preserve"><value>Non collegato a un backend torrent.</value></data>
+  <data name="Settings_NotConnectedTitle" xml:space="preserve"><value>Torrent Backend non è collegato</value></data>
+  <data name="Settings_NotConnectedMessage" xml:space="preserve"><value>Connettiti a un backend torrent per visualizzare e modificare queste impostazioni.</value></data>
+  <data name="Settings_AppliedVerified" xml:space="preserve"><value>Le impostazioni sono state applicate e verificate dal backend.</value></data>
+  <data name="Settings_VerificationFailed" xml:space="preserve"><value>Il backend non ha applicato queste impostazioni: {0}</value></data>
+  <data name="SettingsConnection_ProtocolTitle" xml:space="preserve"><value>Il protocollo e l'ascolto port</value></data>
+  <data name="SettingsConnection_ProtocolDescription" xml:space="preserve"><value>Determina come i peer raggiungono il client. Con la porta 0, il sistema operativo sceglie una porta disponibile.</value></data>
+  <data name="SettingsConnection_LimitsTitle" xml:space="preserve"><value>Limiti di connessione</value></data>
+  <data name="SettingsConnection_LimitsDescription" xml:space="preserve"><value>Usa -1 per disattivare il limite. Limiti più bassi riducono il carico del router e l’uso della memoria.</value></data>
+  <data name="SettingsConnection_ProxyTitle" xml:space="preserve"><value>Servizio Proxy</value></data>
+  <data name="SettingsConnection_ProxyDescription" xml:space="preserve"><value>Scegliere quale traffico torrent viene rotatto attraverso il proxy.</value></data>
+  <data name="SettingsConnection_I2pTitle" xml:space="preserve"><value>I2P (percorso di lavoro)</value></data>
+  <data name="SettingsConnection_I2pDescription" xml:space="preserve"><value>Richiede un router I2P con un ponte SAM.</value></data>
+  <data name="SettingsConnection_FilterTitle" xml:space="preserve"><value>Il filtro IP</value></data>
+  <data name="SettingsConnection_FilterDescription" xml:space="preserve"><value>Carica un elenco di filtri compatibili o blocca manualmente gli indirizzi individuali.</value></data>
+  <data name="SettingsConnection_RandomPort" xml:space="preserve"><value>Il porto casuale</value></data>
+  <data name="Setting_bittorrent_protocol" xml:space="preserve"><value>Protocollo di connessione ai peer</value></data>
+  <data name="Setting_max_connec" xml:space="preserve"><value>Numero massimo globale di connessioni (-1 = illimitato)</value></data>
+  <data name="Setting_max_connec_per_torrent" xml:space="preserve"><value>Numero massimo di connessioni per torrent (-1 = illimitato)</value></data>
+  <data name="Setting_max_uploads" xml:space="preserve"><value>Numero massimo globale di slot di upload (-1 = illimitato)</value></data>
+  <data name="Setting_max_uploads_per_torrent" xml:space="preserve"><value>Numero massimo di slot di upload per torrent (-1 = illimitato)</value></data>
+  <data name="Setting_proxy_hostname_lookup" xml:space="preserve"><value>Risolvere i nomi degli host attraverso il proxy</value></data>
+  <data name="Setting_proxy_auth_enabled" xml:space="preserve"><value>Proxy richiede l’autenticazione</value></data>
+  <data name="Setting_proxy_username" xml:space="preserve"><value>Nome utente proxy</value></data>
+  <data name="Setting_proxy_password" xml:space="preserve"><value>Password di Proxy</value></data>
+  <data name="Setting_proxy_bittorrent" xml:space="preserve"><value>Utilizzare il proxy per il traffico BitTorrent</value></data>
+  <data name="Setting_proxy_peer_connections" xml:space="preserve"><value>Usa il proxy per le connessioni ai peer</value></data>
+  <data name="Setting_proxy_rss" xml:space="preserve"><value>Utilizzare il proxy per RSS</value></data>
+  <data name="Setting_proxy_misc" xml:space="preserve"><value>Utilizzare proxy per il traffico generale</value></data>
+  <data name="Setting_i2p_enabled" xml:space="preserve"><value>Impossibile I2P</value></data>
+  <data name="Setting_i2p_address" xml:space="preserve"><value>I2P SAM ponte ospite</value></data>
+  <data name="Setting_i2p_port" xml:space="preserve"><value>I2P port di ponte SAM</value></data>
+  <data name="Setting_i2p_mixed_mode" xml:space="preserve"><value>Permesso di interruzioni regolari per i torrenti I2P (modalità mista)</value></data>
+  <data name="Setting_ip_filter_enabled" xml:space="preserve"><value>Il filtro IP</value></data>
+  <data name="Setting_ip_filter_path" xml:space="preserve"><value>File di filtro IP (.dat, .p2p, .p2b)</value></data>
+  <data name="Setting_ip_filter_trackers" xml:space="preserve"><value>Applicare il filtro IP ai tracciatori</value></data>
+  <data name="Setting_banned_IPs" xml:space="preserve"><value>Indirizzi IP proibiti manualmente (uno per linea)</value></data>
+  <data name="Setting_random_port_Description" xml:space="preserve"><value>Superare il porto fisso con selezione automatica a ogni inizio di backend.</value></data>
+  <data name="Setting_proxy_password_Description" xml:space="preserve"><value>Il backend memorizza questa password senza crittografia.</value></data>
+  <data name="Setting_proxy_peer_connections_Description" xml:space="preserve"><value>Questo permette di prevenire le connessioni interconnesse dirette quando il proiettile BitTorrent è attivo.</value></data>
+  <data name="Setting_i2p_mixed_mode_Description" xml:space="preserve"><value>Il modo misto può connettersi ai parenti IP regolari e quindi non fornisce l'anonimato I2P.</value></data>
+  <data name="Setting_ip_filter_path_RemoteDescription" xml:space="preserve"><value>Inserisci un percorso che è accessibile sul server torrent remoto.</value></data>
+  <data name="Choice_ProtocolBoth" xml:space="preserve"><value>TCP e μTP</value></data>
+  <data name="Choice_ProtocolTcp" xml:space="preserve"><value>TCP solo</value></data>
+  <data name="Choice_ProtocolUtp" xml:space="preserve"><value>MTP solo</value></data>
+  <data name="AddTorrent_PriorityMixed" xml:space="preserve"><value>Mista</value></data>
+  <data name="FilesExpandAll.Content" xml:space="preserve"><value>espandere tutti</value></data>
+  <data name="FilesCollapseAll.Content" xml:space="preserve"><value>Scomparso tutti</value></data>
+  <data name="FilesPriority.Content" xml:space="preserve"><value>Priorità</value></data>
+  <data name="FilesRemaining.Text" xml:space="preserve"><value>Rimanere</value></data>
+  <data name="FilesAvailability.Text" xml:space="preserve"><value>Disponibilità</value></data>
+  <data name="FilesOpen.Text" xml:space="preserve"><value>aperto</value></data>
+  <data name="FilesOpenDestination.Text" xml:space="preserve"><value>Apri cartella di destinazione</value></data>
+  <data name="Files_PriorityMixed" xml:space="preserve"><value>Mista</value></data>
+  <data name="Files_SelectItemsFirst" xml:space="preserve"><value>Selezionare uno o più file o cartelle prima.</value></data>
+  <data name="Files_PriorityUpdated" xml:space="preserve"><value>Priorità aggiornata per {0} file.</value></data>
+  <data name="Files_LocalItemUnavailable" xml:space="preserve"><value>Il file o la cartella selezionata non è ancora disponibile a livello locale.</value></data>
+  <data name="Files_SelectionUpdated" xml:space="preserve"><value>Scarica la selezione aggiornata per {0} file.</value></data>
+  <data name="AddTorrent_PriorityTorrentNotFound" xml:space="preserve"><value>Il torrent è stato aggiunto, ma la sua lista di file non è ancora disponibile.</value></data>
+  <data name="AddTorrent_PriorityFilesUnavailable" xml:space="preserve"><value>Il torrent è stato aggiunto, ma il backend non ha restituito un elenco di file compatibili per applicare le priorità.</value></data>
+  <data name="AddTorrent_PriorityVerificationFailed" xml:space="preserve"><value>Il torrent è stato aggiunto, ma il backend non ha applicato tutte le priorità del file selezionato.</value></data>
+  <data name="Settings_EditContextMenu" xml:space="preserve"><value>Editare il menu di contesto...</value></data>
+  <data name="Settings_EditContextMenuDescription" xml:space="preserve"><value>Selezionare quale comando il menu mostra quando clicca a destra su un torrent, e in quale ordine.</value></data>
+  <data name="MenuEditor_Title" xml:space="preserve"><value>Editore di menu contesto</value></data>
+  <data name="MenuEditor_Back" xml:space="preserve"><value>Ritorno alle impostazioni</value></data>
+  <data name="MenuEditor_Reset" xml:space="preserve"><value>Ristrutturazione default</value></data>
+  <data name="MenuEditor_Hint" xml:space="preserve"><value>Trascinare le entrate per riordinarle, o trascinare tra le liste. Clicca su un comando disponibile per aggiungerlo al menu.</value></data>
+  <data name="MenuEditor_Preview" xml:space="preserve"><value>Il menu di contesto torrent</value></data>
+  <data name="MenuEditor_Available" xml:space="preserve"><value>Comandi disponibili</value></data>
+  <data name="MenuEditor_AddSeparator" xml:space="preserve"><value>Aggiungi un separatore</value></data>
+  <data name="MenuEditor_Separator" xml:space="preserve"><value>Separatore</value></data>
+  <data name="MenuEditor_DragHint" xml:space="preserve"><value>Drag per muoversi</value></data>
+  <data name="MenuEditor_RemoveHint" xml:space="preserve"><value>Rimuovere dal menu</value></data>
+  <data name="MenuEditor_DropAdd" xml:space="preserve"><value>Aggiungi al menu</value></data>
+  <data name="MenuEditor_DropRemove" xml:space="preserve"><value>Rimuovere dal menu</value></data>
+  <data name="MenuEditor_MenuEmpty" xml:space="preserve"><value>Il menu è vuoto. aggiungere comandi dalla lista a destra - un menu vuoto cade di nuovo al menu predefinito.</value></data>
+  <data name="MenuEditor_AvailableEmpty" xml:space="preserve"><value>Ogni ordine è già nel menu.</value></data>
+  <data name="Setting_notifications_enabled" xml:space="preserve"><value>Visualizza le notifiche native di Windows</value></data>
+  <data name="Setting_notifications_torrentAdded" xml:space="preserve"><value>Visualizza le notifiche per torrenti aggiuntivi</value></data>
+  <data name="Setting_notifications_enabled_Description" xml:space="preserve"><value>Mostra i download completati e gli errori dei torrent nel centro notifiche di Windows.</value></data>
+  <data name="Setting_notifications_torrentAdded_Description" xml:space="preserve"><value>Anche notifica quando viene aggiunto un torrent. Questo può essere rumoroso quando i torrents vengono aggiunti automaticamente.</value></data>
+  <data name="Notification_DownloadCompleted_Title" xml:space="preserve"><value>Download completato</value></data>
+  <data name="Notification_DownloadCompleted_Message" xml:space="preserve"><value>'{0}' è finito di scaricare.</value></data>
+  <data name="Notification_TorrentError_Title" xml:space="preserve"><value>errore torrent</value></data>
+  <data name="Notification_TorrentError_Message" xml:space="preserve"><value>Un errore è avvenuto per il torrent '{0}'. Verificare lo stato per i dettagli.</value></data>
+  <data name="Notification_TorrentAdded_Title" xml:space="preserve"><value>Torrent aggiunto</value></data>
+  <data name="Notification_TorrentAdded_Message" xml:space="preserve"><value>“{0}” è stato aggiunto.</value></data>
+  <data name="Notification_AddFailed_Title" xml:space="preserve"><value>Il torrente fallito</value></data>
+  <data name="Notification_AddFailed_Message" xml:space="preserve"><value>Impossibile aggiungere il torrent. Motivo: {0}</value></data>
+  <data name="Dialog_AddTorrentLinks_Title" xml:space="preserve"><value>Scarica torrenti da link</value></data>
+  <data name="Dialog_AddTorrentLinks_Label" xml:space="preserve"><value>Aggiungi link torrent</value></data>
+  <data name="Dialog_AddTorrentLinks_Hint" xml:space="preserve"><value>Uno per linea (link HTTP, link magnetici e info-hash sono accettati)</value></data>
+  <data name="Dialog_AddTorrentLinks_Primary" xml:space="preserve"><value>Continua</value></data>
+  <data name="Dialog_AddTorrentLinks_Required" xml:space="preserve"><value>Inserisci almeno un link torrent.</value></data>
+  <data name="Dialog_AddTorrentLinks_Invalid" xml:space="preserve"><value>Line {0} non è un link torrent o info-hash valido.</value></data>
+  <data name="SetupText_Appearance" xml:space="preserve"><value>Apparire</value></data>
+  <data name="Setup_Appearance.Text" xml:space="preserve"><value>Apparire</value></data>
+  <data name="SetupText_Downloads" xml:space="preserve"><value>Scaricamenti</value></data>
+  <data name="Setup_Downloads.Text" xml:space="preserve"><value>Scaricamenti</value></data>
+  <data name="SetupText_Ready" xml:space="preserve"><value>Pronte per andare</value></data>
+  <data name="Setup_Ready.Text" xml:space="preserve"><value>Pronte per andare</value></data>
+  <data name="SetupText_SystemLabel" xml:space="preserve"><value>Il sistema</value></data>
+  <data name="Setup_SystemLabel.Text" xml:space="preserve"><value>Il sistema</value></data>
+  <data name="SetupText_LightLabel" xml:space="preserve"><value>Chiaro</value></data>
+  <data name="Setup_LightLabel.Text" xml:space="preserve"><value>Chiaro</value></data>
+  <data name="SetupText_DarkLabel" xml:space="preserve"><value>Scuro</value></data>
+  <data name="Setup_DarkLabel.Text" xml:space="preserve"><value>Scuro</value></data>
+  <data name="SetupText_PreviewTitle" xml:space="preserve"><value>Fatevi a casa</value></data>
+  <data name="Setup_PreviewTitle.Text" xml:space="preserve"><value>Fatevi a casa</value></data>
+  <data name="SetupText_PreviewHint" xml:space="preserve"><value>Il tema cambia immediatamente.Si può sempre cambiarlo più tardi in Opzioni.</value></data>
+  <data name="Setup_PreviewHint.Text" xml:space="preserve"><value>Il tema cambia immediatamente.Si può sempre cambiarlo più tardi in Opzioni.</value></data>
+  <data name="SetupText_FolderTitle" xml:space="preserve"><value>Una casa per i tuoi file</value></data>
+  <data name="Setup_FolderTitle.Text" xml:space="preserve"><value>Una casa per i tuoi file</value></data>
+  <data name="SetupText_FolderHint" xml:space="preserve"><value>Nuovi torrenti utilizzeranno questa cartella per impostazione predefinita. puoi scegliere un'altra posizione per ogni download.</value></data>
+  <data name="Setup_FolderHint.Text" xml:space="preserve"><value>Nuovi torrenti utilizzeranno questa cartella per impostazione predefinita. puoi scegliere un'altra posizione per ogni download.</value></data>
+  <data name="SetupText_Browse" xml:space="preserve"><value>Scegliamo la cartella...</value></data>
+  <data name="Setup_Browse.Content" xml:space="preserve"><value>Scegliamo la cartella...</value></data>
+  <data name="SetupText_NotifyTitle" xml:space="preserve"><value>Mantenetemi nel loop</value></data>
+  <data name="Setup_NotifyTitle.Text" xml:space="preserve"><value>Mantenetemi nel loop</value></data>
+  <data name="SetupText_NotifyHint" xml:space="preserve"><value>Visualizza le notifiche quando un download finisce o richiede attenzione.</value></data>
+  <data name="Setup_NotifyHint.Text" xml:space="preserve"><value>Visualizza le notifiche quando un download finisce o richiede attenzione.</value></data>
+  <data name="SetupText_StartupTitle" xml:space="preserve"><value>Inizia con Windows</value></data>
+  <data name="Setup_StartupTitle.Text" xml:space="preserve"><value>Inizia con Windows</value></data>
+  <data name="SetupText_StartupHint" xml:space="preserve"><value>Apri WinBitTorrent automaticamente quando ti iscrivi.</value></data>
+  <data name="Setup_StartupHint.Text" xml:space="preserve"><value>Apri WinBitTorrent automaticamente quando ti iscrivi.</value></data>
+  <data name="SetupText_LinksTitle" xml:space="preserve"><value>Torrents aperti in un clic</value></data>
+  <data name="Setup_LinksTitle.Text" xml:space="preserve"><value>Torrents aperti in un clic</value></data>
+  <data name="SetupText_LinksHint" xml:space="preserve"><value>Scegli WinBitTorrent per i file .torrent e i link magnetici nelle applicazioni Windows Default.</value></data>
+  <data name="Setup_LinksHint.Text" xml:space="preserve"><value>Scegli WinBitTorrent per i file .torrent e i link magnetici nelle applicazioni Windows Default.</value></data>
+  <data name="SetupText_DefaultApps" xml:space="preserve"><value>Applicazione Open Default</value></data>
+  <data name="Setup_DefaultApps.Content" xml:space="preserve"><value>Applicazione Open Default</value></data>
+  <data name="SetupText_WindowsHint" xml:space="preserve"><value>Windows continua a controllare le applicazioni startup e default.</value></data>
+  <data name="Setup_WindowsHint.Text" xml:space="preserve"><value>Windows continua a controllare le applicazioni startup e default.</value></data>
+  <data name="SetupText_SummaryTitle" xml:space="preserve"><value>La tua impostazione, a un occhio</value></data>
+  <data name="Setup_SummaryTitle.Text" xml:space="preserve"><value>La tua impostazione, a un occhio</value></data>
+  <data name="SetupText_ReadyHint" xml:space="preserve"><value>Salva le tue scelte e aggiungi il tuo primo torrent.</value></data>
+  <data name="Setup_ReadyHint.Text" xml:space="preserve"><value>Salva le tue scelte e aggiungi il tuo primo torrent.</value></data>
+  <data name="SetupText_FolderPath" xml:space="preserve"><value>Cartella dei download</value></data>
+  <data name="Setup_FolderPath.Header" xml:space="preserve"><value>Cartella dei download</value></data>
+  <data name="SetupText_SystemTheme" xml:space="preserve"><value>Utilizzare il tema di Windows</value></data>
+  <data name="Setup_SystemTheme.AutomationProperties.Name" xml:space="preserve"><value>Utilizzare il tema di Windows</value></data>
+  <data name="SetupText_LightTheme" xml:space="preserve"><value>Utilizzare il tema della luce</value></data>
+  <data name="Setup_LightTheme.AutomationProperties.Name" xml:space="preserve"><value>Utilizzare il tema della luce</value></data>
+  <data name="SetupText_DarkTheme" xml:space="preserve"><value>Utilizzare il tema oscuro</value></data>
+  <data name="Setup_DarkTheme.AutomationProperties.Name" xml:space="preserve"><value>Utilizzare il tema oscuro</value></data>
+  <data name="SetupText_Later" xml:space="preserve"><value>Configura più tardi</value></data>
+  <data name="SetupText_Back" xml:space="preserve"><value>Indietro</value></data>
+  <data name="SetupText_AccessibleTitle" xml:space="preserve"><value>Benvenuti a WinBitTorrent</value></data>
+  <data name="SetupText_TitleAppearance" xml:space="preserve"><value>Scegli un tema</value></data>
+  <data name="SetupText_TitleDownloads" xml:space="preserve"><value>Impostazione dei download</value></data>
+  <data name="SetupText_TitleWindows" xml:space="preserve"><value>Impostazione di integrazione Windows</value></data>
+  <data name="SetupText_TitleReady" xml:space="preserve"><value>Scopri le tue impostazioni</value></data>
+  <data name="SetupText_StepFormat" xml:space="preserve"><value>PER INIZIARE  /  {0} DI 4</value></data>
+  <data name="SetupText_Finish" xml:space="preserve"><value>Inizia il download</value></data>
+  <data name="SetupText_Next" xml:space="preserve"><value>Continua</value></data>
+  <data name="SetupText_Saving" xml:space="preserve"><value>Il risparmio...</value></data>
+  <data name="SetupText_On" xml:space="preserve"><value>Attivo</value></data>
+  <data name="SetupText_Off" xml:space="preserve"><value>Disattivo</value></data>
+  <data name="SetupText_SummaryTheme" xml:space="preserve"><value>Titolo: {0}</value></data>
+  <data name="SetupText_SummaryPath" xml:space="preserve"><value>Numero di download: {0}</value></data>
+  <data name="SetupText_SummaryStartup" xml:space="preserve"><value>Inizia con Windows: {0}</value></data>
+  <data name="SetupText_SummaryNotifications" xml:space="preserve"><value>Numero di segnalazioni: {0}</value></data>
+  <data name="SetupText_BackendUnavailable" xml:space="preserve"><value>Il motore di download non è ancora collegato. aspettare un attimo e provare di nuovo.</value></data>
+  <data name="SetupText_FolderRequired" xml:space="preserve"><value>Selezionare una cartella di download sul passo Download.</value></data>
+  <data name="SetupText_FolderAbsolute" xml:space="preserve"><value>Utilizzare un percorso di cartella completo, come C:\Downloads.</value></data>
+  <data name="SetupText_FolderNotApplied" xml:space="preserve"><value>Il motore di download non poteva applicare questa cartella. selezionare un'altra cartella e provare di nuovo.</value></data>
+  <data name="SetupText_DefaultAppsFailed" xml:space="preserve"><value>Apri Windows Settings → Apps → Applicazioni predefinite per scegliere WinBitTorrent.</value></data>
+  <data name="SetupText_StartupBlocked" xml:space="preserve"><value>Windows ha disattivato la startup per questa app. Attivare in Settings → Apps → Startup, o disattivare questa opzione per continuare.</value></data>
+  <data name="SetupText_StartupPolicy" xml:space="preserve"><value>Startup è controllato dal tuo amministratore e non può essere disattivato.</value></data>
+  <data name="SetupText_Reopen" xml:space="preserve"><value>Il primo setup...</value></data>
+  <data name="Setup_Reopen.Text" xml:space="preserve"><value>Il primo setup...</value></data>
+  <data name="Settings_AppliedRestartLanguage" xml:space="preserve"><value>Impostazioni salvate. Riavvia WinBitTorrent per cambiare lingua.</value></data>
+  <data name="FavoriteFolders_Title" xml:space="preserve"><value>Cartelle preferite</value></data>
+  <data name="FavoriteFolders_Description" xml:space="preserve"><value>Scegli un percorso di salvataggio con un clic quando si aggiunge un torrent.</value></data>
+  <data name="FavoriteFolders_Add" xml:space="preserve"><value>Aggiungi folder</value></data>
+  <data name="FavoriteFolders_Edit" xml:space="preserve"><value>Edit Fornitura</value></data>
+  <data name="FavoriteFolders_Name" xml:space="preserve"><value>Nome di display</value></data>
+  <data name="FavoriteFolders_Star" xml:space="preserve"><value>Aggiungi mappa ai preferiti</value></data>
+  <data name="FavoriteFolders_Remove" xml:space="preserve"><value>Rimuovere la cartella dai preferiti</value></data>
+  <data name="PowerActionMenu.Text" xml:space="preserve"><value>Al termine degli scaricamenti</value></data>
+  <data name="PowerActionNone.Text" xml:space="preserve"><value>Non fare nulla</value></data>
+  <data name="PowerActionSleep.Text" xml:space="preserve"><value>Il sonno</value></data>
+  <data name="PowerActionShutdown.Text" xml:space="preserve"><value>chiudere</value></data>
+  <data name="PowerTargetAll.Text" xml:space="preserve"><value>Dopo tutti i download</value></data>
+  <data name="PowerTargetSelected.Text" xml:space="preserve"><value>Dopo il torrente selezionato</value></data>
+  <data name="PowerAction_SleepFailed" xml:space="preserve"><value>Windows non ha messo il computer a dormire.</value></data>
+  <data name="PowerAction_SleepCountdown" xml:space="preserve"><value>Il computer andrà a dormire in {0} s.</value></data>
+  <data name="PowerAction_ShutdownCountdown" xml:space="preserve"><value>Il computer si chiuderà in {0} s.</value></data>
+  <data name="PowerAction_Title" xml:space="preserve"><value>Al termine degli scaricamenti</value></data>
+  <data name="PowerAction_Now" xml:space="preserve"><value>Adesso</value></data>
+  <data name="TorrentState_MissingFiles" xml:space="preserve"><value>File non trovati</value></data>
+  <data name="MissingLocate.Content" xml:space="preserve"><value>Trova i file...</value></data>
+  <data name="MissingCheck.Content" xml:space="preserve"><value>Verificare di nuovo</value></data>
+  <data name="MissingDownload.Content" xml:space="preserve"><value>Scarica i dati mancanti</value></data>
+  <data name="Files_PriorityNotApplied" xml:space="preserve"><value>Il backend non ha applicato tutte le priorità del file.</value></data>
+  <data name="Details_Expand" xml:space="preserve"><value>Mostra dettagli torrent</value></data>
+  <data name="Details_Resize" xml:space="preserve"><value>Clicca a doppio clic per crollare.</value></data>
+  <data name="TorrentDetailsMenu.Text" xml:space="preserve"><value>Pannello dettagli torrent</value></data>
+  <data name="Setting_stop_seeding_on_completion" xml:space="preserve"><value>Ferma i torrent al termine dello scaricamento</value></data>
+  <data name="Setting_stop_seeding_on_completion_Description" xml:space="preserve"><value>Ferma ogni torrent dopo lo scaricamento dei file selezionati. Puoi avviare la condivisione manualmente.</value></data>
+</root>

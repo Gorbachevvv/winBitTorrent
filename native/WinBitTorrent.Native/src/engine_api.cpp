@@ -495,15 +495,38 @@ namespace winbittorrent
                     if (metric < counters.size()) dht_nodes_ = static_cast<int>(counters[metric]);
                 }
             }
+            // Rechecking a complete torrent also emits torrent_finished_alert.
+            if (auto const* changed = lt::alert_cast<lt::state_changed_alert>(alert);
+                stop_seeding_on_completion_ && changed && changed->prev_state == lt::torrent_status::downloading
+                && changed->state == lt::torrent_status::finished && changed->handle.is_valid())
+            {
+                auto const& handle = changed->handle;
+                auto const status = handle.status();
+                if (status.is_finished && status.total_wanted > 0)
+                {
+                    handle.unset_flags(lt::torrent_flags::auto_managed);
+                    handle.pause();
+                    state(handle).force_start = false;
+                    completed.push_back(handle);
+                    resume_saved_ = false;
+                }
+            }
             if (auto const* finished = lt::alert_cast<lt::torrent_finished_alert>(alert))
             {
-                auto const& extra = state(finished->handle);
-                if (extra.pending_location.empty() && !extra.complete_path.empty() && finished->handle.status().save_path != extra.complete_path)
-                    finished->handle.move_storage(extra.complete_path);
-                auto const hash = primary_hash(finished->handle.info_hashes());
+                auto const& handle = finished->handle;
+                auto const& extra = state(handle);
+                auto const status = handle.status();
+                if (extra.pending_location.empty() && !extra.complete_path.empty() && status.save_path != extra.complete_path)
+                    handle.move_storage(extra.complete_path);
+                auto const hash = primary_hash(handle.info_hashes());
                 if (recheck_completed_ && rechecked_completed_.insert(hash).second)
-                    finished->handle.force_recheck();
-                completed.push_back(finished->handle);
+                {
+                    if (status.flags & lt::torrent_flags::paused)
+                        check_without_download(handle);
+                    else
+                        handle.force_recheck();
+                }
+                completed.push_back(handle);
                 resume_saved_ = false;
             }
             if (auto const* checked = lt::alert_cast<lt::torrent_checked_alert>(alert))
@@ -521,9 +544,20 @@ namespace winbittorrent
             }
             if (auto const* metadata = lt::alert_cast<lt::metadata_received_alert>(alert))
             {
+                if (state(metadata->handle).first_last) set_first_last(metadata->handle, true);
                 persist_torrent_file(metadata->handle);
                 completed.push_back(metadata->handle);
                 resume_saved_ = false;
+            }
+            if (auto const* priority = lt::alert_cast<lt::file_prio_alert>(alert))
+            {
+                if (priority->handle.is_valid())
+                {
+                    if (state(priority->handle).first_last) set_first_last(priority->handle, true);
+                    completed.push_back(priority->handle);
+                    storage_changed_ = true;
+                    resume_saved_ = false;
+                }
             }
             if (auto const* moved = lt::alert_cast<lt::storage_moved_alert>(alert))
             {
@@ -922,8 +956,8 @@ namespace winbittorrent
         {
             auto const priority = static_cast<int>(value);
             if (priority <= 0) return 0;
-            if (priority <= 1) return 1;
-            if (priority <= 4) return 6;
+            if (priority <= static_cast<int>(lt::default_priority)) return 1;
+            if (priority < static_cast<int>(lt::top_priority)) return 6;
             return 7;
         }
 
@@ -953,7 +987,7 @@ namespace winbittorrent
                 auto const priority = offset < priorities.size() ? priorities[offset] : lt::default_priority;
                 result.push_back({ { "index", static_cast<int>(index) }, { "name", info->files().file_path(index) },
                     { "size", size }, { "progress", size > 0 ? double(done) / size : 1 },
-                    { "priority", api_priority(priority) }, { "is_seed", status.is_seeding },
+                    { "priority", api_priority(priority) }, { "is_seed", status.is_seeding }, { "is_padding", info->files().pad_file_at(index) },
                     { "availability", status.distributed_copies } });
             }
             return result;
@@ -1029,9 +1063,10 @@ namespace winbittorrent
             auto const download_path = text(payload, "downloadPath");
             params.save_path = boolean(payload, "useDownloadPath") && !download_path.empty() ? download_path : complete_path;
             params.flags |= lt::torrent_flags::duplicate_is_error;
-            if (boolean(payload, "startTorrent", true)) params.flags &= ~lt::torrent_flags::paused;
+            auto const start = boolean(payload, "startTorrent", true);
+            if (start) params.flags &= ~lt::torrent_flags::paused;
             else params.flags |= lt::torrent_flags::paused;
-            if (queueing_enabled_) params.flags |= lt::torrent_flags::auto_managed;
+            if (start && queueing_enabled_) params.flags |= lt::torrent_flags::auto_managed;
             else params.flags &= ~lt::torrent_flags::auto_managed;
             if (boolean(payload, "sequentialDownload")) params.flags |= lt::torrent_flags::sequential_download;
             if (!pex_enabled_) params.flags |= lt::torrent_flags::disable_pex;
@@ -1039,6 +1074,34 @@ namespace winbittorrent
             if (preallocate_all_) params.storage_mode = lt::storage_mode_allocate;
             params.max_connections = max_connections_per_torrent_;
             params.max_uploads = max_uploads_per_torrent_;
+            if (auto const* priorities = payload.if_contains("filePriorities"); priorities && priorities->is_object())
+            {
+                auto const hashes = params.ti ? params.ti->info_hashes() : params.info_hashes;
+                auto const v1 = v1_hash(hashes);
+                auto const v2 = v2_hash(hashes);
+                auto const expected = strings(payload, "filePriorityInfoHashes");
+                auto const matches = [&](std::string hash)
+                {
+                    // The desktop normalizes hexadecimal hashes to uppercase; libtorrent emits lowercase.
+                    std::transform(hash.begin(), hash.end(), hash.begin(), [](char ch)
+                    {
+                        return ch >= 'A' && ch <= 'F' ? static_cast<char>(ch - 'A' + 'a') : ch;
+                    });
+                    return !hash.empty() && (hash == v1 || hash == v2);
+                };
+                if (std::none_of(expected.begin(), expected.end(), matches))
+                    throw std::runtime_error("Torrent metadata changed after the file priorities were selected.");
+                for (auto const& item : priorities->as_object())
+                {
+                    auto const index = std::stoi(std::string(item.key()));
+                    if (index < 0 || index >= 1'000'000
+                        || (params.ti && (index >= params.ti->num_files() || params.ti->files().pad_file_at(lt::file_index_t{ index }))))
+                        throw std::runtime_error("Invalid file index in initial priorities.");
+                    if (static_cast<std::size_t>(index) >= params.file_priorities.size())
+                        params.file_priorities.resize(static_cast<std::size_t>(index) + 1, lt::default_priority);
+                    params.file_priorities[static_cast<std::size_t>(index)] = native_priority(static_cast<int>(item.value().as_int64()));
+                }
+            }
         }
 
         void add(json::object const& payload)
@@ -1113,9 +1176,23 @@ namespace winbittorrent
         {
             auto const info = handle.torrent_file();
             if (!info || info->num_pieces() == 0) return;
-            handle.piece_priority(lt::piece_index_t{ 0 }, enabled ? lt::top_priority : lt::default_priority);
-            if (info->num_pieces() > 1)
-                handle.piece_priority(lt::piece_index_t{ info->num_pieces() - 1 }, enabled ? lt::top_priority : lt::default_priority);
+            auto const priorities = handle.get_file_priorities();
+            auto const& files = info->files();
+            auto const last_piece = lt::piece_index_t{ info->num_pieces() - 1 };
+            auto first = lt::dont_download;
+            auto last = lt::dont_download;
+            for (auto index : files.file_range())
+            {
+                if (files.pad_file_at(index) || files.file_size(index) == 0) continue;
+                auto const priority = priorities[static_cast<std::size_t>(static_cast<int>(index))];
+                if (files.map_file(index, 0, 1).piece == lt::piece_index_t{ 0 })
+                    first = std::max(first, priority);
+                if (files.map_file(index, files.file_size(index) - 1, 1).piece == last_piece)
+                    last = std::max(last, priority);
+            }
+            handle.piece_priority(lt::piece_index_t{ 0 }, enabled && first != lt::dont_download ? lt::top_priority : first);
+            if (last_piece != lt::piece_index_t{ 0 })
+                handle.piece_priority(last_piece, enabled && last != lt::dont_download ? lt::top_priority : last);
         }
 
         void check_without_download(lt::torrent_handle const& handle)
@@ -1142,6 +1219,7 @@ namespace winbittorrent
                         state(handle).missing_files = false;
                         handle.force_recheck();
                     }
+                    if (queueing_enabled_) handle.set_flags(lt::torrent_flags::auto_managed);
                     handle.resume(); state(handle).force_start = false; break;
                 case 1: handle.pause(); stopped.push_back(handle); break;
                 case 2:
@@ -1279,14 +1357,20 @@ namespace winbittorrent
 
         static void set_file_priority(lt::torrent_handle const& handle, json::object const& parameters)
         {
-            auto values = handle.get_file_priorities();
+            auto const info = handle.torrent_file();
+            if (!info) throw std::runtime_error("Torrent metadata is not available yet.");
             auto const priority = native_priority(static_cast<int>(integer(parameters, "priority", 1)));
+            std::vector<lt::file_index_t> indices;
             for (auto const& item : split(text(parameters, "id")))
             {
                 auto const index = std::stoi(item);
-                if (index >= 0 && static_cast<std::size_t>(index) < values.size()) values[static_cast<std::size_t>(index)] = priority;
+                if (index < 0 || index >= info->num_files() || info->files().pad_file_at(lt::file_index_t{ index }))
+                    throw std::runtime_error("Invalid torrent file index.");
+                indices.emplace_back(index);
             }
-            handle.prioritize_files(values);
+            // libtorrent queues individual edits while the previous disk job is still pending.
+            // Replacing a vector read before that job finishes would discard those edits.
+            for (auto index : indices) handle.file_priority(index, priority);
         }
 
         static void add_trackers(lt::torrent_handle const& handle, std::string const& urls)
@@ -1332,7 +1416,10 @@ namespace winbittorrent
             if (error) throw std::runtime_error("Unable to parse torrent: " + error.message());
             json::array file_values;
             for (lt::file_index_t index{ 0 }; index < info.num_files(); ++index)
+            {
+                if (info.files().pad_file_at(index)) continue;
                 file_values.push_back({ { "index", static_cast<int>(index) }, { "name", info.files().file_path(index) }, { "size", info.files().file_size(index) } });
+            }
             return { { "name", info.name() }, { "hash", primary_hash(info.info_hashes()) },
                 { "infohash_v1", v1_hash(info.info_hashes()) }, { "infohash_v2", v2_hash(info.info_hashes()) },
                 { "size", info.total_size() }, { "piece_size", info.piece_length() }, { "pieces", info.num_pieces() },
@@ -1345,7 +1432,10 @@ namespace winbittorrent
             if (!info) throw std::runtime_error("Torrent metadata is not available yet.");
             json::array file_values;
             for (lt::file_index_t index{ 0 }; index < info->num_files(); ++index)
+            {
+                if (info->files().pad_file_at(index)) continue;
                 file_values.push_back({ { "index", static_cast<int>(index) }, { "name", info->files().file_path(index) }, { "size", info->files().file_size(index) } });
+            }
             return { { "name", info->name() }, { "hash", primary_hash(info->info_hashes()) },
                 { "infohash_v1", v1_hash(info->info_hashes()) }, { "infohash_v2", v2_hash(info->info_hashes()) },
                 { "size", info->total_size() }, { "piece_size", info->piece_length() }, { "pieces", info->num_pieces() },
@@ -1390,6 +1480,7 @@ namespace winbittorrent
                         extra.download_path = text(item, "downloadPath");
                         extra.complete_path = text(item, "savePath");
                         extra.first_last = boolean(item, "firstLast");
+                        if (extra.first_last) set_first_last(handle, true);
                         extra.force_start = boolean(item, "forceStart");
                         extra.automatic_tmm = boolean(item, "automaticTmm");
                         extra.ratio_limit = number(item, "ratioLimit", -1);
@@ -1511,6 +1602,7 @@ namespace winbittorrent
             alternative_limits_ = boolean(values, "use_alt_speed_limits", alternative_limits_);
             preallocate_all_ = boolean(values, "preallocate_all");
             recheck_completed_ = boolean(values, "recheck_completed_torrents");
+            stop_seeding_on_completion_ = boolean(values, "stop_seeding_on_completion");
             max_connections_per_torrent_ = static_cast<int>(integer(values, "max_connec_per_torrent", -1));
             max_uploads_per_torrent_ = static_cast<int>(integer(values, "max_uploads_per_torrent", -1));
             apply_global_limits();
@@ -1520,7 +1612,10 @@ namespace winbittorrent
             {
                 if (pex_enabled_) handle.unset_flags(lt::torrent_flags::disable_pex);
                 else handle.set_flags(lt::torrent_flags::disable_pex);
-                if (queueing_enabled_ && !state(handle).force_start && !state(handle).missing_files) handle.set_flags(lt::torrent_flags::auto_managed);
+                auto const flags = handle.flags();
+                if (queueing_enabled_ && !state(handle).force_start && !state(handle).missing_files
+                    && (!(flags & lt::torrent_flags::paused) || (flags & lt::torrent_flags::auto_managed)))
+                    handle.set_flags(lt::torrent_flags::auto_managed);
                 else handle.unset_flags(lt::torrent_flags::auto_managed);
                 handle.set_max_connections(max_connections_per_torrent_);
                 handle.set_max_uploads(max_uploads_per_torrent_);
@@ -1582,6 +1677,7 @@ namespace winbittorrent
         std::int64_t alternative_upload_limit_ = 0;
         bool resume_saved_ = false;
         bool queueing_enabled_ = false;
+        bool stop_seeding_on_completion_ = false;
         bool auto_tmm_enabled_ = false;
         bool pex_enabled_ = true;
         bool preallocate_all_ = false;

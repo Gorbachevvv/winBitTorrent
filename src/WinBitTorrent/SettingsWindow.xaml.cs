@@ -51,6 +51,7 @@ public sealed partial class SettingsWindow : Window
         new("Downloads", "create_subfolder_enabled", "Create subfolder for torrents with multiple files", SettingKind.Boolean),
         new("Downloads", "auto_tmm_enabled", "Automatic torrent management", SettingKind.Boolean),
         new("Downloads", "preallocate_all", "Pre-allocate disk space", SettingKind.Boolean),
+        new("Downloads", "stop_seeding_on_completion", "Stop torrents when their downloads complete", SettingKind.Boolean),
         new("Connection", "bittorrent_protocol", "Peer connection protocol", SettingKind.PeerProtocol, Group: "Protocol"),
         new("Connection", "listen_port", "Incoming connections port", SettingKind.Number, Group: "Protocol", Minimum: 0, Maximum: 65535),
         new("Connection", "random_port", "Choose an available port automatically on startup", SettingKind.Boolean, Group: "Protocol"),
@@ -207,7 +208,8 @@ public sealed partial class SettingsWindow : Window
 
         var localManaged = _main.SelectedProfile?.Kind == ProfileKind.LocalLibtorrent;
         var connected = _main.Api is not null;
-        var sectionSpecs = Specs.Where(spec => spec.Section == _section).ToArray();
+        var sectionSpecs = Specs.Where(spec => spec.Section == _section
+            && (localManaged || spec.Key != "stop_seeding_on_completion")).ToArray();
 
         if (!connected && sectionSpecs.Any(static spec => !spec.Local))
             SettingsPanel.Children.Add(new InfoBar
@@ -544,6 +546,7 @@ public sealed partial class SettingsWindow : Window
         var description = spec.Key switch
         {
             "random_port" => Localizer.Get("Setting_random_port_Description", "Overrides the fixed port with automatic selection at every backend start."),
+            "stop_seeding_on_completion" => Localizer.Get("Setting_stop_seeding_on_completion_Description", "Stops each torrent after its selected files finish downloading. You can start seeding manually."),
             "proxy_password" => Localizer.Get("Setting_proxy_password_Description", "The backend stores this password without encryption."),
             "proxy_peer_connections" => Localizer.Get("Setting_proxy_peer_connections_Description", "Enable this to prevent direct peer connections when BitTorrent proxying is active."),
             "i2p_mixed_mode" => Localizer.Get("Setting_i2p_mixed_mode_Description", "Mixed mode can connect to regular IP peers and therefore does not provide I2P anonymity."),
@@ -675,7 +678,23 @@ public sealed partial class SettingsWindow : Window
             },
             SettingKind.Password => new PasswordBox { Password = value?.ToString() ?? string.Empty },
             SettingKind.Multiline => new TextBox { Text = value?.ToString() ?? string.Empty, AcceptsReturn = true, TextWrapping = TextWrapping.Wrap, MinHeight = 110 },
-            SettingKind.Language => ChoiceBox(label, value, [("", "Choice_System", "System default"), ("en-US", "Choice_English", "English"), ("ru-RU", "Choice_Russian", "Русский"), ("be-BY", "Choice_Belarusian", "Беларуская")]),
+            SettingKind.Language => ChoiceBox(label, value,
+            [
+                ("", "Choice_System", "System default"),
+                ("en-US", null, "English"),
+                ("be-BY", null, "Беларуская"),
+                ("de-DE", null, "Deutsch"),
+                ("es-ES", null, "Español"),
+                ("fr-FR", null, "Français"),
+                ("it-IT", null, "Italiano"),
+                ("ja-JP", null, "日本語"),
+                ("ko-KR", null, "한국어"),
+                ("pl-PL", null, "Polski"),
+                ("pt-BR", null, "Português (Brasil)"),
+                ("ru-RU", null, "Русский"),
+                ("tr-TR", null, "Türkçe"),
+                ("zh-CN", null, "简体中文")
+            ]),
             SettingKind.Theme => CreateThemeEditor(label, value),
             SettingKind.ProxyType => ChoiceBox(label, value, [("None", "Choice_None", "None"), ("HTTP", "Choice_HttpProxy", "HTTP"), ("SOCKS4", "Choice_Socks4", "SOCKS4"), ("SOCKS5", "Choice_Socks5", "SOCKS5")]),
             SettingKind.PeerProtocol => ChoiceBox(label, value, [(0, "Choice_ProtocolBoth", "TCP and µTP"), (1, "Choice_ProtocolTcp", "TCP only"), (2, "Choice_ProtocolUtp", "µTP only")]),
@@ -703,11 +722,16 @@ public sealed partial class SettingsWindow : Window
         return combo;
     }
 
-    private static ComboBox ChoiceBox(string header, object? value, IReadOnlyList<(object Value, string ResourceKey, string Fallback)> choices)
+    private static ComboBox ChoiceBox(string header, object? value, IReadOnlyList<(object Value, string? ResourceKey, string Fallback)> choices)
     {
         var combo = new ComboBox { HorizontalAlignment = HorizontalAlignment.Stretch, HorizontalContentAlignment = HorizontalAlignment.Stretch };
+        AutomationProperties.SetName(combo, header);
         foreach (var choice in choices)
-            combo.Items.Add(new ComboBoxItem { Content = Localizer.Get(choice.ResourceKey, choice.Fallback), Tag = choice.Value });
+            combo.Items.Add(new ComboBoxItem
+            {
+                Content = choice.ResourceKey is null ? choice.Fallback : Localizer.Get(choice.ResourceKey, choice.Fallback),
+                Tag = choice.Value
+            });
         combo.SelectedIndex = choices.Select(static choice => choice.Value).ToList().FindIndex(choice => ValuesEqual(choice, value));
         if (combo.SelectedIndex < 0)
             combo.SelectedIndex = 0;

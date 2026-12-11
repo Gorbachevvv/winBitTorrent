@@ -9,7 +9,6 @@ namespace WinBitTorrent.ViewModels;
 public sealed class TorrentFileTreeNode : INotifyPropertyChanged
 {
     private static readonly int[] PriorityValues = [0, 1, 6, 7];
-    private TorrentFileTreeNode? _parent;
     private bool _isExpanded;
 
     private TorrentFileTreeNode(string name, string fullPath, TorrentFile? file)
@@ -98,40 +97,11 @@ public sealed class TorrentFileTreeNode : INotifyPropertyChanged
             ? [File]
             : Children.SelectMany(static child => child.DescendantFiles()).ToList();
 
-    public void SetPriority(int priority)
-    {
-        if (File is not null)
-            File.Priority = priority;
-        else
-            foreach (var child in Children)
-                child.SetPriority(priority);
-
-        RaiseFileStateChanged();
-    }
-
-    public void SetSelection(bool selected)
-    {
-        if (File is not null)
-        {
-            if (!selected)
-                File.Priority = 0;
-            else if (File.Priority == 0)
-                File.Priority = 1;
-        }
-        else
-        {
-            foreach (var child in Children)
-                child.SetSelection(selected);
-        }
-
-        RaiseFileStateChanged();
-    }
-
     public void RefreshDisplayedValues()
     {
         foreach (var child in Children)
             child.RefreshDisplayedValues();
-        RaiseFileStateChanged(propagateToParent: false);
+        RaiseFileStateChanged();
     }
 
     internal static TorrentFileTreeNode Folder(string name, string fullPath)
@@ -142,11 +112,10 @@ public sealed class TorrentFileTreeNode : INotifyPropertyChanged
 
     internal void AddChild(TorrentFileTreeNode child)
     {
-        child._parent = this;
         Children.Add(child);
     }
 
-    private void RaiseFileStateChanged(bool propagateToParent = true)
+    private void RaiseFileStateChanged()
     {
         OnPropertyChanged(nameof(PriorityIndex));
         OnPropertyChanged(nameof(IsChecked));
@@ -156,8 +125,6 @@ public sealed class TorrentFileTreeNode : INotifyPropertyChanged
         OnPropertyChanged(nameof(RemainingText));
         OnPropertyChanged(nameof(Availability));
         OnPropertyChanged(nameof(AvailabilityText));
-        if (propagateToParent)
-            _parent?.RaiseFileStateChanged();
     }
 
     public event PropertyChangedEventHandler? PropertyChanged;
@@ -180,6 +147,7 @@ public static class TorrentFileTreeBuilder
         var normalizedName = string.IsNullOrWhiteSpace(torrentName) ? null : torrentName.Trim();
         var normalizedFilter = filter?.Trim();
         var source = files
+            .Where(static file => !file.IsPadding)
             .Where(file => string.IsNullOrWhiteSpace(normalizedFilter)
                 || file.Name.Contains(normalizedFilter, StringComparison.CurrentCultureIgnoreCase)
                 || (normalizedName?.Contains(normalizedFilter, StringComparison.CurrentCultureIgnoreCase) ?? false))

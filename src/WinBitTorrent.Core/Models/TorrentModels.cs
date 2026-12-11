@@ -606,6 +606,9 @@ public sealed class TorrentFile
     [JsonPropertyName("is_seed")]
     public bool IsSeed { get; set; }
 
+    [JsonPropertyName("is_padding")]
+    public bool IsPadding { get; set; }
+
     [JsonPropertyName("availability")]
     public double Availability { get; set; }
 }
@@ -624,7 +627,9 @@ public sealed record TorrentAddRequest(
     bool AutomaticTorrentManagement = false,
     bool SkipChecking = false,
     int? UploadLimit = null,
-    int? DownloadLimit = null);
+    int? DownloadLimit = null,
+    IReadOnlyDictionary<int, int>? FilePriorities = null,
+    IReadOnlyCollection<string>? FilePriorityInfoHashes = null);
 
 public enum TorrentCommand
 {

@@ -50,11 +50,11 @@ public sealed class SettingsWindowTests
             Assert.NotNull(connection);
             connection!.Click();
 
-            Retry.While(
-                () => settingsWindow!.FindAllDescendants().Select(SafeName),
-                names => !names.Any(name => name.Contains("Proxy server", StringComparison.OrdinalIgnoreCase)
-                    || name.Contains("Прокси-сервер", StringComparison.OrdinalIgnoreCase)),
-                TimeSpan.FromSeconds(10));
+            var proxyGroup = Retry.WhileNull(
+                () => FindContaining(settingsWindow!, "Proxy server")
+                    ?? FindContaining(settingsWindow!, "Прокси-сервер"),
+                TimeSpan.FromSeconds(10)).Result;
+            Assert.NotNull(proxyGroup);
 
             var speed = Retry.WhileNull(
                 () => FindByAnyName(settingsWindow!, "Speed", "Скорость"),

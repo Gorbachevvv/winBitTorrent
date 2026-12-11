@@ -36,6 +36,8 @@ public sealed partial class MainWindow : Window
     {
         ViewModel = viewModel;
         InitializeComponent();
+        TorrentDetailsMenuItem.IsChecked = !TransferList.IsDetailsCollapsed;
+        TransferList.DetailsVisibilityChanged += (_, _) => TorrentDetailsMenuItem.IsChecked = !TransferList.IsDetailsCollapsed;
 #if STORE_BUILD
         foreach (var tab in WorkspaceTabs.TabItems.OfType<TabViewItem>().Where(tab => tab.Tag?.ToString() is "2" or "3").ToArray())
             WorkspaceTabs.TabItems.Remove(tab);
@@ -365,6 +367,9 @@ public sealed partial class MainWindow : Window
         => await TorrentActions.ConfirmDeleteSelectedAsync(RootGrid.XamlRoot, ViewModel);
 
     private async void AlternativeSpeed_Click(object sender, RoutedEventArgs e) => await ViewModel.ToggleAlternativeSpeedLimitsAsync();
+
+    private void TorrentDetailsMenu_Click(object sender, RoutedEventArgs e)
+        => TransferList.SetDetailsCollapsed(!TorrentDetailsMenuItem.IsChecked);
 
     private void NavigateMenu_Click(object sender, RoutedEventArgs e)
     {

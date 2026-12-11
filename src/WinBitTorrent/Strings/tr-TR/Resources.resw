@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="FileMenu.Title" xml:space="preserve"><value>Dosya</value></data>
+  <data name="EditMenu.Title" xml:space="preserve"><value>Düzen</value></data>
+  <data name="ViewMenu.Title" xml:space="preserve"><value>Görünüm</value></data>
+  <data name="ToolsMenu.Title" xml:space="preserve"><value>Araçlar</value></data>
+  <data name="HelpMenu.Title" xml:space="preserve"><value>Yardım</value></data>
+  <data name="AddTorrentFile.Text" xml:space="preserve"><value>Torrent dosyası ekle…</value></data>
+  <data name="AddTorrentLink.Text" xml:space="preserve"><value>Torrent bağlantısı ekle…</value></data>
+  <data name="CreateTorrent.Text" xml:space="preserve"><value>Torrent oluştur…</value></data>
+  <data name="Exit.Text" xml:space="preserve"><value>Çıkış</value></data>
+  <data name="Start.Text" xml:space="preserve"><value>Başlat</value></data>
+  <data name="Stop.Text" xml:space="preserve"><value>Durdur</value></data>
+  <data name="Delete.Text" xml:space="preserve"><value>Sil…</value></data>
+  <data name="ForceRecheck.Text" xml:space="preserve"><value>Yeniden denetlemeye zorla</value></data>
+  <data name="Reannounce.Text" xml:space="preserve"><value>Yeniden duyur</value></data>
+  <data name="ServerProfiles.Text" xml:space="preserve"><value>Server profilleri...</value></data>
+  <data name="Options.Text" xml:space="preserve"><value>Seçenekler…</value></data>
+  <data name="FilterTorrents.PlaceholderText" xml:space="preserve"><value>Ada göre ara</value></data>
+  <data name="TransfersTab.Header" xml:space="preserve"><value>Aktarımlar</value></data>
+  <data name="RssTab.Header" xml:space="preserve"><value>RSS Okuyucu</value></data>
+  <data name="SearchTab.Header" xml:space="preserve"><value>Ara</value></data>
+  <data name="LogTab.Header" xml:space="preserve"><value>Çalışma Günlüğü</value></data>
+  <data name="StatusFilter.Header" xml:space="preserve"><value>Durum</value></data>
+  <data name="CategoriesFilter.Header" xml:space="preserve"><value>Kategoriler</value></data>
+  <data name="TagsFilter.Header" xml:space="preserve"><value>Etiketler</value></data>
+  <data name="TrackersFilter.Header" xml:space="preserve"><value>İzleyiciler</value></data>
+  <data name="Sidebar_Filters" xml:space="preserve"><value>Filtreler</value></data>
+  <data name="Sidebar_Collapse" xml:space="preserve"><value>Filtre çöküşü</value></data>
+  <data name="Sidebar_Expand" xml:space="preserve"><value>Filtre genişletme</value></data>
+  <data name="Sidebar_Resize" xml:space="preserve"><value>Çıkmak için çekiş. çarpmak için çift tıklayın.</value></data>
+  <data name="AlternativeSpeedLimits.Text" xml:space="preserve"><value>Alternatif hız sınırları</value></data>
+  <data name="TransfersMenu.Text" xml:space="preserve"><value>Aktarımlar</value></data>
+  <data name="RssMenu.Text" xml:space="preserve"><value>RSS Okuyucu</value></data>
+  <data name="SearchMenu.Text" xml:space="preserve"><value>Ara</value></data>
+  <data name="LogMenu.Text" xml:space="preserve"><value>Çalışma Günlüğü</value></data>
+  <data name="CookiesMenu.Text" xml:space="preserve"><value>Cookies için</value></data>
+  <data name="StatisticsMenu.Text" xml:space="preserve"><value>İstatistikleri</value></data>
+  <data name="DocumentationMenu.Text" xml:space="preserve"><value>WinBitTorrent belgeleri</value></data>
+  <data name="AboutMenu.Text" xml:space="preserve"><value>Hakkında</value></data>
+  <data name="Dialog_AboutDescription" xml:space="preserve"><value>WinUI 3 ve libtorrent 2.0.13 kullanan yerel BitTorrent istemcisi</value></data>
+  <data name="Dialog_AboutConnectedBackend" xml:space="preserve"><value>Bağlantılı arka plan: {0}</value></data>
+  <data name="Dialog_AboutRepository" xml:space="preserve"><value>GitHub kayıt defteri</value></data>
+  <data name="Dialog_AboutHomepage" xml:space="preserve"><value>Ana sayfa</value></data>
+  <data name="Dialog_AboutLicense" xml:space="preserve"><value>WinBitTorrent, GPL-3.0-or-later ile lisanslanmıştır. Üçüncü taraf bildirimleri ve yerel kaynak koduna ilişkin bilgiler uygulamaya dahildir.</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="CheckUpdatesMenu.Text" xml:space="preserve"><value>Güncellemeleri denetle…</value></data>
+  <data name="Update_DialogTitle" xml:space="preserve"><value>Güncelleme var</value></data>
+  <data name="Update_AvailableHeadline" xml:space="preserve"><value>WinBitTorrent {0} mevcuttur.</value></data>
+  <data name="Update_CurrentVersionLine" xml:space="preserve"><value>{0} versiyonu var.</value></data>
+  <data name="Update_WhatsNew" xml:space="preserve"><value>Ne yeni</value></data>
+  <data name="Update_UpdateNow" xml:space="preserve"><value>Güncelleştirme Şimdi</value></data>
+  <data name="Update_Later" xml:space="preserve"><value>Daha sonra</value></data>
+  <data name="Update_CheckOnStartup" xml:space="preserve"><value>Programı başlatırken güncelleştirmeleri kontrol edin</value></data>
+  <data name="Update_Downloading" xml:space="preserve"><value>Güncelleme indiriliyor…</value></data>
+  <data name="Update_DownloadingPercent" xml:space="preserve"><value>Güncelleme indiriliyor… {0:P0}</value></data>
+  <data name="Update_UpToDateTitle" xml:space="preserve"><value>Sen günümüze kadar</value></data>
+  <data name="Update_UpToDateMessage" xml:space="preserve"><value>WinBitTorrent {0} en son versiyonu.</value></data>
+  <data name="Update_CheckFailed" xml:space="preserve"><value>Güncellemeleri şu anda kontrol edemezsiniz lütfen daha sonra tekrar deneyin.</value></data>
+  <data name="Update_FailedTitle" xml:space="preserve"><value>Güncelleştirme Başarısız</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>Güncelleştirme indirilemez.</value></data>
+  <data name="Update_LaunchFailed" xml:space="preserve"><value>Yükleme başlatılamazdı.</value></data>
+  <data name="ToolbarAddTorrent.Label" xml:space="preserve"><value>Torrent ekle</value></data>
+  <data name="ToolbarAddLink.Label" xml:space="preserve"><value>link ekleyin</value></data>
+  <data name="ToolbarStart.Label" xml:space="preserve"><value>Başlat</value></data>
+  <data name="ToolbarStop.Label" xml:space="preserve"><value>Durdur</value></data>
+  <data name="ToolbarDelete.Label" xml:space="preserve"><value>Sil</value></data>
+  <data name="ToolbarQueueUp.Label" xml:space="preserve"><value>yukarı hareket</value></data>
+  <data name="ToolbarQueueDown.Label" xml:space="preserve"><value>aşağı hareket</value></data>
+  <data name="ToolbarAlternativeLimits.Label" xml:space="preserve"><value>Alternatif hız sınırları</value></data>
+  <data name="ToolbarAddTorrent.ToolTipService.ToolTip" xml:space="preserve"><value>Bir .torrent dosyası ekleyin</value></data>
+  <data name="ToolbarAddLink.ToolTipService.ToolTip" xml:space="preserve"><value>Bir magnet bağlantısı veya URL ekleyin</value></data>
+  <data name="ToolbarStart.ToolTipService.ToolTip" xml:space="preserve"><value>Seçilen torrentleri başlatın</value></data>
+  <data name="ToolbarStop.ToolTipService.ToolTip" xml:space="preserve"><value>Seçilen torrentleri durdurun</value></data>
+  <data name="ToolbarDelete.ToolTipService.ToolTip" xml:space="preserve"><value>Seçilen torrentleri silin</value></data>
+  <data name="ToolbarQueueUp.ToolTipService.ToolTip" xml:space="preserve"><value>Download Queue'da hareket edin</value></data>
+  <data name="ToolbarQueueDown.ToolTipService.ToolTip" xml:space="preserve"><value>Download Queue'da aşağı kaydırın</value></data>
+  <data name="ToolbarAlternativeLimits.ToolTipService.ToolTip" xml:space="preserve"><value>Alternatif Hız Sınırları</value></data>
+  <data name="RetryButton.Content" xml:space="preserve"><value>geri dönüş</value></data>
+  <data name="TorrentDropText.Text" xml:space="preserve"><value>.torrent dosyalarını buradan atın</value></data>
+  <data name="NewCategory.Text" xml:space="preserve"><value>Yeni kategoriler...</value></data>
+  <data name="EditCategory.Text" xml:space="preserve"><value>Edit kategorisi...</value></data>
+  <data name="DeleteCategory.Text" xml:space="preserve"><value>Kategorileri Kaldır</value></data>
+  <data name="CreateTags.Text" xml:space="preserve"><value>Etiket oluşturmak...</value></data>
+  <data name="DeleteTag.Text" xml:space="preserve"><value>Etiket kaldırma</value></data>
+  <data name="ForceStart.Text" xml:space="preserve"><value>Başlatmaya zorla</value></data>
+  <data name="QueueMenu.Text" xml:space="preserve"><value>Kuyruk</value></data>
+  <data name="MoveTop.Text" xml:space="preserve"><value>Yukarıya doğru hareket</value></data>
+  <data name="MoveUp.Text" xml:space="preserve"><value>yukarı hareket</value></data>
+  <data name="MoveDown.Text" xml:space="preserve"><value>aşağı hareket</value></data>
+  <data name="MoveBottom.Text" xml:space="preserve"><value>Aşağıya doğru hareket</value></data>
+  <data name="SequentialDownload.Text" xml:space="preserve"><value>Sektörel sırada indirme</value></data>
+  <data name="FirstLastPriority.Text" xml:space="preserve"><value>İlk ve son parçaları ilk indirin</value></data>
+  <data name="SuperSeeding.Text" xml:space="preserve"><value>Süper gönderim modu</value></data>
+  <data name="CategoryMenu.Text" xml:space="preserve"><value>Kategori</value></data>
+  <data name="AddTags.Text" xml:space="preserve"><value>Etiket ekleme...</value></data>
+  <data name="RemoveTags.Text" xml:space="preserve"><value>Etiketlerin kaldırılması...</value></data>
+  <data name="LimitRate.Text" xml:space="preserve"><value>Sınırlama Hattı</value></data>
+  <data name="TransferLimits.Text" xml:space="preserve"><value>Download ve upload limitleri...</value></data>
+  <data name="ShareLimits.Text" xml:space="preserve"><value>Paylaşım oranı ve gönderim süresi…</value></data>
+  <data name="RenameTorrent.Text" xml:space="preserve"><value>Rönesans...</value></data>
+  <data name="SetLocation.Text" xml:space="preserve"><value>Yerleştirme...</value></data>
+  <data name="TrackersWebSeeds.Text" xml:space="preserve"><value>İzleyiciler ve web kaynakları</value></data>
+  <data name="AddTrackers.Text" xml:space="preserve"><value>Tracker ekleyin...</value></data>
+  <data name="AddWebSeeds.Text" xml:space="preserve"><value>Web kaynağı ekle…</value></data>
+  <data name="ExportTorrent.Text" xml:space="preserve"><value>İhracat .Torrent</value></data>
+  <data name="OpenDestination.Text" xml:space="preserve"><value>Hedef klasörü aç</value></data>
+  <data name="PreviewAvailableFile.Text" xml:space="preserve"><value>Önceki İçerikİlk Mevcut Dosya</value></data>
+  <data name="TagsMenu.Text" xml:space="preserve"><value>Etiketler</value></data>
+  <data name="CopyMenu.Text" xml:space="preserve"><value>kopyası</value></data>
+  <data name="CopyName.Text" xml:space="preserve"><value>Ad</value></data>
+  <data name="CopyHashV1.Text" xml:space="preserve"><value>Etiket Arşivi Hash V1</value></data>
+  <data name="CopyHashV2.Text" xml:space="preserve"><value>Etiket Arşivi: hash v2</value></data>
+  <data name="CopyMagnet.Text" xml:space="preserve"><value>Magnet Bağlantısı</value></data>
+  <data name="ColumnQueue.Header" xml:space="preserve"><value>#</value></data>
+  <data name="ColumnName.Header" xml:space="preserve"><value>Ad</value></data>
+  <data name="ColumnSize.Header" xml:space="preserve"><value>Boyut</value></data>
+  <data name="ColumnTotalSize.Header" xml:space="preserve"><value>Toplam boyut</value></data>
+  <data name="ColumnProgress.Header" xml:space="preserve"><value>İlerleme</value></data>
+  <data name="ColumnStatus.Header" xml:space="preserve"><value>Durum</value></data>
+  <data name="ColumnSeeds.Header" xml:space="preserve"><value>Göndericiler</value></data>
+  <data name="ColumnPeers.Header" xml:space="preserve"><value>Eşler</value></data>
+  <data name="ColumnDownSpeed.Header" xml:space="preserve"><value>İndirme hızı</value></data>
+  <data name="ColumnUpSpeed.Header" xml:space="preserve"><value>Gönderme hızı</value></data>
+  <data name="ColumnEta.Header" xml:space="preserve"><value>ETA</value></data>
+  <data name="ColumnRatio.Header" xml:space="preserve"><value>Oran</value></data>
+  <data name="ColumnPopularity.Header" xml:space="preserve"><value>Popülerlik</value></data>
+  <data name="ColumnCategory.Header" xml:space="preserve"><value>Kategori</value></data>
+  <data name="ColumnTags.Header" xml:space="preserve"><value>Etiketler</value></data>
+  <data name="ColumnAddedOn.Header" xml:space="preserve"><value>Eklenme tarihi</value></data>
+  <data name="ColumnCompletedOn.Header" xml:space="preserve"><value>Tamamlanma tarihi</value></data>
+  <data name="ColumnTracker.Header" xml:space="preserve"><value>İzleyici</value></data>
+  <data name="ColumnDownLimit.Header" xml:space="preserve"><value>Düşük sınır</value></data>
+  <data name="ColumnUpLimit.Header" xml:space="preserve"><value>Yukarı sınırı</value></data>
+  <data name="ColumnDownloaded.Header" xml:space="preserve"><value>İndirilmiş</value></data>
+  <data name="ColumnUploaded.Header" xml:space="preserve"><value>Yüklenmiş</value></data>
+  <data name="ColumnDownloadedSession.Header" xml:space="preserve"><value>indirilen oturum</value></data>
+  <data name="ColumnUploadedSession.Header" xml:space="preserve"><value>Yüklenmiş oturum</value></data>
+  <data name="ColumnAmountLeft.Header" xml:space="preserve"><value>Kalan miktarı</value></data>
+  <data name="ColumnTimeActive.Header" xml:space="preserve"><value>Aktif Zaman</value></data>
+  <data name="ColumnSavePath.Header" xml:space="preserve"><value>Kayıt yolu</value></data>
+  <data name="ColumnCompleted.Header" xml:space="preserve"><value>Tamamlandı</value></data>
+  <data name="ColumnRatioLimit.Header" xml:space="preserve"><value>Ratio Sınırı</value></data>
+  <data name="ColumnSeenComplete.Header" xml:space="preserve"><value>Son Görüntüleme Tamamlandı</value></data>
+  <data name="ColumnLastActivity.Header" xml:space="preserve"><value>Son aktivite</value></data>
+  <data name="ColumnAvailability.Header" xml:space="preserve"><value>Mevcutlık</value></data>
+  <data name="ColumnDownloadPath.Header" xml:space="preserve"><value>Download Yolu</value></data>
+  <data name="ColumnInfoHashV1.Header" xml:space="preserve"><value>Etiket Arşivi Hash V1</value></data>
+  <data name="ColumnInfoHashV2.Header" xml:space="preserve"><value>Etiket Arşivi: hash v2</value></data>
+  <data name="ColumnReannounce.Header" xml:space="preserve"><value>Yeniden duyur</value></data>
+  <data name="ColumnPrivate.Header" xml:space="preserve"><value>Özel</value></data>
+  <data name="ColumnCreatedOn.Header" xml:space="preserve"><value>Yaratılmış</value></data>
+  <data name="TorrentState_Error" xml:space="preserve"><value>hatası</value></data>
+  <data name="TorrentState_Seeding" xml:space="preserve"><value>Gönderiliyor</value></data>
+  <data name="TorrentState_Completed" xml:space="preserve"><value>Tamamlandı</value></data>
+  <data name="TorrentState_QueuedUpload" xml:space="preserve"><value>Gönderim sırada</value></data>
+  <data name="TorrentState_StalledUpload" xml:space="preserve"><value>Gönderim takıldı</value></data>
+  <data name="TorrentState_Checking" xml:space="preserve"><value>kontrolü</value></data>
+  <data name="TorrentState_Downloading" xml:space="preserve"><value>İndiriliyor</value></data>
+  <data name="TorrentState_Stopped" xml:space="preserve"><value>Durduruldu</value></data>
+  <data name="TorrentState_QueuedDownload" xml:space="preserve"><value>İndirme sırada</value></data>
+  <data name="TorrentState_StalledDownload" xml:space="preserve"><value>İndirme takıldı</value></data>
+  <data name="TorrentState_Allocating" xml:space="preserve"><value>Yükümlülük</value></data>
+  <data name="TorrentState_Moving" xml:space="preserve"><value>hareket etmek</value></data>
+  <data name="TorrentState_CheckingResumeData" xml:space="preserve"><value>Gelişmiş veri kontrolü</value></data>
+  <data name="TorrentState_Unknown" xml:space="preserve"><value>Bilinmeyen</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>Tümü</value></data>
+  <data name="Filter_Downloading" xml:space="preserve"><value>İndiriliyor</value></data>
+  <data name="Filter_Seeding" xml:space="preserve"><value>Gönderiliyor</value></data>
+  <data name="Filter_Completed" xml:space="preserve"><value>Tamamlandı</value></data>
+  <data name="Filter_Stopped" xml:space="preserve"><value>Durduruldu</value></data>
+  <data name="Filter_Active" xml:space="preserve"><value>Aktif</value></data>
+  <data name="Filter_Inactive" xml:space="preserve"><value>Aktif olmayan</value></data>
+  <data name="Filter_Stalled" xml:space="preserve"><value>Takıldı</value></data>
+  <data name="Filter_Errored" xml:space="preserve"><value>Yanlış</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Evet</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Hayır</value></data>
+  <data name="SettingsWindow.Title" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="SettingsBehavior.Content" xml:space="preserve"><value>Davranış</value></data>
+  <data name="SettingsDownloads.Content" xml:space="preserve"><value>İndirmeler</value></data>
+  <data name="SettingsConnection.Content" xml:space="preserve"><value>Bağlantı</value></data>
+  <data name="SettingsSpeed.Content" xml:space="preserve"><value>Hız</value></data>
+  <data name="SettingsBitTorrent.Content" xml:space="preserve"><value>BitTorrent için</value></data>
+  <data name="SettingsSearch.Content" xml:space="preserve"><value>Ara</value></data>
+  <data name="SettingsRss.Content" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsWebUi.Content" xml:space="preserve"><value>Web UI</value></data>
+  <data name="SettingsAdvanced.Content" xml:space="preserve"><value>Gelişmiş</value></data>
+  <data name="CommonCancel.Content" xml:space="preserve"><value>İptal</value></data>
+  <data name="CommonApply.Content" xml:space="preserve"><value>Uygula</value></data>
+  <data name="SettingsSection_Behavior" xml:space="preserve"><value>Davranış</value></data>
+  <data name="SettingsSection_Downloads" xml:space="preserve"><value>İndirmeler</value></data>
+  <data name="SettingsSection_Connection" xml:space="preserve"><value>Bağlantı</value></data>
+  <data name="SettingsSection_Speed" xml:space="preserve"><value>Hız</value></data>
+  <data name="SettingsSection_BitTorrent" xml:space="preserve"><value>BitTorrent için</value></data>
+  <data name="SettingsSection_Search" xml:space="preserve"><value>Ara</value></data>
+  <data name="SettingsSection_RSS" xml:space="preserve"><value>RSS</value></data>
+  <data name="SettingsSection_WebUI" xml:space="preserve"><value>Web UI</value></data>
+  <data name="SettingsSection_Advanced" xml:space="preserve"><value>Gelişmiş</value></data>
+  <data name="Settings_ManagedTooltip" xml:space="preserve"><value>WinBitTorrent tarafından yönetilir ve sadece loopback aracılığıyla mevcuttur.</value></data>
+  <data name="Settings_ManagedTitle" xml:space="preserve"><value>Yerel Profil Yönetimi</value></data>
+  <data name="Settings_ManagedMessage" xml:space="preserve"><value>Web UI adresi, liman ve doğrulama WinBitTorrent tarafından kontrol edilir.</value></data>
+  <data name="Settings_Applied" xml:space="preserve"><value>Settings uygulandı.</value></data>
+  <data name="Choice_System" xml:space="preserve"><value>Sistem varsayılanı</value></data>
+  <data name="Choice_English" xml:space="preserve"><value>İngilizce</value></data>
+  <data name="Choice_Russian" xml:space="preserve"><value>Rusça</value></data>
+  <data name="Choice_Belarusian" xml:space="preserve"><value>Beyaz Rusya</value></data>
+  <data name="Choice_SystemTheme" xml:space="preserve"><value>Sistem ayarları kullanın</value></data>
+  <data name="Choice_Light" xml:space="preserve"><value>Açık</value></data>
+  <data name="Choice_Dark" xml:space="preserve"><value>Koyu</value></data>
+  <data name="Choice_None" xml:space="preserve"><value>Hiç</value></data>
+  <data name="Choice_HttpProxy" xml:space="preserve"><value>HTTP</value></data>
+  <data name="Choice_Socks4" xml:space="preserve"><value>SOKS4</value></data>
+  <data name="Choice_Socks5" xml:space="preserve"><value>SOKS5</value></data>
+  <data name="Choice_EncryptionPrefer" xml:space="preserve"><value>Şifrelemeyi tercih ederim</value></data>
+  <data name="Choice_EncryptionForce" xml:space="preserve"><value>Şifreleme gerektirir</value></data>
+  <data name="Choice_EncryptionDisable" xml:space="preserve"><value>Şifreleme Değil</value></data>
+  <data name="Choice_ResumeLegacy" xml:space="preserve"><value>Fastresume dosyaları</value></data>
+  <data name="Choice_ResumeSqlite" xml:space="preserve"><value>SQLite veritabanı</value></data>
+  <data name="Setting_ui_language" xml:space="preserve"><value>Dil</value></data>
+  <data name="Setting_ui_theme" xml:space="preserve"><value>Uygulama teması</value></data>
+  <data name="Setting_ui_confirmDelete" xml:space="preserve"><value>Torrent Deletion Hakkında</value></data>
+  <data name="Setting_updates_checkOnStartup" xml:space="preserve"><value>Programı başlatırken güncelleştirmeleri kontrol edin</value></data>
+  <data name="Setting_ui_compactDensity" xml:space="preserve"><value>Kompakt arayüz yoğunluğu kullanın</value></data>
+  <data name="Setting_save_path" xml:space="preserve"><value>Default kurtarma yolu</value></data>
+  <data name="Setting_temp_path_enabled" xml:space="preserve"><value>Tamamlanmamış torrentleri ayrı bir klasörde tutun</value></data>
+  <data name="Setting_temp_path" xml:space="preserve"><value>Tamamlanmamış torrent yolu</value></data>
+  <data name="Setting_create_subfolder_enabled" xml:space="preserve"><value>Birden fazla dosya ile torrentler için bir alt klasör oluşturun</value></data>
+  <data name="Setting_auto_tmm_enabled" xml:space="preserve"><value>otomatik torrent yönetimi</value></data>
+  <data name="Setting_preallocate_all" xml:space="preserve"><value>Önceden dağıtılan disk alanı</value></data>
+  <data name="Setting_listen_port" xml:space="preserve"><value>Giriş bağlantı limanı</value></data>
+  <data name="Setting_upnp" xml:space="preserve"><value>UPnP/NAT-PMP port yönlendirmesi</value></data>
+  <data name="Setting_random_port" xml:space="preserve"><value>Başlangıçta otomatik olarak kullanılabilir bir liman seçin</value></data>
+  <data name="Setting_proxy_type" xml:space="preserve"><value>Proxy türü</value></data>
+  <data name="Setting_proxy_ip" xml:space="preserve"><value>Proxy ev sahibi</value></data>
+  <data name="Setting_proxy_port" xml:space="preserve"><value>Proxy portları</value></data>
+  <data name="Setting_dl_limit" xml:space="preserve"><value>Küresel indirme sınırı (KiB/s, 0 = sınırsız)</value></data>
+  <data name="Setting_up_limit" xml:space="preserve"><value>Genel gönderme sınırı (KiB/sn, 0 = sınırsız)</value></data>
+  <data name="Setting_alt_dl_limit" xml:space="preserve"><value>Alternatif indirme sınırı (KiB/s)</value></data>
+  <data name="Setting_alt_up_limit" xml:space="preserve"><value>Alternatif yükleme sınırı (KiB/s)</value></data>
+  <data name="Setting_scheduler_enabled" xml:space="preserve"><value>Alternatif Fiyat Sınırları</value></data>
+  <data name="Setting_dht" xml:space="preserve"><value>DHT yapabilir</value></data>
+  <data name="Setting_pex" xml:space="preserve"><value>Eş değişimini (PeX) etkinleştir</value></data>
+  <data name="Setting_lsd" xml:space="preserve"><value>Yerel eş keşfini etkinleştir</value></data>
+  <data name="Setting_encryption" xml:space="preserve"><value>Şifreleme Modu</value></data>
+  <data name="Setting_queueing_enabled" xml:space="preserve"><value>Torrent kuyruğu</value></data>
+  <data name="Setting_max_active_downloads" xml:space="preserve"><value>Maksimum aktif indirme</value></data>
+  <data name="Setting_max_active_uploads" xml:space="preserve"><value>Maksimum Aktif Yükleme</value></data>
+  <data name="Setting_search_enabled" xml:space="preserve"><value>Arama motoru etkinleştirme</value></data>
+  <data name="Setting_python_executable_path" xml:space="preserve"><value>Python uygulanabilir</value></data>
+  <data name="Setting_rss_processing_enabled" xml:space="preserve"><value>RSS feed'leri yakalamak için izin</value></data>
+  <data name="Setting_rss_refresh_interval" xml:space="preserve"><value>Beslenme süresi aralığı (dakika)</value></data>
+  <data name="Setting_rss_max_articles_per_feed" xml:space="preserve"><value>Maksimum Ürünler Yiyecek</value></data>
+  <data name="Setting_rss_auto_downloading_enabled" xml:space="preserve"><value>RSS otomatik indirme sağlar</value></data>
+  <data name="Setting_web_ui_address" xml:space="preserve"><value>IP Adresi</value></data>
+  <data name="Setting_web_ui_port" xml:space="preserve"><value>liman</value></data>
+  <data name="Setting_web_ui_username" xml:space="preserve"><value>Kullanıcı adı</value></data>
+  <data name="Setting_web_ui_upnp" xml:space="preserve"><value>UPnP / NAT-PMP kullanın</value></data>
+  <data name="Setting_web_ui_csrf_protection_enabled" xml:space="preserve"><value>CSRF koruması sağlar</value></data>
+  <data name="Setting_resume_data_storage_type" xml:space="preserve"><value>Resume Data Depolama Tipi</value></data>
+  <data name="Setting_memory_working_set_limit" xml:space="preserve"><value>Fiziksel Hafıza Kullanım Sınırı (MiB)</value></data>
+  <data name="Setting_disk_cache" xml:space="preserve"><value>Disk önbelleği (MiB, -1 = otomatik)</value></data>
+  <data name="Setting_async_io_threads" xml:space="preserve"><value>Asinkron I/O Çizgiler</value></data>
+  <data name="Setting_recheck_completed_torrents" xml:space="preserve"><value>Reecheck torrentleri tamamlandı</value></data>
+  <data name="Setting_anonymous_mode" xml:space="preserve"><value>Anonim mod etkinleştirme</value></data>
+  <data name="DetailsGeneral.Header" xml:space="preserve"><value>Genel</value></data>
+  <data name="DetailsTrackers.Header" xml:space="preserve"><value>İzleyiciler</value></data>
+  <data name="DetailsPeers.Header" xml:space="preserve"><value>Eşler</value></data>
+  <data name="DetailsHttpSources.Header" xml:space="preserve"><value>HTTP Kaynakları</value></data>
+  <data name="DetailsContent.Header" xml:space="preserve"><value>Dosyalar</value></data>
+  <data name="DetailsSpeed.Header" xml:space="preserve"><value>Hız</value></data>
+  <data name="DetailsGeneralSelector.Text" xml:space="preserve"><value>Genel</value></data>
+  <data name="DetailsTrackersSelector.Text" xml:space="preserve"><value>İzleyiciler</value></data>
+  <data name="DetailsPeersSelector.Text" xml:space="preserve"><value>Eşler</value></data>
+  <data name="DetailsHttpSourcesSelector.Text" xml:space="preserve"><value>HTTP Kaynakları</value></data>
+  <data name="DetailsFilesSelector.Text" xml:space="preserve"><value>Dosyalar</value></data>
+  <data name="DetailsSpeedSelector.Text" xml:space="preserve"><value>Hız</value></data>
+  <data name="SpeedGraphTitle.Text" xml:space="preserve"><value>transfer hızı</value></data>
+  <data name="SpeedGraphWindow.Text" xml:space="preserve"><value>Son 3 dakikalık tarih</value></data>
+  <data name="SpeedGraphDownload.Text" xml:space="preserve"><value>İndir</value></data>
+  <data name="SpeedGraphUpload.Text" xml:space="preserve"><value>Gönderme</value></data>
+  <data name="SpeedGraphPeak.Text" xml:space="preserve"><value>Peak</value></data>
+  <data name="SpeedGraphAverage.Text" xml:space="preserve"><value>ortalama</value></data>
+  <data name="SpeedGraph_ThreeMinutesAgo" xml:space="preserve"><value>3 dakika</value></data>
+  <data name="SpeedGraph_TwoMinutesAgo" xml:space="preserve"><value>- 2 dakika</value></data>
+  <data name="SpeedGraph_OneMinuteAgo" xml:space="preserve"><value>1 dakika</value></data>
+  <data name="SpeedGraph_Now" xml:space="preserve"><value>Şimdi</value></data>
+  <data name="SpeedGraphRangeOneMinute.Content" xml:space="preserve"><value>Son Dakika</value></data>
+  <data name="SpeedGraphRangeThreeMinutes.Content" xml:space="preserve"><value>Son 3 dakika</value></data>
+  <data name="SpeedGraphRangeFiveMinutes.Content" xml:space="preserve"><value>Son 5 dakika</value></data>
+  <data name="SpeedGraphRangeFifteenMinutes.Content" xml:space="preserve"><value>Son 15 dakika</value></data>
+  <data name="SpeedGraph_SecondsAgoFormat" xml:space="preserve"><value>{0} sn</value></data>
+  <data name="SpeedGraph_MinutesAgoFormat" xml:space="preserve"><value>{0} dk</value></data>
+  <data name="DetailsProgress.Text" xml:space="preserve"><value>İlerleme</value></data>
+  <data name="DetailsAvailability.Text" xml:space="preserve"><value>Mevcutlık</value></data>
+  <data name="DetailsMapComplete.Text" xml:space="preserve"><value>Tamamen</value></data>
+  <data name="DetailsMapDownloading.Text" xml:space="preserve"><value>İndiriliyor</value></data>
+  <data name="DetailsMapMissing.Text" xml:space="preserve"><value>Kayıp</value></data>
+  <data name="DetailsMapUnavailable.Text" xml:space="preserve"><value>Uygunsuz</value></data>
+  <data name="DetailsMapPartial.Text" xml:space="preserve"><value>Bir kopyadan az</value></data>
+  <data name="DetailsMapAvailable.Text" xml:space="preserve"><value>Bir veya daha fazla kopya</value></data>
+  <data name="DetailsEmptyTitle.Text" xml:space="preserve"><value>bir torrent seçin</value></data>
+  <data name="DetailsEmptyDescription.Text" xml:space="preserve"><value>Detaylarını görmek için listeden bir torrent seçin</value></data>
+  <data name="DetailsTimeActive.Text" xml:space="preserve"><value>Aktif Zaman</value></data>
+  <data name="DetailsEta.Text" xml:space="preserve"><value>ETA</value></data>
+  <data name="DetailsDownloaded.Text" xml:space="preserve"><value>İndirilmiş</value></data>
+  <data name="DetailsUploaded.Text" xml:space="preserve"><value>Yüklenmiş</value></data>
+  <data name="DetailsDownSpeed.Text" xml:space="preserve"><value>İndirme hızı</value></data>
+  <data name="DetailsUpSpeed.Text" xml:space="preserve"><value>Gönderme hızı</value></data>
+  <data name="DetailsRatio.Text" xml:space="preserve"><value>Oran</value></data>
+  <data name="DetailsSavePath.Text" xml:space="preserve"><value>Kayıt yolu</value></data>
+  <data name="DetailsInfoHash.Text" xml:space="preserve"><value>Etiket Arşivi Hash V1</value></data>
+  <data name="DetailsComment.Text" xml:space="preserve"><value>Yorum</value></data>
+  <data name="RemoveSelectedTrackers.Text" xml:space="preserve"><value>Seçilen takipçileri kaldırın</value></data>
+  <data name="BanSelectedPeers.Text" xml:space="preserve"><value>Seçili eşleri engelle</value></data>
+  <data name="RemoveSelectedWebSeeds.Text" xml:space="preserve"><value>Seçili web kaynaklarını kaldır</value></data>
+  <data name="DetailHeaderUrl.Text" xml:space="preserve"><value>URL için</value></data>
+  <data name="DetailHeaderStatus.Text" xml:space="preserve"><value>Durum</value></data>
+  <data name="DetailHeaderSeeds.Text" xml:space="preserve"><value>Göndericiler</value></data>
+  <data name="DetailHeaderPeers.Text" xml:space="preserve"><value>Eşler</value></data>
+  <data name="DetailHeaderMessage.Text" xml:space="preserve"><value>Mesajı</value></data>
+  <data name="DetailHeaderIpPort.Text" xml:space="preserve"><value>IP / Port</value></data>
+  <data name="DetailHeaderCountry.Text" xml:space="preserve"><value>Ülke</value></data>
+  <data name="DetailHeaderClient.Text" xml:space="preserve"><value>Müşteri</value></data>
+  <data name="DetailHeaderFlags.Text" xml:space="preserve"><value>bayraklar</value></data>
+  <data name="DetailHeaderName.Text" xml:space="preserve"><value>Ad</value></data>
+  <data name="DetailHeaderSize.Text" xml:space="preserve"><value>Boyut</value></data>
+  <data name="DetailHeaderPriority.Text" xml:space="preserve"><value>Öncelik</value></data>
+  <data name="FilePrioritySkip.Text" xml:space="preserve"><value>İndirme</value></data>
+  <data name="FilePriorityNormal.Text" xml:space="preserve"><value>Normal öncelik</value></data>
+  <data name="FilePriorityHigh.Text" xml:space="preserve"><value>Yüksek öncelik</value></data>
+  <data name="FilePriorityMaximum.Text" xml:space="preserve"><value>Maksimum öncelik</value></data>
+  <data name="Connection_Starting" xml:space="preserve"><value>Başlangıç...</value></data>
+  <data name="Connection_StartingBackend" xml:space="preserve"><value>Başlangıç Sonuçları...</value></data>
+  <data name="Connection_Connecting" xml:space="preserve"><value>Bağlantı...</value></data>
+  <data name="Connection_Authenticating" xml:space="preserve"><value>Doğrulama...</value></data>
+  <data name="Connection_Connected" xml:space="preserve"><value>Bağlantı</value></data>
+  <data name="Connection_Reconnecting" xml:space="preserve"><value>Yeniden bağlantı...</value></data>
+  <data name="Connection_Failed" xml:space="preserve"><value>Bağlantı Başarısız</value></data>
+  <data name="Connection_Stopping" xml:space="preserve"><value>Durdurma...</value></data>
+  <data name="Connection_Disconnected" xml:space="preserve"><value>Bağlantısız</value></data>
+  <data name="Status_Dht" xml:space="preserve"><value>DHT</value></data>
+  <data name="Search_Ready" xml:space="preserve"><value>Hazır</value></data>
+  <data name="Search_Starting" xml:space="preserve"><value>Arama başlangıcı...</value></data>
+  <data name="Search_Running" xml:space="preserve"><value>koşu</value></data>
+  <data name="Search_Stopped" xml:space="preserve"><value>Durduruldu</value></data>
+  <data name="Search_Results" xml:space="preserve"><value>sonuçları</value></data>
+  <data name="AddTorrentWindow.Title" xml:space="preserve"><value>Torrent ekle</value></data>
+  <data name="AddTorrentTitle.Text" xml:space="preserve"><value>Torrent ekle</value></data>
+  <data name="AddTorrentSources.Header" xml:space="preserve"><value>Torrent bağlantıları, manyetik bağlantılar veya yerel .torrent dosyaları</value></data>
+  <data name="AddTorrentSources.PlaceholderText" xml:space="preserve"><value>1 kaynağı bir çizgide</value></data>
+  <data name="CommonBrowse.Content" xml:space="preserve"><value>Gözat…</value></data>
+  <data name="AddTorrentPreview.Content" xml:space="preserve"><value>Önceki Metadata</value></data>
+  <data name="AddTorrentSavePath.Header" xml:space="preserve"><value>Kayıt yolu</value></data>
+  <data name="AddTorrentCategory.Header" xml:space="preserve"><value>Kategori</value></data>
+  <data name="AddTorrentTags.Header" xml:space="preserve"><value>Etiketler</value></data>
+  <data name="AddTorrentTags.PlaceholderText" xml:space="preserve"><value>Tag1 ve Tag2</value></data>
+  <data name="AddTorrentStart.Content" xml:space="preserve"><value>ekledikten sonra başlar</value></data>
+  <data name="AddTorrentAutoTmm.Content" xml:space="preserve"><value>otomatik torrent yönetimi</value></data>
+  <data name="AddTorrentSequential.Content" xml:space="preserve"><value>Sektörel sırada indirme</value></data>
+  <data name="AddTorrentFirstLast.Content" xml:space="preserve"><value>İlk ve son parçaları ilk indirin</value></data>
+  <data name="AddTorrentSkipCheck.Content" xml:space="preserve"><value>Sürücüsüz hash check</value></data>
+  <data name="AddTorrentDownLimit.Header" xml:space="preserve"><value>İndirme Sınırı (KiB/s)</value></data>
+  <data name="AddTorrentUpLimit.Header" xml:space="preserve"><value>Yükleme Sınırı (KiB/s)</value></data>
+  <data name="AddTorrentMetadataHint.Text" xml:space="preserve"><value>İçeriğini incelemek için bir magnet, URL veya torrent dosyasını görüntüleyin.</value></data>
+  <data name="CommonSelectAll.Content" xml:space="preserve"><value>Tümünü seç</value></data>
+  <data name="CommonSelectNone.Content" xml:space="preserve"><value>Tüm seçimleri kaldır</value></data>
+  <data name="AddTorrentRawMetadata.Header" xml:space="preserve"><value>Yakıt Metadata</value></data>
+  <data name="AddTorrentManagementMode.Text" xml:space="preserve"><value>Torrent Yönetimi Modu</value></data>
+  <data name="AddTorrentManagementManual.Content" xml:space="preserve"><value>Manuel</value></data>
+  <data name="AddTorrentManagementAutomatic.Content" xml:space="preserve"><value>otomatik</value></data>
+  <data name="AddTorrentSavePathLabel.Text" xml:space="preserve"><value>Kayıt yolu</value></data>
+  <data name="AddTorrentUseTempPath.Content" xml:space="preserve"><value>Tamamlanmamış torrent için başka bir yol kullanın</value></data>
+  <data name="AddTorrent_SavePathRequired" xml:space="preserve"><value>Bir kurtarma yolu seçin.</value></data>
+  <data name="AddTorrent_DownloadPathRequired" xml:space="preserve"><value>Tamamlanmamış torrent verileri için bir yol seçin.</value></data>
+  <data name="AddTorrentSettingsTitle.Text" xml:space="preserve"><value>torrent ayarları</value></data>
+  <data name="AddTorrentCategoryLabel.Text" xml:space="preserve"><value>Kategori için :</value></data>
+  <data name="AddTorrentTagsLabel.Text" xml:space="preserve"><value>Tags için :</value></data>
+  <data name="AddTorrentStopConditionLabel.Text" xml:space="preserve"><value>Durum durdurma :</value></data>
+  <data name="AddTorrentStopConditionNone.Content" xml:space="preserve"><value>Hiç</value></data>
+  <data name="AddTorrentContentLayoutLabel.Text" xml:space="preserve"><value>İçerik Layout :</value></data>
+  <data name="AddTorrentContentLayoutOriginal.Content" xml:space="preserve"><value>Orijinal</value></data>
+  <data name="AddTorrentInfoTitle.Text" xml:space="preserve"><value>Torrent Bilgileri</value></data>
+  <data name="AddTorrentInfoName.Text" xml:space="preserve"><value>Adı :</value></data>
+  <data name="AddTorrentInfoSize.Text" xml:space="preserve"><value>boyutları :</value></data>
+  <data name="AddTorrentInfoDate.Text" xml:space="preserve"><value>Tarih :</value></data>
+  <data name="AddTorrentInfoHashV1.Text" xml:space="preserve"><value>Info-hash v1 için:</value></data>
+  <data name="AddTorrentInfoHashV2.Text" xml:space="preserve"><value>Info-hash v2 için:</value></data>
+  <data name="AddTorrentInfoComment.Text" xml:space="preserve"><value>Yorum için :</value></data>
+  <data name="AddTorrentSourcesPanel.Header" xml:space="preserve"><value>Torrent Kaynakları</value></data>
+  <data name="AddTorrentDestinationTitle.Text" xml:space="preserve"><value>kurtarma</value></data>
+  <data name="AddTorrentDestinationDescription.Text" xml:space="preserve"><value>Torrent nasıl ve nerede kurtarılacağını seçin.</value></data>
+  <data name="AddTorrentOrganizationTitle.Text" xml:space="preserve"><value>Organizasyon</value></data>
+  <data name="AddTorrentStartLabel.Text" xml:space="preserve"><value>ekledikten sonra başlar</value></data>
+  <data name="AddTorrentStartDescription.Text" xml:space="preserve"><value>Seçilen dosyaları hemen indirin.</value></data>
+  <data name="AddTorrentAdvancedTitle.Text" xml:space="preserve"><value>Gelişmiş seçenekler</value></data>
+  <data name="AddTorrentAdvancedDescription.Text" xml:space="preserve"><value>Geçici yol, transfer siparişi, kontrol ve hız sınırları.</value></data>
+  <data name="AddTorrentUseTempPathLabel.Text" xml:space="preserve"><value>Tamamlanmamış veriler için ayrı yol</value></data>
+  <data name="AddTorrentSequentialLabel.Text" xml:space="preserve"><value>Sektörel sırada indirme</value></data>
+  <data name="AddTorrentFirstLastLabel.Text" xml:space="preserve"><value>İlk ve son parçaları ilk indirin</value></data>
+  <data name="AddTorrentSkipCheckLabel.Text" xml:space="preserve"><value>Sürücüsüz hash check</value></data>
+  <data name="AddTorrentInfoDescription.Text" xml:space="preserve"><value>Yaratma tarihi, hash ve yorum.</value></data>
+  <data name="AddTorrentSourcesDescription.Text" xml:space="preserve"><value>Orijinal bağlantıyı düzenleyin veya başka bir .torrent dosyasını ekleyin.</value></data>
+  <data name="AddTorrentSourcesTitle.Text" xml:space="preserve"><value>Torrent Kaynakları</value></data>
+  <data name="AddTorrentChangePath.Content" xml:space="preserve"><value>Değişim</value></data>
+  <data name="AddTorrentManagementGroupTitle.Text" xml:space="preserve"><value>Yönetim ve Konumu</value></data>
+  <data name="AddTorrentManagementGroupDescription.Text" xml:space="preserve"><value>Tamamlanmamış veriler için yönetim modu ve yolu</value></data>
+  <data name="AddTorrentDownloadGroupTitle.Text" xml:space="preserve"><value>kontrol ve indirme</value></data>
+  <data name="AddTorrentDownloadGroupDescription.Text" xml:space="preserve"><value>Hash kontrolü, seanslı indirme ve parça öncelik</value></data>
+  <data name="AddTorrentLimitsGroupTitle.Text" xml:space="preserve"><value>Hız sınırları</value></data>
+  <data name="AddTorrentLimitsGroupDescription.Text" xml:space="preserve"><value>Download &amp; upload sınırları</value></data>
+  <data name="AddTorrentOtherGroupTitle.Text" xml:space="preserve"><value>Diğerleri</value></data>
+  <data name="AddTorrentOtherGroupDescription.Text" xml:space="preserve"><value>Orijinal bağlantılar ve ek torrent dosyaları</value></data>
+  <data name="AddTorrent_MetadataNotLoaded" xml:space="preserve"><value>Metadata yüklememiş</value></data>
+  <data name="AddTorrentFilesTitle.Text" xml:space="preserve"><value>Dosyalar</value></data>
+  <data name="AddTorrent_MetadataReady" xml:space="preserve"><value>Metadata yüklendi. indirmek için dosyaları seçin.</value></data>
+  <data name="AddTorrentBrowseFile.Content" xml:space="preserve"><value>Torrent’e ekleyin...</value></data>
+  <data name="AddTorrentFilesFilter.PlaceholderText" xml:space="preserve"><value>Filtre dosyaları...</value></data>
+  <data name="AddTorrentFileNameHeader.Text" xml:space="preserve"><value>Ad</value></data>
+  <data name="AddTorrentFileSizeHeader.Text" xml:space="preserve"><value>Toplam boyut</value></data>
+  <data name="AddTorrentFilePriorityHeader.Text" xml:space="preserve"><value>Öncelik</value></data>
+  <data name="AddTorrentPriorityDoNotDownload.Content" xml:space="preserve"><value>İndirme</value></data>
+  <data name="AddTorrentPriorityNormal.Content" xml:space="preserve"><value>Normal</value></data>
+  <data name="AddTorrentPriorityHigh.Content" xml:space="preserve"><value>Yüksek</value></data>
+  <data name="AddTorrentPriorityMaximum.Content" xml:space="preserve"><value>Maksimum</value></data>
+  <data name="CommonNotAvailable" xml:space="preserve"><value>N / A</value></data>
+  <data name="CommonAdd.Content" xml:space="preserve"><value>Ekle</value></data>
+  <data name="SearchPattern.PlaceholderText" xml:space="preserve"><value>Arama Modeli</value></data>
+  <data name="SearchCategoryAll.Content" xml:space="preserve"><value>Tüm Kategoriler</value></data>
+  <data name="SearchCategoryMovies.Content" xml:space="preserve"><value>Filmler</value></data>
+  <data name="SearchCategoryTv.Content" xml:space="preserve"><value>TV gösterileri</value></data>
+  <data name="SearchCategoryMusic.Content" xml:space="preserve"><value>Müzik</value></data>
+  <data name="SearchCategoryGames.Content" xml:space="preserve"><value>Oyunlar</value></data>
+  <data name="SearchCategorySoftware.Content" xml:space="preserve"><value>Yazılımı</value></data>
+  <data name="SearchAllPlugins.PlaceholderText" xml:space="preserve"><value>Tüm Plugins</value></data>
+  <data name="SearchButton.Content" xml:space="preserve"><value>Ara</value></data>
+  <data name="SearchStop.Content" xml:space="preserve"><value>Durdur</value></data>
+  <data name="SearchDownload.Content" xml:space="preserve"><value>İndir</value></data>
+  <data name="SearchPlugins.Content" xml:space="preserve"><value>Arama Plugins...</value></data>
+  <data name="SearchColumnLeechers.Header" xml:space="preserve"><value>okuyucu</value></data>
+  <data name="SearchColumnEngine.Header" xml:space="preserve"><value>motoru</value></data>
+  <data name="RssNewFeed.Label" xml:space="preserve"><value>Yeni Yiyecek</value></data>
+  <data name="RssNewFolder.Label" xml:space="preserve"><value>Yeni folder</value></data>
+  <data name="RssRefresh.Label" xml:space="preserve"><value>Yenile</value></data>
+  <data name="RssRemove.Label" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="RssRules.Label" xml:space="preserve"><value>RSS Kuralları</value></data>
+  <data name="RssFeeds.Text" xml:space="preserve"><value>Yemekler</value></data>
+  <data name="RssArticles.Text" xml:space="preserve"><value>Makaleler</value></data>
+  <data name="RssOpenLink.Content" xml:space="preserve"><value>Açık link</value></data>
+  <data name="AddTorrent_LoadingMetadata" xml:space="preserve"><value>Torrent metadata yükleme...</value></data>
+  <data name="AddTorrent_MetadataFailed" xml:space="preserve"><value>Torrent metadata yükleme yapılamaz.</value></data>
+  <data name="AddTorrent_MetadataCancelled" xml:space="preserve"><value>Metadata yükleme durduruldu.</value></data>
+  <data name="AddTorrentStopPreview.Content" xml:space="preserve"><value>Durdur</value></data>
+  <data name="AddTorrent_SourceRequired" xml:space="preserve"><value>En az bir .torrent dosyası, URL veya manyetik bağlantı ekleyin.</value></data>
+  <data name="AddTorrent_ClearUnwantedFiles" xml:space="preserve"><value>İndirmek istemediğiniz dosyaların seçimini kaldırın.</value></data>
+  <data name="AddTorrent_LocalPrioritiesHint" xml:space="preserve"><value>Yüklenen .torrent dosya öncelikleri ekledikten sonra Dosya sekmesinden değiştirilebilir.</value></data>
+  <data name="AddTorrent_File" xml:space="preserve"><value>Dosya</value></data>
+  <data name="AddTorrent_Files" xml:space="preserve"><value>Dosyaları</value></data>
+  <data name="Common_Apply" xml:space="preserve"><value>Uygula</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="Common_Delete" xml:space="preserve"><value>Sil</value></data>
+  <data name="Common_Confirm" xml:space="preserve"><value>doğrulama</value></data>
+  <data name="Common_OK" xml:space="preserve"><value>Tamam</value></data>
+  <data name="Dialog_LocalFilesUnavailableTitle" xml:space="preserve"><value>Yerel dosyalar mevcut değil</value></data>
+  <data name="Dialog_LocalFilesUnavailableMessage" xml:space="preserve"><value>WinBitTorrent yalnızca yönetilen yerel arka plan için klasörleri açabilir.</value></data>
+  <data name="Dialog_DestinationUnavailableTitle" xml:space="preserve"><value>Destinasyon dosyası mevcut değil</value></data>
+  <data name="Dialog_ReportedSavePath" xml:space="preserve"><value>Backend Raporlama Yolu Kurtarma</value></data>
+  <data name="Dialog_DownloadPath" xml:space="preserve"><value>Download Yolu</value></data>
+  <data name="Dialog_PathUnavailableReason" xml:space="preserve"><value>Yol henüz mevcut olmayabilir veya torrent metadata senkronizasyonu bitirmemiştir.</value></data>
+  <data name="Category_Uncategorized" xml:space="preserve"><value>Kategorisiz</value></data>
+  <data name="Category_New" xml:space="preserve"><value>Yeni kategoriler...</value></data>
+  <data name="Dialog_ActionFailedTitle" xml:space="preserve"><value>eylem başarısız</value></data>
+  <data name="Dialog_CategoryName" xml:space="preserve"><value>Kategori Adı</value></data>
+  <data name="Dialog_DefaultSavePath" xml:space="preserve"><value>Default kurtarma yolu</value></data>
+  <data name="Dialog_NewCategory" xml:space="preserve"><value>Yeni Kategori</value></data>
+  <data name="Dialog_EditCategory" xml:space="preserve"><value>Edit Kategorisi</value></data>
+  <data name="Dialog_DeleteCategory" xml:space="preserve"><value>Kategoriyi kaldırır mısınız?</value></data>
+  <data name="Dialog_DeleteCategoryMessage" xml:space="preserve"><value>“{0}” kategorisindeki torrentler kategorisiz kalacak.</value></data>
+  <data name="Dialog_CreateTags" xml:space="preserve"><value>Etiketleri oluşturun</value></data>
+  <data name="Dialog_CommaSeparatedTags" xml:space="preserve"><value>Sıfırlı İsimler</value></data>
+  <data name="Dialog_DeleteTag" xml:space="preserve"><value>Etiket kaldırır mı?</value></data>
+  <data name="Dialog_DeleteTagMessage" xml:space="preserve"><value>Tüm torrentlerden “{0}” kaldırmak?</value></data>
+  <data name="Dialog_TorrentTags" xml:space="preserve"><value>Torrent etiketleri</value></data>
+  <data name="Dialog_DownloadLimit" xml:space="preserve"><value>Download limit (KiB/s, 0 = sınırsız)</value></data>
+  <data name="Dialog_UploadLimit" xml:space="preserve"><value>Yükleme sınırı (KiB/s, 0 = sınırsız)</value></data>
+  <data name="Dialog_TorrentRateLimits" xml:space="preserve"><value>Torrent Fiyat Sınırları</value></data>
+  <data name="Dialog_RatioLimit" xml:space="preserve"><value>Oran sınırı (-1 = genel)</value></data>
+  <data name="Dialog_SeedingTimeLimit" xml:space="preserve"><value>Gönderim süresi sınırı (dakika, -1 = genel)</value></data>
+  <data name="Dialog_InactiveSeedingTime" xml:space="preserve"><value>Boşta gönderim süresi (dakika, -1 = genel)</value></data>
+  <data name="Dialog_ShareLimits" xml:space="preserve"><value>Paylaşım Sınırları</value></data>
+  <data name="Dialog_RenameTorrent" xml:space="preserve"><value>Adı Soyadı Torrent</value></data>
+  <data name="Dialog_NewName" xml:space="preserve"><value>Yeni Adı</value></data>
+  <data name="Dialog_SetTorrentLocation" xml:space="preserve"><value>Torrent Yerleştirme</value></data>
+  <data name="Dialog_ServerPath" xml:space="preserve"><value>Torrent arka ucunda yol</value></data>
+  <data name="Dialog_AddTrackers" xml:space="preserve"><value>Tracker ekleyin</value></data>
+  <data name="Dialog_TrackerPerLine" xml:space="preserve"><value>1 Tracker URL sayfasında</value></data>
+  <data name="Dialog_AddHttpSources" xml:space="preserve"><value>HTTP Kaynakları</value></data>
+  <data name="Dialog_UrlPerLine" xml:space="preserve"><value>1 URL bir satırda</value></data>
+  <data name="Dialog_PreviewUnavailable" xml:space="preserve"><value>Önizleme mevcut değil</value></data>
+  <data name="Dialog_SelectDownloadedFile" xml:space="preserve"><value>İlk olarak Dosya sekmesinde indirilmiş bir dosyayı seçin.</value></data>
+  <data name="Dialog_DownloadedFileNotFound" xml:space="preserve"><value>indirilen dosya yerel olarak bulunamadı.</value></data>
+  <data name="Dialog_ExpectedPath" xml:space="preserve"><value>beklenen yol</value></data>
+  <data name="Dialog_AlsoDeleteFiles" xml:space="preserve"><value>Dosyaları diskten de sil</value></data>
+  <data name="Dialog_AlsoDeleteSourceFile" xml:space="preserve"><value>Ayrıca eklendiği .torrent dosyasını da silin</value></data>
+  <data name="Dialog_DeleteSelectedTorrents" xml:space="preserve"><value>Seçilen {0} torrent silinsin mi?</value></data>
+  <data name="Filter_Uncategorized" xml:space="preserve"><value>Kategorisiz</value></data>
+  <data name="Log_Blocked" xml:space="preserve"><value>engellendi</value></data>
+  <data name="Log_Allowed" xml:space="preserve"><value>izin verilen</value></data>
+  <data name="Log_Normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Log_Information" xml:space="preserve"><value>Bilgiler</value></data>
+  <data name="Log_Warning" xml:space="preserve"><value>uyarı</value></data>
+  <data name="Log_Critical" xml:space="preserve"><value>eleştirel</value></data>
+  <data name="LogNormal.Content" xml:space="preserve"><value>Normal</value></data>
+  <data name="LogInformation.Content" xml:space="preserve"><value>Bilgiler</value></data>
+  <data name="LogWarning.Content" xml:space="preserve"><value>uyarı</value></data>
+  <data name="LogCritical.Content" xml:space="preserve"><value>eleştirel</value></data>
+  <data name="CommonRefresh.Content" xml:space="preserve"><value>Yenile</value></data>
+  <data name="LogClear.Content" xml:space="preserve"><value>Açık Görüş</value></data>
+  <data name="LogGeneralTab.Header" xml:space="preserve"><value>Genel log</value></data>
+  <data name="LogPeerTab.Header" xml:space="preserve"><value>Eş günlüğü</value></data>
+  <data name="LogHeaderTime.Text" xml:space="preserve"><value>Zamanı</value></data>
+  <data name="LogHeaderLevel.Text" xml:space="preserve"><value>Seviye</value></data>
+  <data name="LogHeaderIp.Text" xml:space="preserve"><value>IP Adresi</value></data>
+  <data name="LogHeaderAction.Text" xml:space="preserve"><value>eylem</value></data>
+  <data name="LogHeaderReason.Text" xml:space="preserve"><value>Sebep</value></data>
+  <data name="ProfilesWindow.Title" xml:space="preserve"><value>Server profilleri</value></data>
+  <data name="ProfilesTitle.Text" xml:space="preserve"><value>Profiller</value></data>
+  <data name="CommonNew.Content" xml:space="preserve"><value>Yeni</value></data>
+  <data name="CommonDelete.Content" xml:space="preserve"><value>Sil</value></data>
+  <data name="CommonClose.Content" xml:space="preserve"><value>Kapat</value></data>
+  <data name="CommonSave.Content" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="ProfileConnection.Text" xml:space="preserve"><value>Bağlantı</value></data>
+  <data name="ProfileName.Header" xml:space="preserve"><value>Profil Adı</value></data>
+  <data name="ProfileAddress.Header" xml:space="preserve"><value>Server Adresi</value></data>
+  <data name="ProfileAuthentication.Header" xml:space="preserve"><value>Doğrulama</value></data>
+  <data name="ProfileUserPassword.Content" xml:space="preserve"><value>Kullanıcı Adı ve Şifre</value></data>
+  <data name="ProfileApiKey.Content" xml:space="preserve"><value>Kapalı API Anahtarı</value></data>
+  <data name="ProfileUsername.Header" xml:space="preserve"><value>Kullanıcı adı</value></data>
+  <data name="ProfileSecret.Header" xml:space="preserve"><value>Şifre veya API anahtarı</value></data>
+  <data name="ProfileFingerprint.Header" xml:space="preserve"><value>TLS Sertifikası SHA-256 parmak izi (seçmeli)</value></data>
+  <data name="ProfileTrustFingerprint.Content" xml:space="preserve"><value>Ben doğruladım ve açıkça bu sertifika parmak izi güveniyorum</value></data>
+  <data name="ProfileSecretsProtected.Title" xml:space="preserve"><value>Gizlilikler korunmuştur</value></data>
+  <data name="ProfileSecretsProtected.Message" xml:space="preserve"><value>Şifre ve API anahtarları, JSON profilinden ayrı olarak Windows Credential Manager'da kaydedilir.</value></data>
+  <data name="ProfileSaveConnect.Content" xml:space="preserve"><value>Kurtarma ve Bağlantı</value></data>
+  <data name="CreateTorrentWindow.Title" xml:space="preserve"><value>Torrent oluşturma</value></data>
+  <data name="CreateTorrentTitle.Text" xml:space="preserve"><value>Yeni bir torrent oluşturun</value></data>
+  <data name="CreateTorrentSource.Header" xml:space="preserve"><value>Kaynak dosyası veya klasör</value></data>
+  <data name="CommonFile.Content" xml:space="preserve"><value>Dosya...</value></data>
+  <data name="CommonFolder.Content" xml:space="preserve"><value>Folder...</value></data>
+  <data name="CreateTorrentOutput.Header" xml:space="preserve"><value>çıkış .torrent dosyası</value></data>
+  <data name="CreateTorrentTrackers.Header" xml:space="preserve"><value>Tracker URL'leri (bir satırda, beyaz çizgi yeni bir seviye başlar)</value></data>
+  <data name="CreateTorrentComment.Header" xml:space="preserve"><value>Yorum</value></data>
+  <data name="CreateTorrentPieceSize.Header" xml:space="preserve"><value>parça boyutu</value></data>
+  <data name="ChoiceAutomatic.Content" xml:space="preserve"><value>otomatik</value></data>
+  <data name="CreateTorrentPrivate.Content" xml:space="preserve"><value>Özel torrent</value></data>
+  <data name="CreateTorrentSeed.Content" xml:space="preserve"><value>Göndermeyi başlat</value></data>
+  <data name="CreateTorrentReady.Text" xml:space="preserve"><value>Hazır</value></data>
+  <data name="CommonCreate.Content" xml:space="preserve"><value>Oluştur</value></data>
+  <data name="CookiesWindow.Title" xml:space="preserve"><value>Cookies için</value></data>
+  <data name="CookiesTitle.Text" xml:space="preserve"><value>Backend çerezleri</value></data>
+  <data name="CookiesJson.Header" xml:space="preserve"><value>JSON çerezleri array</value></data>
+  <data name="CookiesSave.Content" xml:space="preserve"><value>Koyunları kaydedin</value></data>
+  <data name="SearchPluginsWindow.Title" xml:space="preserve"><value>Arama Plugins</value></data>
+  <data name="SearchPluginsTitle.Text" xml:space="preserve"><value>Arama Plugins</value></data>
+  <data name="PluginsInstall.Content" xml:space="preserve"><value>Yükleme...</value></data>
+  <data name="PluginsUninstall.Content" xml:space="preserve"><value>İptal</value></data>
+  <data name="PluginsEnable.Content" xml:space="preserve"><value>Etkinleştir</value></data>
+  <data name="PluginsDisable.Content" xml:space="preserve"><value>Devre dışı bırak</value></data>
+  <data name="PluginsUpdate.Content" xml:space="preserve"><value>Güncellemeler için kontrol edin</value></data>
+  <data name="RssRulesWindow.Title" xml:space="preserve"><value>RSS Downloader Kuralları</value></data>
+  <data name="RssRulesListTitle.Text" xml:space="preserve"><value>Kurallar</value></data>
+  <data name="RssRuleTitle.Text" xml:space="preserve"><value>Otomatik indirme kuralları</value></data>
+  <data name="RssRuleName.Header" xml:space="preserve"><value>Kural Adı</value></data>
+  <data name="RssRuleEnabled.Header" xml:space="preserve"><value>izin veriyor</value></data>
+  <data name="RssRuleMustContain.Header" xml:space="preserve"><value>içermelidir</value></data>
+  <data name="RssRuleMustContain.PlaceholderText" xml:space="preserve"><value>Sözcükler tarafından ayrılmıştır</value></data>
+  <data name="RssRuleMustNotContain.Header" xml:space="preserve"><value>içermemelidir</value></data>
+  <data name="RssRuleEpisode.Header" xml:space="preserve"><value>Bölüm Filtreler</value></data>
+  <data name="RssRuleCategory.Header" xml:space="preserve"><value>Kategoriye Göre</value></data>
+  <data name="RssRuleFeeds.Header" xml:space="preserve"><value>Yiyecekler için kural uygulayın</value></data>
+  <data name="RssRuleFeeds.PlaceholderText" xml:space="preserve"><value>Satır başına bir akış yolu girin. Tüm akışlar için boş bırakın.</value></data>
+  <data name="RssRuleSavePath.Header" xml:space="preserve"><value>Başka bir dizin için kaydolun</value></data>
+  <data name="RssRuleRegex.Content" xml:space="preserve"><value>Düzenli ifadeler kullanın</value></data>
+  <data name="RssRuleSmartFilter.Content" xml:space="preserve"><value>Akıllı bölüm filtresi kullanın</value></data>
+  <data name="RssRulePaused.Content" xml:space="preserve"><value>Torrents eklemek durduruldu</value></data>
+  <data name="RssRuleSave.Content" xml:space="preserve"><value>kural kurtarma</value></data>
+  <data name="WindowTitle_AddTorrent" xml:space="preserve"><value>Torrent ekle</value></data>
+  <data name="WindowTitle_Cookies" xml:space="preserve"><value>Cookies için</value></data>
+  <data name="WindowTitle_CreateTorrent" xml:space="preserve"><value>Torrent oluşturma</value></data>
+  <data name="WindowTitle_Profiles" xml:space="preserve"><value>Server profilleri</value></data>
+  <data name="WindowTitle_RssRules" xml:space="preserve"><value>RSS Downloader Kuralları</value></data>
+  <data name="WindowTitle_SearchPlugins" xml:space="preserve"><value>Arama Plugins</value></data>
+  <data name="WindowTitle_Settings" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="Tray_Show" xml:space="preserve"><value>WinBitTorrent Göster</value></data>
+  <data name="Tray_Hide" xml:space="preserve"><value>WinBitTorrent’i gizle</value></data>
+  <data name="Tray_AddTorrentFile" xml:space="preserve"><value>Torrent dosyalarını ekleyin.</value></data>
+  <data name="Tray_AddTorrentLink" xml:space="preserve"><value>Torrent bağlantıları eklemek için...</value></data>
+  <data name="Tray_AlternativeSpeedLimits" xml:space="preserve"><value>Alternatif hız sınırları</value></data>
+  <data name="Tray_GlobalSpeedLimits" xml:space="preserve"><value>Küresel hız sınırları...</value></data>
+  <data name="Tray_StartAll" xml:space="preserve"><value>Tüm Özetler</value></data>
+  <data name="Tray_StopAll" xml:space="preserve"><value>Hepsini durdurun</value></data>
+  <data name="Tray_Options" xml:space="preserve"><value>Seçenekler…</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>WinBitTorrent’ten çık</value></data>
+  <data name="TrackersMenu.Text" xml:space="preserve"><value>İzleyicide ara</value></data>
+  <data name="TrackersTab.Header" xml:space="preserve"><value>İzleyiciler</value></data>
+  <data name="TrackerPickerTitle.Text" xml:space="preserve"><value>İzleyicide ara</value></data>
+  <data name="TrackerPickerSubtitle.Text" xml:space="preserve"><value>Tracker seçin. Daha fazla sağlayıcı daha sonra eklenebilir.</value></data>
+  <data name="TrackerBackText.Text" xml:space="preserve"><value>Tüm Trackerler</value></data>
+  <data name="TrackerBackSearchText.Text" xml:space="preserve"><value>Tüm Trackerler</value></data>
+  <data name="TrackerLoginTitle.Text" xml:space="preserve"><value>RuTracker için giriş yapın</value></data>
+  <data name="TrackerLoginSubtitle.Text" xml:space="preserve"><value>Kimlik bilgilerinizi Windows Kredi Yöneticisi'nde güvenli bir şekilde kaydedilir.</value></data>
+  <data name="TrackerUserName.Header" xml:space="preserve"><value>Kullanıcı adı</value></data>
+  <data name="TrackerPassword.Header" xml:space="preserve"><value>Parola</value></data>
+  <data name="TrackerProxySwitch.Header" xml:space="preserve"><value>RuTracker vekil sunucusu</value></data>
+  <data name="TrackerProxySwitch.OnContent" xml:space="preserve"><value>Açık</value></data>
+  <data name="TrackerProxySwitch.OffContent" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="TrackerProxyHint.Text" xml:space="preserve"><value>Resmi RuTracker tarayıcı uzantısından proxy kullanın:</value></data>
+  <data name="TrackerSignIn.Content" xml:space="preserve"><value>Kayıt Ol</value></data>
+  <data name="TrackerBrowserSignIn.Content" xml:space="preserve"><value>Browser üzerinden giriş yapın / captcha çözün</value></data>
+  <data name="TrackerBrowserBackText.Text" xml:space="preserve"><value>Tüm Trackerler</value></data>
+  <data name="TrackerSecureLoginTitle.Text" xml:space="preserve"><value>RuTracker’da güvenli oturum açma</value></data>
+  <data name="TrackerBrowserHint.Text" xml:space="preserve"><value>Giriş ve captcha tamamlayın. WinBitTorrent oturumu otomatik olarak tanıyacaktır.</value></data>
+  <data name="TrackerBrowserComplete.Content" xml:space="preserve"><value>Check-in için</value></data>
+  <data name="TrackerBrowserBlockedTitle.Text" xml:space="preserve"><value>Sayfaya kaydolma sayfa yüklemedi</value></data>
+  <data name="TrackerBrowserBlockedHint.Text" xml:space="preserve"><value>Tracker genellikle internet sağlayıcısı tarafından engellenir. aşağıdaki tracker proxy'yi değiştirin ve tekrar deneyin.</value></data>
+  <data name="TrackerBrowserRetry.Content" xml:space="preserve"><value>Sayfayı yeniden yükleme</value></data>
+  <data name="TrackerBrowserResetSession.Content" xml:space="preserve"><value>Tekrar kaydolun</value></data>
+  <data name="Tracker_BrowserSessionRejected" xml:space="preserve"><value>Sürücü kaydedilen oturumu kabul etmedi. "Yine kaydol" kullanarak temizlenir.</value></data>
+  <data name="TrackerBrowserLoadingText.Text" xml:space="preserve"><value>Başlangıç sayfasını açmak için...</value></data>
+  <data name="Tracker_BrowserLoadTimedOut" xml:space="preserve"><value>Tracker 25 saniye içinde cevap vermedi.</value></data>
+  <data name="Tracker_BrowserProxyUnavailable" xml:space="preserve"><value>Proxy giriş tarayıcısına uygulanamazdı, bu yüzden doğrudan bağlanıyor: {0}</value></data>
+  <data name="TrackerQuery.PlaceholderText" xml:space="preserve"><value>Tracker'ı arayın</value></data>
+  <data name="TrackerSearch.Content" xml:space="preserve"><value>Ara</value></data>
+  <data name="TrackerStop.Content" xml:space="preserve"><value>Durdur</value></data>
+  <data name="TrackerColumnPublished.Header" xml:space="preserve"><value>eklendi</value></data>
+  <data name="TrackerOpenTopic.Content" xml:space="preserve"><value>Açık Konu</value></data>
+  <data name="TrackerDownload.Content" xml:space="preserve"><value>İndir</value></data>
+  <data name="TrackerSignOut.Content" xml:space="preserve"><value>imza atın</value></data>
+  <data name="Tracker_EnterCredentials" xml:space="preserve"><value>Kullanıcı adınızı ve şifrenizi girin.</value></data>
+  <data name="Tracker_SigningIn" xml:space="preserve"><value>imzalamak için...</value></data>
+  <data name="Tracker_BrowserLoginStatus" xml:space="preserve"><value>Tam giriş ve yerleşik tarayıcıda herhangi bir captcha.</value></data>
+  <data name="Tracker_ImportingBrowserSession" xml:space="preserve"><value>RuTracker oturumunu incelemek için...</value></data>
+  <data name="Tracker_SessionExpired" xml:space="preserve"><value>RuTracker oturumunun süresi doldu. Tekrar oturum açın.</value></data>
+  <data name="Tracker_BrowserOpenFailed" xml:space="preserve"><value>RuTracker'ın giriş sayfasını açamıyorum: {0}</value></data>
+  <data name="Tracker_BrowserNotSignedIn" xml:space="preserve"><value>Kayıtlar henüz tamamlanmamıştır. kimlik bilgilerinizi girin ve captcha'yı tamamlayın.</value></data>
+  <data name="Tracker_BrowserNavigationBlocked" xml:space="preserve"><value>Sadece RuTracker giriş sayfası burada mevcuttur.</value></data>
+  <data name="Tracker_BrowserNavigationFailed" xml:space="preserve"><value>Giriş sayfasını yükleyemezsiniz: {0}</value></data>
+  <data name="Tracker_WaitingForBrowserLogin" xml:space="preserve"><value>RuTracker’da oturum açılması bekleniyor…</value></data>
+  <data name="Tracker_BrowserSessionReadFailed" xml:space="preserve"><value>RuTracker oturumunu kontrol edemezsiniz: {0}</value></data>
+  <data name="Tracker_Ready" xml:space="preserve"><value>Hazır</value></data>
+  <data name="Tracker_SearchingNamed" xml:space="preserve"><value>Arama sonuçları {0}...</value></data>
+  <data name="Tracker_SeasonQuerySuffix" xml:space="preserve"><value>Sezon {0}</value></data>
+  <data name="Tracker_ResultCount" xml:space="preserve"><value>Sonuçlar: {0}</value></data>
+  <data name="Tracker_QBittorrentRequired" xml:space="preserve"><value>İndirmeden önce bir torrent arka planına bağlanın.</value></data>
+  <data name="Tracker_Downloading" xml:space="preserve"><value>Torrent dosyalarını indirmek için...</value></data>
+  <data name="Tracker_Added" xml:space="preserve"><value>Torrent eklendi.</value></data>
+  <data name="Tracker_AddWindowReady" xml:space="preserve"><value>Torrent dosyası indirildi. inceleme seçenekleri ekleyin.</value></data>
+  <data name="Tracker_MagnetReady" xml:space="preserve"><value>Magnet link hazır. inceleme seçenekleri ekleyin.</value></data>
+  <data name="Tracker_SignedOut" xml:space="preserve"><value>Başka bir hesapla giriş yapın.</value></data>
+  <data name="CatalogFeaturedTitle.Text" xml:space="preserve"><value>Filmler için arama</value></data>
+  <data name="TrackersSectionTitle.Text" xml:space="preserve"><value>İzleyiciler</value></data>
+  <data name="CatalogBackToSourcesText.Text" xml:space="preserve"><value>Kaynaklar</value></data>
+  <data name="TrackerBackToTitle.Content" xml:space="preserve"><value>Başlık için geri dönüş</value></data>
+  <data name="CatalogQuery.PlaceholderText" xml:space="preserve"><value>Filmler ve TV gösterileri</value></data>
+  <data name="Catalog_Section_Trending" xml:space="preserve"><value>trendler bugün</value></data>
+  <data name="Catalog_Section_PopularMovies" xml:space="preserve"><value>Popüler Filmler</value></data>
+  <data name="Catalog_Section_PopularTv" xml:space="preserve"><value>Popüler TV gösterileri</value></data>
+  <data name="Catalog_Section_TopRatedMovies" xml:space="preserve"><value>En İyi Değerlendirme Filmleri</value></data>
+  <data name="Catalog_Section_TopRatedTv" xml:space="preserve"><value>En İyi TV Gösterileri</value></data>
+  <data name="Catalog_Section_NowPlaying" xml:space="preserve"><value>Şimdilerde tiyatro</value></data>
+  <data name="Catalog_Section_Upcoming" xml:space="preserve"><value>yakında geliyor</value></data>
+  <data name="Catalog_Section_OnTheAir" xml:space="preserve"><value>Havada TV gösterileri</value></data>
+  <data name="CatalogSimilarTitle.Text" xml:space="preserve"><value>benzer başlıklar</value></data>
+  <data name="CatalogDetailsHeading.Text" xml:space="preserve"><value>Ayrıntılar</value></data>
+  <data name="CatalogTrackerPickerTitle.Text" xml:space="preserve"><value>Bir Tracker seçin</value></data>
+  <data name="Catalog_DirectorLabel" xml:space="preserve"><value>Yönetmen</value></data>
+  <data name="Catalog_CreatorsLabel" xml:space="preserve"><value>Yaratıcılar</value></data>
+  <data name="CatalogSeasonLabel.Text" xml:space="preserve"><value>Sezon</value></data>
+  <data name="Catalog_SeasonLabel" xml:space="preserve"><value>Sezon {0}</value></data>
+  <data name="Catalog_EpisodeCountShort" xml:space="preserve"><value>{0} böl.</value></data>
+  <data name="CatalogBackText.Text" xml:space="preserve"><value>Kataloğu</value></data>
+  <data name="CatalogCastLabel.Text" xml:space="preserve"><value>Cast için :</value></data>
+  <data name="CatalogDownload.Content" xml:space="preserve"><value>İndir</value></data>
+  <data name="CatalogWatch.Content" xml:space="preserve"><value>bakın</value></data>
+  <data name="Catalog_NotConfigured" xml:space="preserve"><value>Film/TV katalogını yüklemek için Ayarlar &gt; Katalog'da bir TMDB API anahtarı ayarlayın.</value></data>
+  <data name="CatalogNavHome.Content" xml:space="preserve"><value>Evde</value></data>
+  <data name="CatalogNavMovies.Content" xml:space="preserve"><value>Filmler</value></data>
+  <data name="CatalogNavTv.Content" xml:space="preserve"><value>TV gösterileri</value></data>
+  <data name="CatalogNavFavorites.Content" xml:space="preserve"><value>Favori</value></data>
+  <data name="CatalogFavoritesEmpty.Text" xml:space="preserve"><value>Bir başlık açın ve favorilere ekleyin.</value></data>
+  <data name="Catalog_AddFavorite" xml:space="preserve"><value>Favori eklemek</value></data>
+  <data name="Catalog_RemoveFavorite" xml:space="preserve"><value>Favorilerde</value></data>
+  <data name="Catalog_WatchUnavailable" xml:space="preserve"><value>Önce başlığı indirmek ve izlemek için.</value></data>
+  <data name="Catalog_RuntimeMinutes" xml:space="preserve"><value>{0} dk</value></data>
+  <data name="Catalog_SeasonCount" xml:space="preserve"><value>{0} Sezon</value></data>
+  <data name="SettingsCatalog.Content" xml:space="preserve"><value>Kataloğu</value></data>
+  <data name="SettingsSection_Catalog" xml:space="preserve"><value>Kataloğu</value></data>
+  <data name="Setting_catalog_tmdb_apiKey" xml:space="preserve"><value>TMDB API Anahtarı</value></data>
+  <data name="Setting_catalog_tmdb_apiKey_Description" xml:space="preserve"><value>Ücretsiz API anahtarı themoviedb.org, film / TV kataloğu yüklemek için kullanılır. themoviedb.org'da kendiniz kaydolmanız ve anahtarı oluşturmanız gerekir - WinBitTorrent sizin için bunu yapamaz.</value></data>
+  <data name="Settings_GetTmdbKey" xml:space="preserve"><value>Ateş anahtarı...</value></data>
+  <data name="DuplicateTorrent_Title" xml:space="preserve"><value>Torrent zaten mevcut</value></data>
+  <data name="DuplicateTorrent_Message" xml:space="preserve"><value>Torrent '{0}' zaten transfer listesinde. yeni kaynaktan takipçileri birleştirmek ister misiniz?</value></data>
+  <data name="DuplicateTorrent_Private" xml:space="preserve"><value>Torrent '{0}' özel. izleyicileri birleştirilemez.</value></data>
+  <data name="Connection_NotConnected" xml:space="preserve"><value>Bir torrent arka planı ile bağlantılı değildir.</value></data>
+  <data name="Settings_NotConnectedTitle" xml:space="preserve"><value>Torrent backend bağlantılı değil</value></data>
+  <data name="Settings_NotConnectedMessage" xml:space="preserve"><value>Bu ayarları görüntülemek ve değiştirmek için bir torrent arka planına bağlanın.</value></data>
+  <data name="Settings_AppliedVerified" xml:space="preserve"><value>Ayarlar uygulandı ve arka plan tarafından doğrulanmıştır.</value></data>
+  <data name="Settings_VerificationFailed" xml:space="preserve"><value>Arka plan bu ayarları uygulamadı: {0}</value></data>
+  <data name="SettingsConnection_ProtocolTitle" xml:space="preserve"><value>Protokol ve dinleme limanı</value></data>
+  <data name="SettingsConnection_ProtocolDescription" xml:space="preserve"><value>Eşlerin bu istemciye nasıl bağlanacağını belirler. 0 değeriyle işletim sistemi boş bir bağlantı noktası seçer.</value></data>
+  <data name="SettingsConnection_LimitsTitle" xml:space="preserve"><value>Bağlantı Sınırları</value></data>
+  <data name="SettingsConnection_LimitsDescription" xml:space="preserve"><value>Sınırı kaldırmak için -1 kullanın. Düşük sınırlar yönlendirici yükünü ve bellek kullanımını azaltabilir.</value></data>
+  <data name="SettingsConnection_ProxyTitle" xml:space="preserve"><value>Proxy Sunucu</value></data>
+  <data name="SettingsConnection_ProxyDescription" xml:space="preserve"><value>Proxy üzerinden hangi torrent trafiğinin yönlendirileceğini seçin.</value></data>
+  <data name="SettingsConnection_I2pTitle" xml:space="preserve"><value>I2P (Deneyimli Düşünce)</value></data>
+  <data name="SettingsConnection_I2pDescription" xml:space="preserve"><value>Bir SAM köprüsü ile çalışan bir I2P yönlendirici gerektirir.</value></data>
+  <data name="SettingsConnection_FilterTitle" xml:space="preserve"><value>IP Filtresi</value></data>
+  <data name="SettingsConnection_FilterDescription" xml:space="preserve"><value>Uyumlu bir filtreleme listesi yüklemek veya bireysel adresleri manuel olarak engellemek.</value></data>
+  <data name="SettingsConnection_RandomPort" xml:space="preserve"><value>rastgele liman</value></data>
+  <data name="Setting_bittorrent_protocol" xml:space="preserve"><value>Eş bağlantı protokolü</value></data>
+  <data name="Setting_max_connec" xml:space="preserve"><value>Genel en fazla bağlantı sayısı (-1 = sınırsız)</value></data>
+  <data name="Setting_max_connec_per_torrent" xml:space="preserve"><value>Torrent başına en fazla bağlantı sayısı (-1 = sınırsız)</value></data>
+  <data name="Setting_max_uploads" xml:space="preserve"><value>Genel en fazla gönderme yuvası sayısı (-1 = sınırsız)</value></data>
+  <data name="Setting_max_uploads_per_torrent" xml:space="preserve"><value>Torrent başına en fazla gönderme yuvası sayısı (-1 = sınırsız)</value></data>
+  <data name="Setting_proxy_hostname_lookup" xml:space="preserve"><value>Proxy aracılığıyla ev sahibi isimleri çözün</value></data>
+  <data name="Setting_proxy_auth_enabled" xml:space="preserve"><value>Proxy doğrulama gerektirir</value></data>
+  <data name="Setting_proxy_username" xml:space="preserve"><value>Proxy kullanıcı adı</value></data>
+  <data name="Setting_proxy_password" xml:space="preserve"><value>Proxy Şifre</value></data>
+  <data name="Setting_proxy_bittorrent" xml:space="preserve"><value>BitTorrent trafiği için proxy kullanın</value></data>
+  <data name="Setting_proxy_peer_connections" xml:space="preserve"><value>Eş bağlantılarında vekil sunucu kullan</value></data>
+  <data name="Setting_proxy_rss" xml:space="preserve"><value>RSS için proxy kullanın</value></data>
+  <data name="Setting_proxy_misc" xml:space="preserve"><value>Genel trafik için proxy kullanın</value></data>
+  <data name="Setting_i2p_enabled" xml:space="preserve"><value>I2P'yi etkinleştirmek</value></data>
+  <data name="Setting_i2p_address" xml:space="preserve"><value>I2P SAM Köprüsü</value></data>
+  <data name="Setting_i2p_port" xml:space="preserve"><value>I2P SAM Köprü Kapısı</value></data>
+  <data name="Setting_i2p_mixed_mode" xml:space="preserve"><value>I2P torrentler için düzenli çiftlere izin verin (karışık mod)</value></data>
+  <data name="Setting_ip_filter_enabled" xml:space="preserve"><value>IP Filtresi</value></data>
+  <data name="Setting_ip_filter_path" xml:space="preserve"><value>IP filtre dosyası (.dat, .p2p, .p2b)</value></data>
+  <data name="Setting_ip_filter_trackers" xml:space="preserve"><value>IP filtresini izleyicilere uygulayın</value></data>
+  <data name="Setting_banned_IPs" xml:space="preserve"><value>Manuel olarak yasaklanan IP adresleri (bir satır başına)</value></data>
+  <data name="Setting_random_port_Description" xml:space="preserve"><value>Her arka başlangıçta otomatik seçim ile sabit portu aşar.</value></data>
+  <data name="Setting_proxy_password_Description" xml:space="preserve"><value>Backend bu şifreyi şifrelenmeden kaydeder.</value></data>
+  <data name="Setting_proxy_peer_connections_Description" xml:space="preserve"><value>BitTorrent projesinin aktif olduğunda doğrudan peer bağlantılarını engellemek için bunu yapabilirsiniz.</value></data>
+  <data name="Setting_i2p_mixed_mode_Description" xml:space="preserve"><value>Karışık mod, düzenli IP karşılaştırmalarına bağlanabilir ve bu nedenle I2P'nin anonimliğini sağlamaz.</value></data>
+  <data name="Setting_ip_filter_path_RemoteDescription" xml:space="preserve"><value>Remote torrent sunucusundan erişilebilir bir yol girin.</value></data>
+  <data name="Choice_ProtocolBoth" xml:space="preserve"><value>TCP ve μTP</value></data>
+  <data name="Choice_ProtocolTcp" xml:space="preserve"><value>Sadece TCP</value></data>
+  <data name="Choice_ProtocolUtp" xml:space="preserve"><value>Sadece MTP</value></data>
+  <data name="AddTorrent_PriorityMixed" xml:space="preserve"><value>Karışık</value></data>
+  <data name="FilesExpandAll.Content" xml:space="preserve"><value>hepsini genişletin</value></data>
+  <data name="FilesCollapseAll.Content" xml:space="preserve"><value>Herkes çöktü</value></data>
+  <data name="FilesPriority.Content" xml:space="preserve"><value>Öncelik</value></data>
+  <data name="FilesRemaining.Text" xml:space="preserve"><value>kalmak</value></data>
+  <data name="FilesAvailability.Text" xml:space="preserve"><value>Mevcutlık</value></data>
+  <data name="FilesOpen.Text" xml:space="preserve"><value>Açık</value></data>
+  <data name="FilesOpenDestination.Text" xml:space="preserve"><value>Hedef klasörü aç</value></data>
+  <data name="Files_PriorityMixed" xml:space="preserve"><value>Karışık</value></data>
+  <data name="Files_SelectItemsFirst" xml:space="preserve"><value>Öncelikle bir veya daha fazla dosya veya klasör seçin.</value></data>
+  <data name="Files_PriorityUpdated" xml:space="preserve"><value>Öncelikli güncelleştirme {0} dosyaları için.</value></data>
+  <data name="Files_LocalItemUnavailable" xml:space="preserve"><value>Seçilen dosya veya klasör henüz yerel olarak mevcut değildir.</value></data>
+  <data name="Files_SelectionUpdated" xml:space="preserve"><value>İndirmek için seçenekler güncellenmiş {0} dosyaları.</value></data>
+  <data name="AddTorrent_PriorityTorrentNotFound" xml:space="preserve"><value>Torrent eklendi, ancak dosya listesi henüz mevcut değil.</value></data>
+  <data name="AddTorrent_PriorityFilesUnavailable" xml:space="preserve"><value>Torrent eklendi, ancak arka plan öncelikleri uygulamak için uyumlu bir dosya listesi iade etmedi.</value></data>
+  <data name="AddTorrent_PriorityVerificationFailed" xml:space="preserve"><value>Torrent eklendi, ancak arka plan tüm seçilmiş dosya önceliklerini uygulamadı.</value></data>
+  <data name="Settings_EditContextMenu" xml:space="preserve"><value>Konteyner menüsünü düzenle...</value></data>
+  <data name="Settings_EditContextMenuDescription" xml:space="preserve"><value>Menü hangi komutunu seçin, bir torrent'i sağ tıkladığınızda ve hangi sırada gösterilir.</value></data>
+  <data name="MenuEditor_Title" xml:space="preserve"><value>Konteyner Menüsü Editörü</value></data>
+  <data name="MenuEditor_Back" xml:space="preserve"><value>ayarlara geri dön</value></data>
+  <data name="MenuEditor_Reset" xml:space="preserve"><value>default geri dönüşü</value></data>
+  <data name="MenuEditor_Hint" xml:space="preserve"><value>Onları yeniden düzenlemek için girişleri sürükleyin veya listeler arasında sürükleyin. menüye eklemek için mevcut bir komutu tıklayın.</value></data>
+  <data name="MenuEditor_Preview" xml:space="preserve"><value>Torrent Konteks Menüsü</value></data>
+  <data name="MenuEditor_Available" xml:space="preserve"><value>Mevcut komutlar</value></data>
+  <data name="MenuEditor_AddSeparator" xml:space="preserve"><value>Bir ayrıştırıcı ekleyin</value></data>
+  <data name="MenuEditor_Separator" xml:space="preserve"><value>Ayırıcı</value></data>
+  <data name="MenuEditor_DragHint" xml:space="preserve"><value>Harekete geçmek için sürükle</value></data>
+  <data name="MenuEditor_RemoveHint" xml:space="preserve"><value>Menüden çıkarın</value></data>
+  <data name="MenuEditor_DropAdd" xml:space="preserve"><value>Menüye ekleyin</value></data>
+  <data name="MenuEditor_DropRemove" xml:space="preserve"><value>Menüden çıkarın</value></data>
+  <data name="MenuEditor_MenuEmpty" xml:space="preserve"><value>Menü boş. sağdaki listeden komutları ekleyin - boş bir menü varsayılan birine geri döner.</value></data>
+  <data name="MenuEditor_AvailableEmpty" xml:space="preserve"><value>Her sipariş zaten menüde.</value></data>
+  <data name="Setting_notifications_enabled" xml:space="preserve"><value>Native Windows bildirimleri görüntülemek</value></data>
+  <data name="Setting_notifications_torrentAdded" xml:space="preserve"><value>Ekstra torrentler için bildirimler gösterin</value></data>
+  <data name="Setting_notifications_enabled_Description" xml:space="preserve"><value>Tamamlanan indirmeleri, torrent hatalarını ve başarısız eklemeleri Windows bildirim merkezinde gösterir.</value></data>
+  <data name="Setting_notifications_torrentAdded_Description" xml:space="preserve"><value>Ayrıca bir torrent eklendiğinde bildirin. bu, torrentler otomatik olarak eklendiğinde gürültülü olabilir.</value></data>
+  <data name="Notification_DownloadCompleted_Title" xml:space="preserve"><value>Download tamamlandı</value></data>
+  <data name="Notification_DownloadCompleted_Message" xml:space="preserve"><value>'{0}' indirmeyi bitirdi.</value></data>
+  <data name="Notification_TorrentError_Title" xml:space="preserve"><value>Torrent Hatası</value></data>
+  <data name="Notification_TorrentError_Message" xml:space="preserve"><value>Torrent '{0}' için bir hata meydana geldi. ayrıntılar için durumunu kontrol edin.</value></data>
+  <data name="Notification_TorrentAdded_Title" xml:space="preserve"><value>Torrent eklendi</value></data>
+  <data name="Notification_TorrentAdded_Message" xml:space="preserve"><value>‘{0}’ eklendi.</value></data>
+  <data name="Notification_AddFailed_Title" xml:space="preserve"><value>Torrent başarısız oldu</value></data>
+  <data name="Notification_AddFailed_Message" xml:space="preserve"><value>Torrent eklenemedi. Neden: {0}</value></data>
+  <data name="Dialog_AddTorrentLinks_Title" xml:space="preserve"><value>Torrents linkten indirin</value></data>
+  <data name="Dialog_AddTorrentLinks_Label" xml:space="preserve"><value>Torrent bağlantıları</value></data>
+  <data name="Dialog_AddTorrentLinks_Hint" xml:space="preserve"><value>Çizgide bir (HTTP bağlantıları, manyetik bağlantılar ve info-hashes kabul edilir)</value></data>
+  <data name="Dialog_AddTorrentLinks_Primary" xml:space="preserve"><value>Devam et</value></data>
+  <data name="Dialog_AddTorrentLinks_Required" xml:space="preserve"><value>En az bir torrent bağlantısı girin.</value></data>
+  <data name="Dialog_AddTorrentLinks_Invalid" xml:space="preserve"><value>Line {0} geçerli bir torrent bağlantısı veya info-hash değildir.</value></data>
+  <data name="SetupText_Appearance" xml:space="preserve"><value>görünüşü</value></data>
+  <data name="Setup_Appearance.Text" xml:space="preserve"><value>görünüşü</value></data>
+  <data name="SetupText_Downloads" xml:space="preserve"><value>İndirmeler</value></data>
+  <data name="Setup_Downloads.Text" xml:space="preserve"><value>İndirmeler</value></data>
+  <data name="SetupText_Ready" xml:space="preserve"><value>Gitmeye Hazır</value></data>
+  <data name="Setup_Ready.Text" xml:space="preserve"><value>Gitmeye Hazır</value></data>
+  <data name="SetupText_SystemLabel" xml:space="preserve"><value>Sistemi</value></data>
+  <data name="Setup_SystemLabel.Text" xml:space="preserve"><value>Sistemi</value></data>
+  <data name="SetupText_LightLabel" xml:space="preserve"><value>Açık</value></data>
+  <data name="Setup_LightLabel.Text" xml:space="preserve"><value>Açık</value></data>
+  <data name="SetupText_DarkLabel" xml:space="preserve"><value>Koyu</value></data>
+  <data name="Setup_DarkLabel.Text" xml:space="preserve"><value>Koyu</value></data>
+  <data name="SetupText_PreviewTitle" xml:space="preserve"><value>Kendinizi evde yapın</value></data>
+  <data name="Setup_PreviewTitle.Text" xml:space="preserve"><value>Kendinizi evde yapın</value></data>
+  <data name="SetupText_PreviewHint" xml:space="preserve"><value>Konu anında değişir. seçenekler'de her zaman daha sonra değiştirebilirsiniz.</value></data>
+  <data name="Setup_PreviewHint.Text" xml:space="preserve"><value>Konu anında değişir. seçenekler'de her zaman daha sonra değiştirebilirsiniz.</value></data>
+  <data name="SetupText_FolderTitle" xml:space="preserve"><value>Dosyalarınız için bir ev</value></data>
+  <data name="Setup_FolderTitle.Text" xml:space="preserve"><value>Dosyalarınız için bir ev</value></data>
+  <data name="SetupText_FolderHint" xml:space="preserve"><value>Yeni torrentler bu klasörü varsayılan olarak kullanır. her indirme için başka bir yer seçebilirsiniz.</value></data>
+  <data name="Setup_FolderHint.Text" xml:space="preserve"><value>Yeni torrentler bu klasörü varsayılan olarak kullanır. her indirme için başka bir yer seçebilirsiniz.</value></data>
+  <data name="SetupText_Browse" xml:space="preserve"><value>Dosya seçeneği...</value></data>
+  <data name="Setup_Browse.Content" xml:space="preserve"><value>Dosya seçeneği...</value></data>
+  <data name="SetupText_NotifyTitle" xml:space="preserve"><value>Beni yuva içinde tut</value></data>
+  <data name="Setup_NotifyTitle.Text" xml:space="preserve"><value>Beni yuva içinde tut</value></data>
+  <data name="SetupText_NotifyHint" xml:space="preserve"><value>Bir indirme bittiğinde veya dikkat gerektiren bildirimleri gösterin.</value></data>
+  <data name="Setup_NotifyHint.Text" xml:space="preserve"><value>Bir indirme bittiğinde veya dikkat gerektiren bildirimleri gösterin.</value></data>
+  <data name="SetupText_StartupTitle" xml:space="preserve"><value>Windows ile başlayın</value></data>
+  <data name="Setup_StartupTitle.Text" xml:space="preserve"><value>Windows ile başlayın</value></data>
+  <data name="SetupText_StartupHint" xml:space="preserve"><value>Giriş yaparken WinBitTorrent otomatik olarak açılır.</value></data>
+  <data name="Setup_StartupHint.Text" xml:space="preserve"><value>Giriş yaparken WinBitTorrent otomatik olarak açılır.</value></data>
+  <data name="SetupText_LinksTitle" xml:space="preserve"><value>1 tıklayarak torrentler açılır</value></data>
+  <data name="Setup_LinksTitle.Text" xml:space="preserve"><value>1 tıklayarak torrentler açılır</value></data>
+  <data name="SetupText_LinksHint" xml:space="preserve"><value>Windows Default uygulamalarında .torrent dosyaları ve manyetik bağlantılar için WinBitTorrent'i seçin.</value></data>
+  <data name="Setup_LinksHint.Text" xml:space="preserve"><value>Windows Default uygulamalarında .torrent dosyaları ve manyetik bağlantılar için WinBitTorrent'i seçin.</value></data>
+  <data name="SetupText_DefaultApps" xml:space="preserve"><value>Open Default Uygulamaları</value></data>
+  <data name="Setup_DefaultApps.Content" xml:space="preserve"><value>Open Default Uygulamaları</value></data>
+  <data name="SetupText_WindowsHint" xml:space="preserve"><value>Windows, başlangıç ve varsayılan uygulamaları kontrol altına alır.</value></data>
+  <data name="Setup_WindowsHint.Text" xml:space="preserve"><value>Windows, başlangıç ve varsayılan uygulamaları kontrol altına alır.</value></data>
+  <data name="SetupText_SummaryTitle" xml:space="preserve"><value>Bir bakışta, bir bakışta</value></data>
+  <data name="Setup_SummaryTitle.Text" xml:space="preserve"><value>Bir bakışta, bir bakışta</value></data>
+  <data name="SetupText_ReadyHint" xml:space="preserve"><value>Her şey iyi görünüyor mu? seçeneklerinizi kaydedin ve ilk torrent'inizi ekleyin.</value></data>
+  <data name="Setup_ReadyHint.Text" xml:space="preserve"><value>Her şey iyi görünüyor mu? seçeneklerinizi kaydedin ve ilk torrent'inizi ekleyin.</value></data>
+  <data name="SetupText_FolderPath" xml:space="preserve"><value>İndirme klasörü</value></data>
+  <data name="Setup_FolderPath.Header" xml:space="preserve"><value>İndirme klasörü</value></data>
+  <data name="SetupText_SystemTheme" xml:space="preserve"><value>Windows teması kullanın</value></data>
+  <data name="Setup_SystemTheme.AutomationProperties.Name" xml:space="preserve"><value>Windows teması kullanın</value></data>
+  <data name="SetupText_LightTheme" xml:space="preserve"><value>Işık teması kullanın</value></data>
+  <data name="Setup_LightTheme.AutomationProperties.Name" xml:space="preserve"><value>Işık teması kullanın</value></data>
+  <data name="SetupText_DarkTheme" xml:space="preserve"><value>Karanlık temayı kullanın</value></data>
+  <data name="Setup_DarkTheme.AutomationProperties.Name" xml:space="preserve"><value>Karanlık temayı kullanın</value></data>
+  <data name="SetupText_Later" xml:space="preserve"><value>Daha sonra ayarla</value></data>
+  <data name="SetupText_Back" xml:space="preserve"><value>Geri</value></data>
+  <data name="SetupText_AccessibleTitle" xml:space="preserve"><value>WinBitTorrent için hoşgeldiniz</value></data>
+  <data name="SetupText_TitleAppearance" xml:space="preserve"><value>Tema seçin</value></data>
+  <data name="SetupText_TitleDownloads" xml:space="preserve"><value>Downloads ayarları</value></data>
+  <data name="SetupText_TitleWindows" xml:space="preserve"><value>Windows entegrasyonu kurun</value></data>
+  <data name="SetupText_TitleReady" xml:space="preserve"><value>ayarlarınızı inceleyin</value></data>
+  <data name="SetupText_StepFormat" xml:space="preserve"><value>İLK KURULUM  /  {0} / 4</value></data>
+  <data name="SetupText_Finish" xml:space="preserve"><value>indirme başlangıcı</value></data>
+  <data name="SetupText_Next" xml:space="preserve"><value>Devam et</value></data>
+  <data name="SetupText_Saving" xml:space="preserve"><value>Kurtarma...</value></data>
+  <data name="SetupText_On" xml:space="preserve"><value>Açık</value></data>
+  <data name="SetupText_Off" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="SetupText_SummaryTheme" xml:space="preserve"><value>Konu Sayısı: {0}</value></data>
+  <data name="SetupText_SummaryPath" xml:space="preserve"><value>İndirme Sayısı: {0}</value></data>
+  <data name="SetupText_SummaryStartup" xml:space="preserve"><value>Windows ile başlangıç: {0}</value></data>
+  <data name="SetupText_SummaryNotifications" xml:space="preserve"><value>İletişim Bilgileri: {0}</value></data>
+  <data name="SetupText_BackendUnavailable" xml:space="preserve"><value>İndirme motoru henüz bağlantılı değil. bir an bekleyin ve tekrar deneyin.</value></data>
+  <data name="SetupText_FolderRequired" xml:space="preserve"><value>İndirme adımında bir indirme klasörü seçin.</value></data>
+  <data name="SetupText_FolderAbsolute" xml:space="preserve"><value>C:\Downloads gibi tam bir klasör yolu kullanın.</value></data>
+  <data name="SetupText_FolderNotApplied" xml:space="preserve"><value>İndirme motoru bu klasörü uygulayamazdı. başka bir klasör seçin ve tekrar deneyin.</value></data>
+  <data name="SetupText_DefaultAppsFailed" xml:space="preserve"><value>Windows Ayarları → Uygulamalar → Varsayılan uygulamaları seçin WinBitTorrent.</value></data>
+  <data name="SetupText_StartupBlocked" xml:space="preserve"><value>Windows bu uygulama için başlangıç devre dışı bırakılmıştır. Ayarlar → Uygulamalar → Başlangıç'ta etkinleştirin veya devam etmek için bu seçeneği devre dışı bırakın.</value></data>
+  <data name="SetupText_StartupPolicy" xml:space="preserve"><value>Startup yöneticiniz tarafından kontrol edilir ve devre dışı bırakılamaz.</value></data>
+  <data name="SetupText_Reopen" xml:space="preserve"><value>İlk sürüş ayarları...</value></data>
+  <data name="Setup_Reopen.Text" xml:space="preserve"><value>İlk sürüş ayarları...</value></data>
+  <data name="Settings_AppliedRestartLanguage" xml:space="preserve"><value>Ayarlar kaydedildi. Dili değiştirmek için WinBitTorrent’i yeniden başlatın.</value></data>
+  <data name="FavoriteFolders_Title" xml:space="preserve"><value>Favori klasörler</value></data>
+  <data name="FavoriteFolders_Description" xml:space="preserve"><value>Bir torrent eklediğinizde bir tıklama ile bir kurtarma yolu seçin.</value></data>
+  <data name="FavoriteFolders_Add" xml:space="preserve"><value>Dosya ekleme</value></data>
+  <data name="FavoriteFolders_Edit" xml:space="preserve"><value>Edit Dosyası</value></data>
+  <data name="FavoriteFolders_Name" xml:space="preserve"><value>Gösterim Adı</value></data>
+  <data name="FavoriteFolders_Star" xml:space="preserve"><value>Favoriler için dosya ekleyin</value></data>
+  <data name="FavoriteFolders_Remove" xml:space="preserve"><value>Favorilerden Dosyayı Kaldır</value></data>
+  <data name="PowerActionMenu.Text" xml:space="preserve"><value>İndirmeler tamamlandığında</value></data>
+  <data name="PowerActionNone.Text" xml:space="preserve"><value>Hiçbir şey yapmayın</value></data>
+  <data name="PowerActionSleep.Text" xml:space="preserve"><value>Uyumak</value></data>
+  <data name="PowerActionShutdown.Text" xml:space="preserve"><value>kapatın</value></data>
+  <data name="PowerTargetAll.Text" xml:space="preserve"><value>Tüm indirme sonuçları</value></data>
+  <data name="PowerTargetSelected.Text" xml:space="preserve"><value>Seçilen torrent için</value></data>
+  <data name="PowerAction_SleepFailed" xml:space="preserve"><value>Windows bilgisayarın uykuya dalmasına izin vermedi.</value></data>
+  <data name="PowerAction_SleepCountdown" xml:space="preserve"><value>Bilgisayar {0} s'de uyumaya gidecek.</value></data>
+  <data name="PowerAction_ShutdownCountdown" xml:space="preserve"><value>Bilgisayarı kapatır ve {0} s'de kapatılır.</value></data>
+  <data name="PowerAction_Title" xml:space="preserve"><value>İndirmeler tamamlandığında</value></data>
+  <data name="PowerAction_Now" xml:space="preserve"><value>Şimdi</value></data>
+  <data name="TorrentState_MissingFiles" xml:space="preserve"><value>Dosyalar bulunamadı</value></data>
+  <data name="MissingLocate.Content" xml:space="preserve"><value>Dosyaları bul...</value></data>
+  <data name="MissingCheck.Content" xml:space="preserve"><value>tekrar kontrol edin</value></data>
+  <data name="MissingDownload.Content" xml:space="preserve"><value>Eksik verileri indir</value></data>
+  <data name="Files_PriorityNotApplied" xml:space="preserve"><value>Arka plan tüm dosya önceliklerini uygulamadı.</value></data>
+  <data name="Details_Expand" xml:space="preserve"><value>Torrent ayrıntılarını göster</value></data>
+  <data name="Details_Resize" xml:space="preserve"><value>Çıkmak için çekiş. çarpmak için çift tıklayın.</value></data>
+  <data name="TorrentDetailsMenu.Text" xml:space="preserve"><value>Torrent ayrıntıları bölmesi</value></data>
+  <data name="Setting_stop_seeding_on_completion" xml:space="preserve"><value>İndirme bitince torrentleri durdur</value></data>
+  <data name="Setting_stop_seeding_on_completion_Description" xml:space="preserve"><value>Seçilen dosyalar indirilince ilgili torrent durdurulur. Göndermeyi elle başlatabilirsiniz.</value></data>
+</root>

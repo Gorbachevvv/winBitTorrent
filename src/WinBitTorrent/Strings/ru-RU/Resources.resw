@@ -904,4 +904,10 @@
   <data name="MissingLocate.Content" xml:space="preserve"><value>Найти файлы…</value></data>
   <data name="MissingCheck.Content" xml:space="preserve"><value>Проверить снова</value></data>
   <data name="MissingDownload.Content" xml:space="preserve"><value>Скачать недостающее</value></data>
+  <data name="Files_PriorityNotApplied" xml:space="preserve"><value>Движок применил не все приоритеты файлов.</value></data>
+  <data name="Details_Expand" xml:space="preserve"><value>Показать сведения о торренте</value></data>
+  <data name="Details_Resize" xml:space="preserve"><value>Потяните для изменения высоты. Двойной щелчок свернёт панель.</value></data>
+  <data name="TorrentDetailsMenu.Text" xml:space="preserve"><value>Панель сведений о торренте</value></data>
+  <data name="Setting_stop_seeding_on_completion" xml:space="preserve"><value>Останавливать торренты после скачивания</value></data>
+  <data name="Setting_stop_seeding_on_completion_Description" xml:space="preserve"><value>Каждый торрент остановится после скачивания выбранных файлов. Раздачу можно запустить вручную.</value></data>
 </root>

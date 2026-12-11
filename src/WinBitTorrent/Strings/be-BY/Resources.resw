@@ -890,4 +890,10 @@
   <data name="MissingLocate.Content" xml:space="preserve"><value>Знайсці файлы…</value></data>
   <data name="MissingCheck.Content" xml:space="preserve"><value>Праверыць зноў</value></data>
   <data name="MissingDownload.Content" xml:space="preserve"><value>Спампаваць адсутнае</value></data>
+  <data name="Files_PriorityNotApplied" xml:space="preserve"><value>Рухавік ужыў не ўсе прыярытэты файлаў.</value></data>
+  <data name="Details_Expand" xml:space="preserve"><value>Паказаць звесткі пра торэнт</value></data>
+  <data name="Details_Resize" xml:space="preserve"><value>Пацягніце, каб змяніць вышыню. Двайная пстрычка згорне панэль.</value></data>
+  <data name="TorrentDetailsMenu.Text" xml:space="preserve"><value>Панэль звестак пра торэнт</value></data>
+  <data name="Setting_stop_seeding_on_completion" xml:space="preserve"><value>Спыняць торэнты пасля спампоўвання</value></data>
+  <data name="Setting_stop_seeding_on_completion_Description" xml:space="preserve"><value>Кожны торэнт спыніцца пасля спампоўвання выбраных файлаў. Раздачу можна запусціць уручную.</value></data>
 </root>

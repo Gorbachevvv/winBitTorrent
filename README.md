@@ -79,7 +79,7 @@ The application can also connect to **remote qBittorrent instances** on a NAS, s
 - **Server profiles** — the native local engine plus any number of remote qBittorrent servers.
 - **Options** across eight categories (Behavior, Downloads, Connection, Speed, BitTorrent, Remote API, RSS, Advanced), mapped to the active backend and verified after application.
 - **Windows-native niceties**: Mica backdrop, custom title bar, **light/dark/system theme**, **system tray** icon with quick actions, **drag-and-drop** of `.torrent` files, `.torrent` **file association** and **`magnet:` protocol** handling, single-instance activation, and persistent window/tab/column layout.
-- **Localization**: English (`en-US`), Russian (`ru-RU`) and Belarusian (`be-BY`).
+- **Localization**: 13 interface languages, including English, Russian, and Simplified Chinese.
 
 ---
 
@@ -216,7 +216,9 @@ Remote profile and tracker credentials are stored in the **Windows Credential va
 
 ## Localization
 
-WinBitTorrent ships with **English** (`en-US`), **Russian** (`ru-RU`) and **Belarusian** (`be-BY`) resources under `Strings/`. The language can be changed in **Tools → Options → Behavior** and applies on the next launch. Contributions of additional languages are welcome — add a `Strings/<culture>/Resources.resw` alongside the existing ones.
+Choose an interface language in **Tools → Options → Behavior** and restart WinBitTorrent to apply it.
+
+The desktop app offers English, Belarusian, German, Spanish, French, Italian, Japanese, Korean, Polish, Brazilian Portuguese, Russian, Turkish, and Simplified Chinese. Translation resources are in `src/WinBitTorrent/Strings/`.
 
 The **Belarusian** translation was kindly contributed by [**@saivan4ick**](https://github.com/saivan4ick).
 
